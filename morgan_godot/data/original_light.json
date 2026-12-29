@@ -1,0 +1,19 @@
+{
+ "1": {"time": "afternoon", "mood": "warm"},
+ "2": {"time": "evening", "haze": 20, "mood": "gloomy"},
+ "3": {"time": "afternoon", "weather": "ash", "strength": 1, "haze": 15},
+ "4": {"time": "dawn", "haze": 10},
+ "5": {"time": "afternoon", "weather": "storm", "strength": 2, "mood": "gloomy"},
+ "6": {"time": "evening", "weather": "cloudy", "strength": 1, "mood": "gloomy", "sun": "sw"},
+ "7": {"haze": 30, "mood": "gloomy"},
+ "8": {"time": "dawn", "weather": "fog", "strength": 2, "mood": "cold"},
+ "9": {"time": "afternoon", "weather": "cloudy", "strength": 2, "haze": 20},
+ "10": {"time": "evening", "weather": "ash", "strength": 2},
+ "11": {"haze": 50, "mood": "cold"},
+ "12": {"mood": "gloomy"},
+ "13": {"time": "morning", "weather": "cloudy", "strength": 2, "mood": "gloomy"},
+ "14": {"time": "evening", "weather": "cloudy", "strength": 2, "haze": 20, "mood": "cold"},
+ "15": {"time": "night", "haze": 10, "mood": "eerie"},
+ "16": {"time": "morning", "weather": "fog", "strength": 1, "mood": "eerie"},
+ "20": {"haze": 40, "mood": "eerie"}
+}

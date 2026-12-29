@@ -1,0 +1,527 @@
+{
+ "intro": [
+  ["Werthas", "I tell you one last time that you must stay here, for without your help our name will perish."],
+  ["Raven", "I cannot understand this and I do not believe it! Why should Xhor be to blame for all the events that have held us in suspense for months?"],
+  ["Cerano", "Only he who closes his eyes to the present sees a future with himself at the center."],
+  ["Werthas", "Silence, you word-twisting fool! Otherwise your days will end faster than you can imagine with open eyes."],
+  ["Werthas", "Raven, I do not know how to explain all this to you. Your stubbornness is stronger than any argument! Therefore I command you as your supreme warlord: Stay and stand your ground in battle here."],
+  ["Raven", "Do you not see that your doggedness in battle only masks the worries and fears in your own heart? Everything we know is third-hand and inflated by rumors."],
+  ["Cerano", "Every falsehood is rooted in the truth!"],
+  ["Werthas", "Silence, pest!"],
+  ["Werthas", "The fact is that your half-brother reaches for the throne that is rightfully yours! And to prepare his arrival he sends all these minions of evil out there."],
+  ["Raven", "Claims, nothing but claims! You owe me proof every time! Therefore I wish to see for myself so I can form my own judgment!"],
+  ["Cerano", "The senses may be deceived, yet the heart recognizes truth even in darkness."],
+  ["Werthas", "Fools! Both of you. If you go, then without help, without gold, and alone! For a deserter deserves only disgrace as a travel companion."],
+  ["Cerano", "My Lord, grant him a chance and do not send him helpless to his doom."],
+  ["Werthas", "Well spoken, Cerano. I already know someone who is made for this task."],
+  ["Raven", "I politely decline the offered alms! I have my own means and will hire a mercenary troop."],
+  ["Cerano", "Someone with a rich store of experience is needed. The world out there is full of dangers and creatures who care only for themselves!"],
+  ["Werthas", "Then you go with him. I am sick of you anyway! Now get out - from now on I must handle everything alone. You are both outlaws until the end of your days!!"],
+  ["Raven", "Fine help I've got here. Cerano, I hope you can take care of yourself."],
+  ["Cerano", "I am good with words and quick in thought..."],
+  ["Raven", "We have no more time for talk now. Let us go..."],
+  ["Cerano", "May one ask where to?"],
+  ["Raven", "No matter, we will find out! First of all, getting away from here is the order of the hour."],
+  ["Cerano", "Let us ask the hermit Armitas! Perhaps he knows something about the whereabouts of Xhor."],
+  ["Raven", "Good. Let us set out!"]
+ ],
+ "stseqs": {
+  "stseq1": [
+   ["Armitas", "What do you vagabonds want from me?"],
+   ["Henchman", "Your gold and your life, to keep it short!"],
+   ["Ghorlan", "Silence!"],
+   ["Armitas", "Shameful rabble! Be off with you!"],
+   ["Ghorlan", "Come on, men! Do a quick and clean job of it!"],
+   ["Armitas", "Help! Trolls, come to my aid!"]
+  ],
+  "stseq2": [
+   ["Tscharkas", "Raven, may the gods be with you. Where are you bound?"],
+   ["Raven", "I am looking for Xhor. Can you help me?"],
+   ["Tscharkas", "So you are going to risk it! How large is your army, and what tactics do you have in mind?"],
+   ["Raven", "Ahem... Cerano is my army."],
+   ["Tscharkas", "You two wouldn't have had one drink too many and be making fun of an old warhorse?"],
+   ["Cerano", "No, but the idea has something to be said for it."],
+   ["Raven", "Nothing of the sort, sacred duty calls!"],
+   ["Tscharkas", "That does sound like battle, Prince. Here, my old shield shall help you."],
+   ["Raven", "Thank you. With that we have a better chance of finding my brother..."],
+   ["Cerano", "...and alive, too. Though in my opinion the mind is still the best of all weapons."],
+   ["Tscharkas", "No offence meant. I would come with you if these old bones would let me. As it is, I can only wish you good luck on your journey."]
+  ],
+  "stseq3": [
+   ["Armitas", "Raven! The gods be thanked that you turned up in time."],
+   ["Raven", "That was a close brush with death indeed. What did those cutthroats want from a mage of the white guild who lives in seclusion?"],
+   ["Armitas", "This deed must be one of the signs of the approaching chaos. The magic spheres are trembling under the onslaught of the black powers."],
+   ["Armitas", "But what brings you to me? It can hardly be boredom."],
+   ["Raven", "That is truly not the reason. We are looking for Xhor. We need to be certain about his part in this web of intrigue around the succession to the throne."],
+   ["Raven", "Do you know where he is?"],
+   ["Armitas", "Hmm... Not exactly, but the negative powers are strongest towards the north. I will accompany you, if you allow it."],
+   ["Raven", "We thank you. Good advice and magic powers are welcome reinforcements."]
+  ],
+  "stseq4": [
+   ["Henchman", "The time is well chosen, the old man seems to be alone. We can strike!"],
+   ["Ghorlan", "See that nobody disturbs us. One band guards the road to the town, the others make short work of him."],
+   ["Henchman", "We will cover your backs. Hurry up! There are people coming from the town."],
+   ["Ghorlan", "Stop them! We have no use for witnesses!"],
+   ["Raven", "...Robbers! We must help the old mage! Quickly..."]
+  ],
+  "stseq5": [
+   ["Armitas", "Night is falling. We should take a rest to heal our wounds and gather new strength."],
+   ["Raven", "If we go on being so hesitant, we will probably never reach our goal!"],
+   ["Cerano", "Without any provisions we might reach the end of the search sooner than we would like."],
+   ["Armitas", "Not far from here is the tavern of the executioner of Morgana. We can call on his hospitality."],
+   ["Berettar", "What distinguished guests. Who is it today that needs my services?"],
+   ["Cerano", "Nobody! But if you are short of work, why not join our company? The way things have gone so far, you will have plenty to do."],
+   ["Berettar", "Very well. Where wise words achieve nothing, my axe shall make them listen to you."]
+  ],
+  "stseq6": [
+   ["Raven", "Hey... is anybody there? This is Prince Raven of Morgan. Show yourselves, or we will smoke you out!"],
+   ["The Guardian", "Truly, the sheer impudence of appearing in this sacred place in nothing but a shirt and armed with a bread knife is proof enough of your descent. Is it time again? Where are the signs of power?"],
+   ["Raven", "Oh... Who are you? Why do you ask me to prove who I am when you have already recognised me?"],
+   ["The Guardian", "Be gone from here if the king has not let you into the secret. Nobody may enter without permission. Unless you defeat me in battle."],
+   ["Raven", "You are lucky that we are in a great hurry, but I will come back to this challenge, even if it is not until part 3."]
+  ],
+  "stseq7": [
+   ["Cerano", "Careful, these creatures of the night are surely not to be trifled with!"]
+  ],
+  "stseq8": [
+   ["Raven", "Barani! They have raided the village and are just about to make off with the loot and a hostage."],
+   ["Berettar", "We should stop them and make an example of them."],
+   ["Rangor", "Who dares to disturb us at our work? Hold them up while I take our catch to safety first."],
+   ["Barani", "Attack! Your bones will bleach in the sun!"],
+   ["Barani", "Your journey leads to the realm of the dead!"],
+   ["Barani", "Those who resist will die a painful death!"]
+  ],
+  "stseq9": [
+   ["Ghorlan", "We are just in time! The fight will be settled this time, Prince Raven. Now it is your turn!"],
+   ["Cerano", "Look out, that bandit and his cronies are on their way. We must not get caught between our enemies!"],
+   ["Berettar", "Even more customers. No pushing, everybody here gets what they deserve."],
+   ["Keulosso", "At last I have that fiend within my reach!"],
+   ["Ghorlan", "Damn, that pile of stones is on our heels!"]
+  ],
+  "stseq10": [
+   ["Raven", "Where has the slave trader gone? He had a hostage with him."],
+   ["Armitas", "Two days' march from here lies the oasis of Kutar. The hunters did not seem equipped for longer rides, so that must be where they are heading."],
+   ["Keulosso", "Take my staff as thanks for your help, Prince Raven."]
+  ],
+  "stseq11": [
+   ["Rangor", "Too late! You have lost this fight once and for all."]
+  ],
+  "stseq12": [
+   ["Lt. Barani", "Throw the intruders back!"]
+  ],
+  "stseq13": [
+   ["Nyana", "I thank you. Who are you, that you take the field so boldly against such odds?"],
+   ["Raven", "We are in search of truth and justice."],
+   ["Lt. Barani", "Revenge for our leader - trample their bones into the sand."]
+  ],
+  "stseq14": [
+   ["Nyana", "Your banner bears the arms of Morgan. I was on my way to meet someone who also wears the symbols of that royal house when this gang of thieves captured me. His name is Xhor, he is my companion in life."],
+   ["Armitas", "Prince Raven, we can trust her, for she bears the sign of one of my brothers. Perhaps she knows something about what became of Xhor?"]
+  ],
+  "stseq15": [
+   ["Rangor", "They stick to us like burrs. We must hurry, or they will block our way back."],
+   ["Lt. Barani", "Rangor is being hard pressed by strangers. We attack to relieve him."],
+   ["Raven", "We have almost caught up with them. Now watch out!"],
+   ["Cerano", "Day is breaking, and the enemy can see us from far away."],
+   ["Berettar", "Cut that scoundrel off, or he will vanish into his rats' nest and we will get a bloody nose."],
+   ["Armitas", "Oh, impetuous youth. Raven, we have other things to do."],
+   ["Raven", "I cannot tolerate this deed. Chaos must be fought always and everywhere. So we attack at once."]
+  ],
+  "stseq16": [
+   ["Cerano", "Careful, here come more of the locals."]
+  ],
+  "stseq17": [
+   ["Nyana", "The beasts are surrounding us! We should get away from here and face them on solid ground."],
+   ["Berettar", "If only they were enemies you could look in the eye while you slay them."],
+   ["Raven", "They will not stop us either. All resistance must be broken and every enemy destroyed."],
+   ["Cerano", "I imagine our enemies are of exactly the same opinion - only from their point of view."],
+   ["Armitas", "It has begun to rain in the mountains. We must get out of the wadis or we will drown."]
+  ],
+  "stseq18": [
+   ["Dark Knight", "This far and no further! Your road ends here."],
+   ["Cerano", "Now that is enough! Everyone around here seems to think he has to practise being insolent."],
+   ["Berettar", "We will knock him out of his little tin shirt until he is seeing stars - and those flunkeys next to him as well."]
+  ],
+  "stseq19": [
+   ["Sea Serpent", "Szzzschhhisch"]
+  ],
+  "stseq20": [
+   ["Nyana", "It looks as if we are expected."],
+   ["Raven", "But not in the way we had hoped. Keep your weapons ready and stay on your guard. We cannot afford any more losses."],
+   ["Urbos", "I will secure the flank. Something is wrong here."],
+   ["Berettar", "You had better secure your own flank and stay out of our way. I don't trust you, comrade."],
+   ["Cerano", "If it comes to a fight, take out the units on the outer fort first. Otherwise we will be worn down in the crossfire."],
+   ["Guard Officer", "What are your orders, my lord?"],
+   ["Governor", "We are to hold them up for as long as we possibly can. The Master still has to prepare the trap."]
+  ],
+  "stseq21": [
+   ["Guard Officer", "Nobody moves from the spot! We hold this position to the last man and the last drop of blood."]
+  ],
+  "stseq22": [
+   ["Raven", "Did you hear that too? It sounded as if a heavy door had moved."]
+  ],
+  "stseq23": [
+   ["Raven", "Watch out, the entrance is barred and we cannot go back."],
+   ["Armitas", "Stay together, in this musty vault you cannot see your hand in front of your face."],
+   ["Nyana", "By the way, where is Urbos?"],
+   ["Cerano", "With a stench like this, one can only hope that whoever causes it is not at home right now."]
+  ],
+  "stseq24": [
+   ["Nyana", "This was the room where Xhor was held. I can feel quite clearly that he was still here a short while ago."],
+   ["Raven", "Something is scratched into the wall: Overheard talk .. exit .. door, north .. hidden lever .. wall, left... trap.. may collapse.. Xh.."],
+   ["Cerano", "Now we have proof that our enemies held Xhor against his will, and probably still do. The question is, where?"],
+   ["Berettar", "There was that rumbling again! Like full wine barrels rolling..."]
+  ],
+  "stseq25": [
+   ["Urbos", "It is all in vain. You have just set off a mechanism that will destroy the cave and crush your bodies."]
+  ],
+  "stseq26": [
+   ["Bargana", "Careful, there is somebody by the cliffs! We are being overheard."],
+   ["N'Luurgh No. 1", "Kuurnohggh serfdrog. Dorklak nurodung'gark sssdarsch!"],
+   ["Krusko", "What did he mumble, Vargas? I never get that lingo."],
+   ["Vargas", "The greenskin has given orders that all witnesses must die, so that the invasion is not endangered."],
+   ["Targod", "We should withdraw, we have seen enough. But wait... there is somebody else."],
+   ["Skarla", "By their colours they are loyal to the crown. They are running straight into the clutches of those murderous beasts."],
+   ["Raven", "This does not look like a friendly welcome. Have your weapons ready and take the wounded into the middle."],
+   ["Targod", "Upon my soul, that is Prince Raven. We must stand by him, even if our cover goes to the devil."]
+  ],
+  "stseq27": [
+   ["Skeleton Lord", "I will see to it that you do not cross our path again."],
+   ["Berettar", "Now things are livening up after all!"]
+  ],
+  "stseq28": [
+   ["Bargana", "Now we have them! Now we flatten the courtiers. The beauty is mine - maybe she will do as a wife - or something else. Haha"],
+   ["Krusko", "We still have a score to settle. Kill the leaders last, so that they suffer longer."],
+   ["Bargana", "Now we are in trouble, my prince. This nightmare of a battleship is far superior to us."],
+   ["Nyana", "Can't we flee?"],
+   ["Skarla", "The heavy artillery would blow us to pieces if we so much as tried. We were lucky to be too close when they noticed us."],
+   ["Raven", "Then attack is the only way out. Charge!"],
+   ["Cerano", "This 'straight through the middle' turns up as the last way out alarmingly often - for my taste, at least."],
+   ["Berettar", "Moaning does not help. Everybody lend a hand, this time there are too many even for me."]
+  ],
+  "stseq29": [
+   ["N'Luurgh No. 1", "Drosnarrh Mbworgh?"],
+   ["Bargana", "So what? Let them run to their doom."]
+  ],
+  "stseq30": [
+   ["Nyana", "Where shall we look now?"],
+   ["Raven", "According to the old tales there is a dungeon at the foot of the volcano. On the way here Skorlo told me that there really is something there."],
+   ["Berettar", "Then let us stop gossiping like washerwomen, go there and have a look."],
+   ["Armitas", "I sense a powerful enemy. Be on your guard."]
+  ],
+  "stseq31": [
+   ["Raven", "I hope we find the one we are looking for here - if not, we turn back at once and see to things at home."]
+  ],
+  "stseq33": [
+   ["Raven", "The lava is cutting off our way to the boat. We pull back as fast as we can. Hurry!"],
+   ["Cerano", "We must avoid every fight, or we will burn our backsides badly."],
+   ["Berettar", "Who singes whose backside here is not settled yet!"]
+  ],
+  "stseq34": [
+   ["Raven", "We only just made it. Now we are going home."]
+  ],
+  "stseq35": [
+   ["Raven", "The cave gets wider here. Watch all sides, but take care not to lose sight of each other."],
+   ["Armitas", "I have the feeling that somebody is watching us. His mental energy drifts through this dark vault like a breath of ice."],
+   ["Durgham", "Welcome to your grave! Your road ends here, son of Werthas. Prepare to die. Your death gives me back my good name."],
+   ["Berettar", "Don't count your chickens before they are hatched, joker. You would not be the first to choke on his big mouth."],
+   ["Nyana", "Show your face if you dare. Only cowards hide in the dark. Kindly fight like a man."],
+   ["Cerano", "That rat will not do us the favour of facing us in a fair, open fight, or he would not be the head turnkey of a hole like this."],
+   ["Durgham", "You are known for your provoking speeches, but here you dance to my tune, here my rules apply. We are waiting for you."]
+  ],
+  "stseq36": [
+   ["Pomlorz", "Stop, do not hurt us! We are only honest thieves looking for the glittering stones we believe to be here. We were just leaving."],
+   ["Raven", "Easy, easy. So you know the way out, my friend?"],
+   ["Pomlorz", "Yes, it is in the south. But the key to it must still be hidden in one of the chests."],
+   ["Raven", "Then we will look for it, and you come out with us - together we have a better chance."]
+  ],
+  "stseq37": [
+   ["Raven", "What is this? I cannot move any more ... "],
+   ["Dark Mage", "Enough of these disturbances! Son of Werthas, I am taking you to a safe place until your fate has been decided."]
+  ],
+  "stseq38": [
+   ["Raven", "Who are you, and what do you want?"],
+   ["Bardolo", "Be quiet. I want to break out of here before these sadists kill me - like all the others. Any help is welcome."],
+   ["Raven", "Then let us go. I have nothing to lose."],
+   ["Bardolo", "There must be another prisoner somewhere. The guards speak of him with great respect. We could use him as reinforcement."]
+  ],
+  "stseq39": [
+   ["Xhor", "What...? Well, if it isn't the little heir to the throne! How did you get into this den, Raven?"],
+   ["Raven", "Save your irony. If we do not hurry, that is the end of the crown and of the one who wears it. Come, we can talk later."],
+   ["Bardolo", "You know each other?... Never mind, we must go on. You can talk as much as you like later. Listen - the alarm has been raised. Let's get out of here."],
+   ["Jailer", "Block the exits! Cell no. 1 has been opened by force."]
+  ],
+  "stseq40": [
+   ["Nyana", "Xhor! It really is you. I knew that we would meet again. Nothing shall ever part us again."],
+   ["Xhor", "It is good to see you, Nyana. Yes, indeed - nothing and nobody shall ever come between us again."],
+   ["Armitas", "These events show that the power of the white brotherhood is by no means as insignificant as some would like it to be."],
+   ["Raven", "Yes, I believe we are now a small army that can hold its own even against the power of hell."],
+   ["Cerano", "We should not stay here too long. Time is pressing, and we have only one single chance - to reach Morgana before the enemy does."]
+  ],
+  "stseq41": [
+   ["Zurgud", "Looks as if we are needed, men."]
+  ],
+  "stseq44": [
+   ["Nurdog", "Kill you now..."]
+  ],
+  "stseq45": [
+   ["Schmurg", ".. and then eat."]
+  ],
+  "stseq46": [
+   ["Griffon", "Oouuhhrrgg..."]
+  ],
+  "stseq47": [
+   ["Nyana", "The ground in this godforsaken place is getting rougher and rougher. Will we reach Morgana in time?"],
+   ["Raven", "The hardest part is even still ahead of us. All the same, we simply must manage to meet the government troops before the Masters do."],
+   ["Cerano", "And once again the path of insight leads us back to the point where it all began."],
+   ["Xhor", "I do not believe that we can just walk through this valley. There is something in the air."]
+  ],
+  "stseq48": [
+   ["Mountain Luurgh", "Grroouuuwwwll..."]
+  ],
+  "stseq49": [
+   ["Mountain Luurgh", "Ffaarrrrchch..."]
+  ],
+  "stseq50": [
+   ["Mountain Luurgh", "Iiiieeehhh..."]
+  ],
+  "stseq51": [
+   ["Mountain Luurgh", "Booorrghuunn..."]
+  ],
+  "stseq55": [
+   ["Mountain Luurgh", "Aaieehhh..."]
+  ],
+  "stseq56": [
+   ["Berettar", "There you have the fellows that smelled so strong a while ago. If you ask me, they look like a whole lot of trouble."],
+   ["Cerano", "You have to give them this - they always come up with something new. Only the bosses dodge taking a beating themselves now and then."],
+   ["Nyana", "Good heavens! What is that?"],
+   ["Xhor", "Mountain Luurghs! They were all we still needed for our collection."]
+  ],
+  "stseq57": [
+   ["Xhor", "This is a strange lot here. Has this order been around for long?"],
+   ["Cerano", "I have never heard of these zealots."],
+   ["Raven", "For the moment that can be all the same to us, as long as this shortcut gives us a chance to get home in time!"],
+   ["Armitas", "Beware of this kind of piety. Here they pray to the wrong gods."]
+  ],
+  "stseq58": [
+   ["Mage Master", "Convert them! Disobedience will not be tolerated."],
+   ["Berettar", "Tut, tut, tut... They never give up, do they? Poor madmen, you had better clear off, or the fur will fly."],
+   ["Nyana", "The dance begins."],
+   ["Raven", "Up and at them!"]
+  ],
+  "stseq59": [
+   ["Dark Mage", "Give up and open your hearts to the true teaching of universal and inevitable chaos."],
+   ["Werthas", "Go back to the devil who sent you. Otherwise we shall have to help you along."],
+   ["Raven", "Father! Thank heavens, we are not too late. But where are the troops of the defenders?"],
+   ["Cerano", "I have the uneasy feeling that we see them before us in all their glory - and not for much longer, it seems."],
+   ["Werthas", "Here come even more of the traitors. Come on then, it makes no difference any more."],
+   ["Xhor", "I had a feeling it would turn out like this. You really have not changed much since we last met."],
+   ["Werthas", "Spare us your mockery. What you have done to us all is quite enough. But now we will put an end to it."],
+   ["Berettar", "It seems the old man is on the warpath."],
+   ["Tscharkas", "Now that is enough, you old mule. Be glad that the youngsters are back at last. That puts new life into these old bones."]
+  ],
+  "stseq60": [
+   ["Werthas", "Not bad, boys. Maybe you will amount to something after all!"],
+   ["Xhor", "Well, I never! For once Father did not grumble."],
+   ["Raven", "You do miss it somehow, don't you?"]
+  ],
+  "stseq61": [
+   ["Berettar", "All gone already? It was just starting to be fun."],
+   ["Raven", "I can feel that there is somebody else here. Stay alert, people."]
+  ],
+  "stseq66": [
+   ["Raven", "You cannot see your hand in front of your face here. Xhor?"],
+   ["Xhor", "Yes, what is it?"],
+   ["Raven", "There are armouries down here that are worth a visit. How about it?"],
+   ["Berettar", "I cannot smell any enemies - but I can feel that they are there."],
+   ["Cerano", "We should be prepared for anything. Anyone who commands a dome of energy like this has other niceties in store."]
+  ],
+  "stseq67": [
+   ["Raven", "Up we go! I hope we finally get to see the one who is pulling the strings."]
+  ],
+  "stseq68": [
+   ["Xhor", "Here we are - and not a second too soon, it seems."],
+   ["Nyana", "What is that?"],
+   ["Raven", "Let us clean up among the enemies first, then we will see."],
+   ["Berettar", "Them or us. The hour of decision has come."],
+   ["Armitas", "So at last we meet face to face, Eminence of Hell."],
+   ["Dark Emperor", "All who are doomed to die are granted this sight. Why not you as well?"],
+   ["Cerano", "Ever looked in a mirror?"]
+  ],
+  "stseq70": [
+   ["Flame Souls", "..."]
+  ],
+  "stseq71": [
+   ["Vampires", "AAARRRHHRG"]
+  ],
+  "stseq72": [
+   ["Ghouls", "GRRRRRR..."]
+  ]
+ },
+ "infos": {
+  "info0": "A hermit, formerly the first thinker in the realm of Morgan. His kind nature and strength of character make him a source of power and help.",
+  "info1": "The royal executioner. Shunned by all because he enjoys his work, he lives up to his reputation in open battle, too.",
+  "info2": "A scholar and the latest graduate of the Academy of Universal Arts. His rank as royal jester opens up many ways for him to develop.",
+  "info3": "A former mercenary who was led astray by his dishonourable discharge from the troops. Speciality: leaving no witnesses at all.",
+  "info4": "A murderous robber of unknown origin whose face no living soul has ever seen. Rumour has it that a well-known figure hides behind the mask...",
+  "info5": "One of the undead, feared for his hunger for the flesh of the living. His bite turns his victims into his own kind.",
+  "info6": "A merciless hunter of the night whose furious attacks leave his victims faint from loss of blood.",
+  "info7": "The spirits of former priests of the black arts who were refused admission to the order.",
+  "info8": "The king of the trolls and friend of the white mages wants to finish off his worst enemy and will be grateful for any help.",
+  "info9": "The tribal prince of the Barani refuses to swear allegiance to the ruling house that wants to forbid him the slave trade.",
+  "info10": "A murderous robber of unknown origin whose face no living soul has ever seen. Rumour has it that a well-known figure hides behind the mask...",
+  "info11": "The leaders of the hunting parties act on their own, enjoy the trust of their tribal prince and blindly give their lives at his command.",
+  "info12": "The leaders of the hunting parties act on their own, enjoy the trust of their tribal prince and blindly give their lives at his command.",
+  "info13": "The leaders of the hunting parties act on their own, enjoy the trust of their tribal prince and blindly give their lives at his command.",
+  "info14": "The tribal prince of the Barani refuses to swear allegiance to the ruling house that wants to forbid him the slave trade.",
+  "info15": "Giant rodents which, at the smell of blood, usually attack in droves and in a blind rage anything that gets in their way.",
+  "info16": "The leaders of the hunting parties act on their own, enjoy the trust of their tribal prince and blindly give their lives at his command.",
+  "info17": "The former first knight at the court of King Werthas has devoted himself to the negative powers for years and has served as their henchman ever since.",
+  "info18": "Desert dwellers that soak up heat on glowing stones by day so that they can stalk their victims at night.",
+  "info19": "They are found near warm waters and can hunt on land as well as (which they prefer) in the water.",
+  "info20": "A confidant of the Dark Knight and second in command of his forces on campaigns.",
+  "info21": "The lord of Castle Brodbar is the guardian of a gruesome secret dungeon of the black guild.",
+  "info22": "He is the last line of defence before his master and ready to sacrifice himself without question if the situation demands it.",
+  "info23": "He commands the guards of the fort before the gates of Castle Brodbar. Retreat is unthinkable for him - he would rather die.",
+  "info24": "As the last detachment they man the towers of the whole fortress to drive back any intruders.",
+  "info25": "As the last detachment they man the towers of the whole fortress to drive back any intruders.",
+  "info26": "To avenge the destruction of their nests on the mountainside, single clans of these birds of prey raid the castle now and then.",
+  "info27": "The guardian travels between the dimensions and uses the souls of the murdered to strengthen the tunnel between his planes of existence.",
+  "info28": "A confidant of the Dark Knight and second in command of his forces on campaigns.",
+  "info29": "A former royal admiral, officially outlawed for acting on his own authority, but in truth in the service of the white mages.",
+  "info30": "Targod's companion and first mate of the light warship 'Renewal'. She is the only one on board who knows of his role as a double agent.",
+  "info31": "The leader of a troop of cold-blooded Kroohul from the northern Sea of Mist has been charged by his race with conquering southern regions.",
+  "info32": "By order of rank the second highest of the non-humans here is both deputy commander and leader of the Muur'Than.",
+  "info33": "The hated pirate leader of the Sea of Morgan, whose deeds are a trail of blood in the history of seafaring, betrays Morgan to the Kroohul.",
+  "info34": "He is a lieutenant on Bargana's ship and, as commander of the boarding party, has earned a name as a merciless butcher.",
+  "info35": "Krusko's shadow when it comes to looting, and the only man of Morgan who has mastered the language of the Kroohul.",
+  "info36": "After another step in the diabolical metamorphosis into a dark master, the enemy from the cave returns, thirsting for revenge.",
+  "info37": "A fighting reptile bred from the Muur'Than that leads its own kind into battle with self-destructive aggression.",
+  "info38": "The hated pirate leader of the Sea of Morgan, whose deeds are a trail of blood in the history of seafaring, betrays Morgan to the Kroohul.",
+  "info39": "Stone statues that are spread over the island as guardians and can be raised to a semblance of life by negative magic.",
+  "info40": "Stone statues that are spread over the island as guardians and can be raised to a semblance of life by negative magic.",
+  "info41": "Stone statues that are spread over the island as guardians and can be raised to a semblance of life by negative magic.",
+  "info42": "Giant scorpion-like insects that live in the cracks and crevices of the hot volcanic rock. They are the secret rulers of the island.",
+  "info43": "Local governor, appointed by the dark masters themselves, and guardian of the high-security prison at the foot of the volcano.",
+  "info44": "Leader of a horde of gnomes that looks for gemstones, mostly in underground vaults, and avoids all contact with other beings.",
+  "info45": "An outcast master of the inner circle of the dark mages who sees the capture of Raven as his chance to be restored to favour.",
+  "info46": "They are the guardians of the underworld and can see in the dark. A magic field keeps healing them all the time.",
+  "info47": "A tribal prince from the wild northern highlands who wants to free his people from the yoke of the dark lords and urgently seeks help.",
+  "info48": "Master of a prison from which nobody has ever escaped alive. He likes to look after his 'charges' in person.",
+  "info49": "The section head of the upper floor has the special task of blocking the exit when somebody tries to escape.",
+  "info50": "The warders on duty patrol all the corridors and stay in the guardrooms, ready for an alarm.",
+  "info51": "The warders on duty patrol all the corridors and stay in the guardrooms, ready for an alarm.",
+  "info52": "The warders on duty patrol all the corridors and stay in the guardrooms, ready for an alarm.",
+  "info53": "The warders on duty patrol all the corridors and stay in the guardrooms, ready for an alarm.",
+  "info54": "The warders on duty patrol all the corridors and stay in the guardrooms, ready for an alarm.",
+  "info55": "As regional prince of the north-western territories of Morgan and permanent member of the council at court, his loyalty is a vital support of the crown.",
+  "info56": "An outcast master of the inner circle of the dark mages who sees the capture of Raven as his chance to be restored to favour.",
+  "info57": "A race of flying creatures unknown in Morgan. Their catlike agility and the speed of a bird of prey make them extremely dangerous.",
+  "info58": "Leader of a hunting party of the Tronks, a half-intelligent race of cannibals. He bears the name of honour 'Skull Collector'.",
+  "info59": "Leader of a hunting party of the Tronks, a half-intelligent race of cannibals. He bears the name of honour 'Bone Eater'.",
+  "info60": "Leader of a hunting party of the Tronks, a half-intelligent race of cannibals. He bears the name of honour 'Jaw Cracker'.",
+  "info61": "The dreaded lizard man of eastern Morgan. His speciality is setting traps and mercilessly hunting his victims to death.",
+  "info62": "Member of the Ring of Five, whose aim is the complete subjugation of the planet Draghkar.",
+  "info63": "Prayer leader of a new order whose work is to prepare the seizure of power in Morgan by the dark mages.",
+  "info64": "Prayer leader of a new order whose work is to prepare the seizure of power in Morgan by the dark mages.",
+  "info65": "Prayer leader of a new order whose work is to prepare the seizure of power in Morgan by the dark mages.",
+  "info66": "Prayer leader of a new order whose work is to prepare the seizure of power in Morgan by the dark mages.",
+  "info67": "Prayer leader of a new order whose work is to prepare the seizure of power in Morgan by the dark mages.",
+  "info68": "Member of the Ring of Five, whose aim is the complete subjugation of the planet Draghkar.",
+  "info69": "One of the five masters of the inner circle. He sees to it in person that the resistance of those loyal to the crown is broken for good.",
+  "info70": "A reservist of the royal guard. He leads a militia unit, the last line of defence of Morgana.",
+  "info71": "Armoured rider from the steppe of Kwar. Their religion of submission has turned them into almost perfect fighting machines.",
+  "info72": "Warrior of the dark mages' guard. They wear hover suits of unknown origin which give them a great advantage in flat country.",
+  "info73": "Consecrated master of ceremonies of the Thorgulls. His magic adds to their strength of arms until they are all but invincible.",
+  "info74": "Beings of materialised cosmic energy. An unknown power sends them to support the attackers.",
+  "info75": "Keeper of a field of pure energy with which the dark emperor wants to open a gate between the dimensions.",
+  "info76": "Bodyguards and constant companions of the dark emperor. They answer for their task with their very existence.",
+  "info77": "Usurper of all negative power in Morgan. After the defeat of the Guild of Five he wants to use his ultimate weapon: hell itself.",
+  "info78": "Prince and only legitimate son of King Werthas. His charisma and his power to inspire others make him a born leader and general.",
+  "info79": "The princess from the distant land of Xanxac is an Amazon who, as the companion of Xhor, lives under constant threat.",
+  "info80": "The eldest son of King Werthas is a man of strong, unbending character who all too often gives free rein to his love of independence."
+ },
+ "deaths": {
+  "death0": ["Armitas", "So this is how it ends, without ever having seen the light of wisdom."],
+  "death1": ["Berettar", "The time has come! The Reaper is reaching out his hand for me..."],
+  "death2": ["Cerano", "If life no longer needs me, then we must part now, Raven. Good luck on the road ahead of you!"],
+  "death3": ["Henchman", "We will meet again in hell..."],
+  "death4": ["Ghorlan", "This time you are the winner! But the hour of revenge will come..."],
+  "death5": ["Ghoul", "Uuuurrrghhh!"],
+  "death6": ["Vampire", "As long as your flesh is warm, we will come back to haunt you..."],
+  "death7": ["Flame Soul", "You cannot escape your fate..."],
+  "death8": ["Keulosso", "It seems it is not to be that good rules the world..."],
+  "death9": ["Rangor", "The shame of it! A free son of the desert is defeated by pampered townsfolk."],
+  "death10": ["Ghorlan", "You have beaten me again! But you cannot live for ever either!"],
+  "death11": ["Lt. Barani", "The maggots will eat you for this, you insolent pack!"],
+  "death12": ["Lt. Barani", "At last I may enter the realm of my ancestors."],
+  "death13": ["Lt. Barani", "I bow before so much courage...Aaaahhhhh."],
+  "death14": ["Rangor", "The shame of it! A free son of the desert is defeated by pampered townsfolk."],
+  "death15": ["Desert Rat", "Ffffiiiieeehhhh..."],
+  "death16": ["Lt. Barani", "Cheats! Anyone who fights that well should look like a warrior, too, and not like a bunch of fools and children."],
+  "death17": ["Dark Knight", "Now that the veil falls over my eyes I see how wicked my deeds were. Here, take my sword."],
+  "death18": ["Rock Worm", "Liiaaaaeeechhh..."],
+  "death19": ["Serpent", "Zzzsssschhaarrgh..."],
+  "death20": ["", "Mercy, Prince Raven! We were misinformed, and our attack struck the wrong man. Give us a chance to make up for it."],
+  "death21": ["Governor", "So you have made it after all. Then enter the chambers of the Master, if you have the courage... Harharharhar"],
+  "death22": ["1st Guard Officer", "Come on, you cowards, put an end to the game."],
+  "death23": ["2nd Guard Officer", "Go to hell! I hope you drown like rats."],
+  "death24": ["Guard Reserve Leader", "They are too strong, we must withdraw."],
+  "death25": ["Guard Reserve Leader", "They are too strong, we must withdraw."],
+  "death26": ["Falcon Leader", "Krraaaaagghhhh..."],
+  "death27": ["Skeleton Master", "What fools you are. You cannot kill me at all, you only make me stronger every time."],
+  "death28": ["Urbos", "What have I done to you, Masters, that you humble me so? The trap has been sprung, the sacrifice prepared...Aaahhh..."],
+  "death29": ["Targod", "Aaargh...The dog got me. Skarla, tell Prince Raven that his brother and the black mages......."],
+  "death30": ["Skarla", "I was always so afraid that you would have to go before me, Targod. Now I am leaving you. In the end chaos was stronger than love after all."],
+  "death31": ["N'Luurgh 1", "Molchs'naradal Uyhdo sfaarnaumgihlk nar ...kroohuul..aech..."],
+  "death32": ["N'Luurgh 2", "Braaghul..... braaghuuul oed'em sindfdrarsch"],
+  "death33": ["Bargana", "Go on, kill me! My soul will return, and with it all the demons of the beyond."],
+  "death34": ["Krusko", "I hope I take enough of you with me to the grave so that I need not go to hell alone."],
+  "death35": ["Vargas", "The greenskins will seize power and destroy you all. Long live the brotherhood..."],
+  "death36": ["Skeleton Lord", "Death is my ally. Your efforts are in vain, your fate is sealed!"],
+  "death37": ["Nasarag'Than", "Brouuuuhhhgrrr..."],
+  "death38": ["Bargana", "Go on, kill me! My soul will return, and with it all the demons of the beyond."],
+  "death39": ["Rock Man", "The Mother will devour you and turn you into what we are. Your fight is lost, give up."],
+  "death40": ["Rock Man", "Fools, to think that you can conquer nature."],
+  "death41": ["Rock Man", "The Master will lay my stone upon your bones."],
+  "death42": ["Karaoki", "Krschss...hiijeehk"],
+  "death43": ["Androndor", "Ridiculous little creatures, that is what you are. Luck will not help you much longer. The one you seek is in a safe place."],
+  "death44": ["Pomlorz", "And there were so many more pretty stones I wanted to steal..."],
+  "death45": ["Durgham", "You will bitterly regret raising your hand against a master in the service of the true lords of this world...No, don't.., I...my lord...aaahhh"],
+  "death46": ["Cave Dragon", "Groouuwhhwwwl..."],
+  "death47": ["Bardolo", "It was worth a try, wasn't it? Good luck, I am done for."],
+  "death48": ["Jailer", "Nobody gets out of here. Only over my dead body....aaaahhhh."],
+  "death49": ["Head Warder", "The shame of it. A few lousy prisoners ruin my career. I will not survive this."],
+  "death50": ["Warder", "All rebellion against us is pointless."],
+  "death51": ["Warder", "Back into your cells, or you will be sorry."],
+  "death52": ["Warder", "Have you no respect for your masters...don't..uuuhhh."],
+  "death53": ["Warder", "If only we had done away with you at once....."],
+  "death54": ["Warder", "Damned devils in human shape, will you..eecchh"],
+  "death55": ["Zurgud", "All over! Tell old warhorse Werthas that I defended our common cause to my last breath."],
+  "death56": ["Durgham", "You will bitterly regret raising your hand against a master in the service of the true lords of this world...No, don't.., I...my lord...aaahhh"],
+  "death57": ["Griffon Leader", "Ooouuwwll..iieeeckk"],
+  "death58": ["Halrog", "Halrog dead soon... ...not good, Halrog want eat many more enemies...many pretty skulls..."],
+  "death59": ["Nurdog", "Come... me not coward..you very strong, you good bones, not broken..thick skulls, must smash....Aaarrrgghhhh...."],
+  "death60": ["Schmurg", "Me not dead yet..not dead yet.....not yet..oooohh.."],
+  "death61": ["Mountain Luurgh", "Ahoouuuuwwwlll..."],
+  "death62": ["Dark Mage", "You cannot defeat us! Any resistance only delays your conversion for nothing. To judge you will be our reward, your death will bring us back."],
+  "death63": ["Blood Monk No. 1", "If you reject gentle persuasion, I will just have to preach with more vigour!"],
+  "death64": ["Blood Monk No. 2", "Take your time with the true faith. I remain at your service."],
+  "death65": ["Blood Monk No. 3", "Forgive my clumsiness, but do not give up hope!"],
+  "death66": ["Death Monk", "Do see reason, this stubbornness bars you from the true teaching."],
+  "death67": ["Hell Monk", "Then remain infidels until the demons of the underworld take care of your bodies."],
+  "death68": ["Dark Mage", "You cannot defeat us! Any resistance only delays your conversion for nothing. To judge you will be our reward, your death will bring us back."],
+  "death69": ["Mage Master", "How dare you mortals reject one of the Brotherhood of Five? You have picked a fight with the future lords of the world."],
+  "death70": ["Sergeant", "For king, people and country..."],
+  "death71": ["Thorgull Leader", "The spirit of the endless steppe takes me to itself."],
+  "death72": ["Kranghal Leader", "The sphere will give birth to us again. Our rule is inevitable."],
+  "death73": ["High Priest", "Only mortals cling to life as you do, you poor wretches!"],
+  "death74": ["Gorgol", "Sssshhhhhhhtttt..."],
+  "death75": ["Sphere Guardian", "The work is not done - forgive me, master!"],
+  "death76": ["Hell Guard Leader", "Life to the emperor, death to the enemy!"],
+  "death77": ["Dark Emperor", "Know then, children of the universe: no power is greater than mine, and your fate lies in my hand - eternal death!"],
+  "death78": ["Raven", "Forgive me, Father. I have failed to uphold the realm, the throne and the honour of our kingdom."],
+  "death79": ["Nyana", "Xhor, help me! The wings of death are carrying me away."],
+  "death80": ["Xhor", "Help! The wings of death are carrying me away."]
+ }
+}

@@ -1,0 +1,950 @@
+/* The flat part of the 3D view: a manuscript along the lower edge, dark plates, pages of parchment.
+   All measures are for a window of 1600 x 900; --scale lets them grow and shrink together. */
+@font-face {
+  font-family: Garamond;
+  font-weight: 600;
+  src: url(fonts/garamond600.woff2);
+}
+@font-face {
+  font-family: Garamond;
+  font-weight: 500;
+  font-style: italic;
+  src: url(fonts/garamond500i.woff2);
+}
+@font-face {
+  font-family: Garamond;
+  font-weight: 600;
+  font-style: italic;
+  src: url(fonts/garamond600i.woff2);
+}
+@font-face {
+  font-family: Plain;
+  font-weight: 600;
+  src: url(fonts/sans600.woff2);
+}
+
+.view3d {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  overflow: hidden;
+  background: #0d0f0c;
+}
+.view3d[hidden],
+.hud [hidden] {
+  display: none !important;
+}
+.view3d > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+
+.hud {
+  --ivory: #fff0ce;
+  --brass: #f4d087;
+  --ink: #301d11;
+  --brown: #5b3716;
+  --red: #8c1f17;
+  --rule: #89613866;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+  color: var(--ink);
+  font:
+    600 18px Garamond,
+    Georgia,
+    serif;
+}
+.hud * {
+  box-sizing: border-box;
+}
+.hud .flat {
+  position: absolute;
+  inset: 0;
+}
+.hud .flat.hushed > * {
+  visibility: hidden;
+}
+.hud .icon {
+  width: 1em;
+  height: 1em;
+  display: block;
+  flex: none;
+}
+.hud button {
+  pointer-events: auto;
+  cursor: pointer;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+}
+.hud button:disabled {
+  cursor: default;
+}
+.hud button:focus-visible {
+  outline: 2px solid var(--ivory);
+  box-shadow: 0 0 0 4px #000;
+}
+
+/* Corners everything hangs on. They are layers of their own: the browser shifts them and draws nothing anew. */
+.hud .at {
+  position: absolute;
+  width: 0;
+  height: 0;
+  transform: scale(var(--scale));
+  will-change: transform;
+}
+.hud .at > * {
+  position: absolute;
+}
+.hud .top-left {
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+}
+.hud .top-right {
+  right: 0;
+  top: 0;
+  transform-origin: 100% 0;
+}
+.hud .bottom-left {
+  left: 0;
+  bottom: 0;
+  transform-origin: 0 100%;
+}
+.hud .bottom-right {
+  right: 0;
+  bottom: 0;
+  transform-origin: 100% 100%;
+}
+.hud .top-middle {
+  left: 50%;
+  top: 0;
+  transform-origin: 0 0;
+}
+.hud .bottom-middle {
+  left: 50%;
+  bottom: 0;
+  transform-origin: 0 100%;
+}
+.hud .centre {
+  left: 50%;
+  top: 50%;
+  transform-origin: 0 0;
+}
+
+/* Dark plates with an edge of brass */
+.hud .plate {
+  color: var(--ivory);
+  background: linear-gradient(#2a2016, #17110b);
+  border: 1.35px solid #c8a25c;
+  box-shadow:
+    inset 0 0 0 3px #15100a,
+    inset 0 0 0 3.7px #7d6b45,
+    0 3px 9px #000a;
+  clip-path: polygon(
+    6px 0,
+    calc(100% - 6px) 0,
+    100% 6px,
+    100% calc(100% - 6px),
+    calc(100% - 6px) 100%,
+    6px 100%,
+    0 calc(100% - 6px),
+    0 6px
+  );
+}
+.hud .bar {
+  right: 14px;
+  top: 14px;
+  width: max-content;
+  display: flex;
+  gap: 7px;
+}
+.hud .bar button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 42px;
+  padding: 0 17px 0 15px;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.hud .bar .icon {
+  font-size: 23px;
+}
+.hud .bar button:hover {
+  filter: brightness(1.3);
+}
+.hud .bar .on {
+  background: linear-gradient(#6b4a12, #4a320a);
+  color: #fff;
+}
+
+.hud .bar .sign {
+  padding: 0 9px;
+}
+.hud .bar .sign.on {
+  color: var(--ivory);
+  background: linear-gradient(#2a2016, #17110b);
+}
+.hud .bar .sign:not(.on) {
+  color: #8c8066;
+  background:
+    linear-gradient(to top right, #0000 47%, #b5402c 47%, #b5402c 53%, #0000 53%), linear-gradient(#2a2016, #17110b);
+}
+
+/* Above in the middle: somebody else plays */
+.hud .spectator {
+  left: -330px;
+  top: 14px;
+  width: 440px;
+  padding: 9px 14px 11px;
+  pointer-events: auto;
+}
+.hud .spectator p {
+  margin: 0 0 8px;
+  font: italic 500 20px/24px Garamond;
+  text-align: center;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+.hud .spectator .note {
+  font-size: 16px;
+  opacity: 0.8;
+}
+.hud .spectator .note:empty {
+  display: none;
+}
+.hud .spectator div {
+  display: flex;
+  gap: 8px;
+}
+.hud .spectator button {
+  flex: 1 1 auto;
+  height: 32px;
+  font-size: 17px;
+  text-align: center;
+  border: 1px solid #7d6b45;
+  background: #0005;
+}
+.hud .spectator button:hover {
+  filter: brightness(1.4);
+}
+
+.hud .spectator .news {
+  color: #fff;
+  background: linear-gradient(#6b4a12, #4a320a);
+}
+
+/* At the right edge: talking to the language model that plays */
+.hud .parley {
+  right: 14px;
+  top: 66px;
+  width: 400px;
+  height: 470px;
+  padding: 12px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  pointer-events: auto;
+  font-size: 18px;
+}
+.hud .parley header,
+.hud .parley form {
+  display: flex;
+  gap: 8px;
+}
+.hud .parley button {
+  height: 32px;
+  padding: 0 12px;
+  font-size: 17px;
+  text-align: center;
+  border: 1px solid #7d6b45;
+  background: #0005;
+}
+.hud .parley header button:not(:last-child) {
+  flex: 1 1 auto;
+}
+.hud .parley button.on {
+  background: linear-gradient(#6b4a12, #4a320a);
+  color: #fff;
+}
+.hud .parley button:hover {
+  filter: brightness(1.4);
+}
+.hud .parley .said {
+  flex: 1 1 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #7d6b45 #0000;
+  user-select: text;
+}
+.hud .parley p {
+  margin: 0 0 8px;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.hud .parley .news,
+.hud .parley .heard {
+  color: var(--brass);
+}
+.hud .parley .plan,
+.hud .parley .state {
+  font: italic 500 16px/1.25 Garamond;
+  opacity: 0.8;
+}
+.hud .parley .state {
+  margin: 0;
+}
+.hud .parley .state:empty {
+  display: none;
+}
+.hud .parley .lesson {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.hud .parley input {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 32px;
+  padding: 0 10px;
+  font: inherit;
+  color: inherit;
+  border: 1px solid #7d6b45;
+  background: #0007;
+}
+.hud .parley input::placeholder {
+  color: #fff0ce90;
+}
+
+/* Upper left: round, turn, gold */
+.hud .banner {
+  left: 4px;
+  top: 2px;
+  width: 406px;
+  height: 94px;
+  color: var(--ivory);
+  text-shadow:
+    0 1px 2px #000c,
+    0 0 5px #0008;
+  background: url(../images/a_banner.webp) 0 0 / 100% 100%;
+  filter: drop-shadow(0 4px 5px #0007);
+}
+.hud .banner.foe {
+  background-image: url(../images/a_banner_foe.webp);
+}
+.hud .banner span {
+  position: absolute;
+  top: 15px;
+  transform: translateX(-50%);
+  font-size: 20px;
+  white-space: nowrap;
+}
+.hud .banner .round {
+  left: 104px;
+}
+.hud .banner .turn {
+  left: 211px;
+}
+.hud .banner.foe .turn {
+  font-size: 18px;
+  top: 16px;
+}
+.hud .banner .gold {
+  left: 334px;
+  top: 14px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.hud .banner .gold img {
+  width: 21px;
+}
+.hud .banner .note {
+  left: 223px;
+  top: 47px;
+  font: italic 500 19px Garamond;
+  color: #ffe9b4;
+}
+.hud .banner .note.soon {
+  color: #ff9f80;
+}
+
+/* The manuscript along the lower edge */
+.hud .strip {
+  position: absolute;
+  inset: auto 0 0;
+  height: calc(144px * var(--scale));
+  pointer-events: auto;
+  filter: drop-shadow(0 -2px 5px #0008);
+}
+.hud .strip::before,
+.hud .strip::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: url(../images/a_strip.webp) 0 0 / calc(1600px * var(--scale)) 100%;
+}
+.hud .strip::before {
+  left: 0;
+  width: calc(1001px * var(--scale));
+}
+.hud .strip::after {
+  right: 0;
+  width: calc(100% - 1000px * var(--scale));
+  background-position: 100% 0;
+}
+
+.hud .face {
+  left: 12px;
+  bottom: 10px;
+  width: 188px;
+  height: 188px;
+  filter: drop-shadow(2px 3px 5px #0009);
+}
+.hud .face i,
+.hud .portrait i {
+  position: absolute;
+  inset: 7px;
+  background: #1a140d 50% / cover no-repeat;
+  box-shadow: inset 0 0 16px #0009;
+}
+.hud .face::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 26px solid transparent;
+  border-image: url(../images/a_mapframe.webp) 58 fill / 27px stretch;
+}
+
+.hud .who {
+  left: 340px;
+  bottom: 3px;
+  width: 318px;
+  height: 126px;
+}
+.hud .who h2 {
+  margin: 0;
+  font-size: 33px;
+  line-height: 36px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.hud .who h2.long {
+  font-size: 25px;
+}
+.hud .who p {
+  margin: 0;
+  font: italic 500 20px/24px Garamond;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.hud .who dl {
+  margin: 5px 0 0;
+  padding-top: 6px;
+  border-top: 1px solid #896138;
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  gap: 2px 14px;
+}
+.hud .who dl div,
+.hud .who dl button {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  white-space: nowrap;
+}
+.hud .who dt {
+  font: 600 17px Garamond;
+  color: var(--brown);
+}
+.hud .who dd {
+  margin: 0;
+  font: 600 18px Plain;
+}
+.hud .who dd u {
+  text-decoration: none;
+  color: #9a5a12;
+}
+.hud .who dd small {
+  font-size: 13px;
+  color: #7a5a38;
+}
+.hud .who dl button:hover dt {
+  text-decoration: underline;
+}
+.hud .who .big {
+  grid-template-columns: 1fr 1fr;
+  padding-top: 10px;
+}
+.hud .who .big dt {
+  font-size: 20px;
+}
+.hud .who .big dd {
+  font-size: 25px;
+}
+
+.hud .orders {
+  left: 668px;
+  bottom: 14px;
+  height: 114px;
+  display: flex;
+}
+.hud .orders button {
+  position: relative;
+  width: 103px;
+  height: 112px;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 5px;
+  color: #3d2614;
+  font: italic 500 21px/20px Garamond;
+  border-left: 1px solid #89613855;
+  text-align: center;
+}
+.hud .orders button:first-child {
+  border: 0;
+}
+.hud .orders .icon {
+  font-size: 47px;
+}
+.hud .orders button:hover:not(:disabled) {
+  background: #a8743022;
+}
+.hud .orders button:disabled {
+  opacity: 0.34;
+}
+.hud .orders .on {
+  background: linear-gradient(#b9813c3a, #b9813c12);
+  box-shadow:
+    inset 0 2px #89613899,
+    inset 0 -2px #89613899;
+}
+.hud .orders .on::before {
+  content: '';
+  position: absolute;
+  top: 1px;
+  border: 9px solid transparent;
+  border-top-color: #9b2620;
+}
+.hud .orders.many {
+  width: 362px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-content: space-between;
+}
+.hud .orders.many button {
+  width: auto;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 5px;
+  border: 0;
+  font-size: 17px;
+  white-space: nowrap;
+}
+.hud .orders.many .icon {
+  font-size: 23px;
+}
+.hud .orders.many .on::before {
+  display: none;
+}
+.hud .orders:empty::after {
+  content: attr(data-hint);
+  width: 350px;
+  align-self: center;
+  padding-left: 16px;
+  font: italic 500 19px/24px Garamond;
+}
+
+.hud .land {
+  left: 662px;
+  bottom: 3px;
+  width: 366px;
+  height: 123px;
+  padding-left: 8px;
+  border-left: 1px solid #89613855;
+}
+.hud .land table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font: 600 16px Plain;
+}
+.hud .land th {
+  padding: 0 2px 3px;
+  font: italic 500 15px/18px Garamond;
+  color: var(--brown);
+}
+.hud .land td {
+  padding: 3px 2px;
+  border-top: 1px solid var(--rule);
+}
+.hud .land td:first-child {
+  text-align: left;
+  font: 600 16px Garamond;
+  color: var(--brown);
+}
+.hud .land .closed {
+  color: #8d7a62;
+  font-size: 13px;
+}
+.hud .land .up {
+  color: #2f5c16;
+}
+.hud .land .down {
+  color: var(--red);
+}
+.hud .land p {
+  margin: 4px 0 0;
+  padding-top: 5px;
+  border-top: 1px solid var(--rule);
+  font: italic 500 18px/21px Garamond;
+  color: #6d1c12;
+  white-space: nowrap;
+}
+
+.hud .end {
+  left: -568px;
+  bottom: 10px;
+  width: 256px;
+  height: 128px;
+  display: flex;
+  align-items: center;
+  font: italic 600 26px/28px Garamond;
+  color: #3d2614;
+}
+.hud .end i {
+  flex: 0 0 102px;
+  height: 147px;
+  margin: -34px 14px -20px 6px;
+  background: url(../images/seal.webp) 50% 0 / contain no-repeat;
+  filter: drop-shadow(0 3px 4px #3008);
+  transition: transform 0.15s;
+}
+.hud .end:hover:not(:disabled) i {
+  transform: scale(1.05);
+}
+.hud .end:disabled {
+  color: #3d261499;
+}
+.hud .end:disabled i {
+  background-image: url(../images/seal_off.webp);
+}
+
+.hud .minimap {
+  left: -288px;
+  bottom: 7px;
+  width: 278px;
+  height: 134px;
+  pointer-events: auto;
+  cursor: pointer;
+}
+.hud .minimap canvas {
+  position: absolute;
+  left: 9px;
+  top: 9px;
+  width: 260px;
+  height: 116px;
+  border-radius: 9px;
+}
+.hud .minimap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url(../images/a_mapframe.webp) 0 0 / 100% 100%;
+  pointer-events: none;
+}
+
+/* Tactics and spells */
+.hud .card {
+  left: 704px;
+  bottom: 156px;
+  width: 250px;
+  padding: 7px 0;
+  pointer-events: auto;
+}
+.hud .card button {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  height: 42px;
+  padding: 0 16px;
+  font-size: 19px;
+}
+.hud .card button:hover {
+  background: #fff2;
+}
+.hud .card .icon {
+  font-size: 23px;
+}
+.hud .card .on {
+  color: var(--brass);
+}
+.hud .card .on::after {
+  content: '◆';
+  margin-left: auto;
+  font-size: 12px;
+}
+.hud .card small {
+  margin-left: auto;
+  font: 600 13px Plain;
+  color: #cdbb92;
+}
+.hud .card.wide {
+  left: 16px;
+  bottom: 208px;
+  width: 400px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.hud .card.wide button {
+  height: 40px;
+  padding: 0 13px;
+  font-size: 18px;
+  white-space: nowrap;
+}
+.hud .card .heads {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 4px;
+  padding: 2px 14px 6px;
+  border-bottom: 1px solid #f4d08740;
+  font-size: 16px;
+  color: #cdbb92;
+}
+.hud .card .heads i:last-child {
+  margin-left: auto;
+  font-size: 14px;
+}
+.hud .card .heads button {
+  width: auto;
+  min-width: 34px;
+  height: 28px;
+  padding: 0 9px;
+  justify-content: center;
+  font-size: 16px;
+  border-radius: 4px;
+}
+.hud .card .heads .on {
+  background: #c9a24b33;
+}
+.hud .card .heads .on::after {
+  display: none;
+}
+
+/* What comes and goes */
+.hud .notes {
+  position: absolute;
+  inset: 0;
+}
+.hud .tip {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 246px;
+  padding: 9px 15px 8px;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+.hud .tip > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.hud .tip b {
+  font-size: 22px;
+}
+.hud .tip i {
+  font: 600 17px Plain;
+  color: var(--brass);
+}
+.hud .tip .no {
+  font-size: 15px;
+  color: #ffb79f;
+}
+.hud .tip .more {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+  padding-top: 5px;
+  border-top: 1px solid #7d6b45;
+  font: 600 14.5px Plain;
+}
+.hud .call {
+  left: -500px;
+  top: -250px;
+  width: 1000px;
+  text-align: center;
+  font-size: 54px;
+  color: var(--ivory);
+  text-shadow:
+    0 2px 0 #000,
+    0 0 26px #000c,
+    0 0 6px #000;
+  opacity: 0;
+  transition: opacity 0.35s;
+}
+.hud .call.on {
+  opacity: 1;
+}
+.hud .call small {
+  display: block;
+  font: italic 500 23px Garamond;
+  color: var(--brass);
+}
+/* Below in the middle: who the eye is being shown while it flies over the land */
+.hud .caption {
+  left: -500px;
+  bottom: 74px;
+  width: 1000px;
+  margin: 0;
+  text-align: center;
+  font-size: 40px;
+  color: var(--ivory);
+  text-shadow:
+    0 2px 0 #000,
+    0 0 26px #000c,
+    0 0 6px #000;
+  opacity: 0;
+  transition: opacity 0.6s;
+}
+.hud .caption.on {
+  opacity: 1;
+}
+.hud .duel {
+  left: -240px;
+  top: 170px;
+  width: 480px;
+  height: 98px;
+  display: flex;
+}
+.hud .duel > div {
+  flex: 1;
+  padding: 10px 20px;
+}
+.hud .duel .right {
+  text-align: right;
+}
+.hud .duel b {
+  display: block;
+  font-size: 22px;
+}
+.hud .duel i {
+  font: 600 27px Plain;
+  color: #fff;
+}
+.hud .duel em {
+  display: block;
+  font: 600 14px Plain;
+  color: var(--brass);
+}
+.hud .duel .versus {
+  flex: 0 0 44px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  font-size: 38px;
+  color: var(--brass);
+}
+
+/* Badges over the figures */
+.hud .badges,
+.hud .figures,
+.hud .ties {
+  position: absolute;
+  inset: 0;
+}
+.hud .dyes {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+.hud .badge {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  cursor: pointer;
+  will-change: transform;
+}
+.hud .badge svg {
+  position: absolute;
+  left: calc(-70px * var(--zoom, 1));
+  top: calc(-70px * var(--zoom, 1));
+  width: calc(140px * var(--zoom, 1));
+  height: calc(110px * var(--zoom, 1));
+  overflow: visible;
+}
+.hud .badge svg * {
+  pointer-events: auto;
+}
+.hud .badge.chosen svg * {
+  pointer-events: none;
+}
+.hud .badge text {
+  font:
+    600 13px Plain,
+    'Segoe UI',
+    sans-serif;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+.hud .badge .serif {
+  font-family: Garamond, Georgia, serif;
+}
+.hud .ties i {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 60px;
+  height: calc(3.4px * var(--scale));
+  transform-origin: 0 50%;
+  background: linear-gradient(#15120c 28%, #f4d087 28% 72%, #15120c 72%);
+}
+.hud .hurt {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font: 600 28px Plain;
+  color: #ffb09a;
+  paint-order: stroke;
+  -webkit-text-stroke: 5px #1a0806;
+  animation: rise-number 1.5s linear forwards;
+}
+.hud .hurt.good {
+  color: #b8f0a0;
+  -webkit-text-stroke-color: #08170a;
+}
+@keyframes rise-number {
+  from {
+    transform: translate(var(--x), calc(var(--y) - 40px * var(--scale))) translateX(-50%) scale(var(--scale));
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    transform: translate(var(--x), calc(var(--y) - 78px * var(--scale))) translateX(-50%) scale(var(--scale));
+    opacity: 0;
+  }
+}

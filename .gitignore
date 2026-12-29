@@ -1,0 +1,36 @@
+# System and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+*.bak
+
+# Settings with secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build outputs
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+dist/
+build/
+out/
+coverage/
+
+# Local work folders
+_ext/
+_probe/
+
+# Godot
+morgan_godot/.godot/
+
+# Models and textures of the 3D view: a download of their own (README.md)
+morgan_3d/assets
+
+# Safety copies of the editor
+morgan_godot/data/dog_extracted/.backup/
+morgan_godot/data/campaigns/.backup/

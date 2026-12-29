@@ -1,0 +1,896 @@
+{
+  "spells": [
+    {
+      "id": 0,
+      "ds_offset": "0x79E8",
+      "name": "Eisregen",
+      "mp_cost": [
+        2,
+        4,
+        10
+      ],
+      "target_mode": 1,
+      "effect_type": 1,
+      "anim_id": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 3,
+          "ring_values": [
+            2,
+            2,
+            1
+          ]
+        },
+        {
+          "radius": 3,
+          "ring_values": [
+            3,
+            2,
+            2
+          ]
+        },
+        {
+          "radius": 4,
+          "ring_values": [
+            5,
+            3,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "ds_offset": "0x7A24",
+      "name": "Heilen",
+      "mp_cost": [
+        2,
+        4,
+        8
+      ],
+      "target_mode": 1,
+      "effect_type": 0,
+      "anim_id": 12,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      "anim_only_valid_targets": true,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 3,
+          "ring_values": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "radius": 3,
+          "ring_values": [
+            5,
+            4,
+            3
+          ]
+        },
+        {
+          "radius": 4,
+          "ring_values": [
+            7,
+            5,
+            3,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "ds_offset": "0x7A42",
+      "name": "Feuerbolzen",
+      "mp_cost": [
+        4,
+        8,
+        0
+      ],
+      "target_mode": 1,
+      "effect_type": 1,
+      "anim_id": 5,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 1,
+          "ring_values": [
+            4
+          ]
+        },
+        {
+          "radius": 1,
+          "ring_values": [
+            6
+          ]
+        },
+        null
+      ]
+    },
+    {
+      "id": 3,
+      "ds_offset": "0x7A60",
+      "name": "Donner",
+      "mp_cost": [
+        2,
+        4,
+        8
+      ],
+      "target_mode": 1,
+      "effect_type": 1,
+      "anim_id": 1,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": true,
+      "levels": [
+        {
+          "radius": 3,
+          "ring_values": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "radius": 3,
+          "ring_values": [
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "radius": 4,
+          "ring_values": [
+            4,
+            3,
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "ds_offset": "0x7BC8",
+      "name": "Feuerhauch",
+      "mp_cost": [
+        4,
+        8,
+        16
+      ],
+      "target_mode": 1,
+      "effect_type": 1,
+      "anim_id": 8,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 4,
+          "ring_values": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "radius": 4,
+          "ring_values": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "radius": 4,
+          "ring_values": [
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "ds_offset": "0x7ABA",
+      "name": "Feuerstrahl",
+      "mp_cost": [
+        2,
+        4,
+        8
+      ],
+      "target_mode": 1,
+      "effect_type": 1,
+      "anim_id": 1,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 2,
+          "ring_values": [
+            3,
+            1
+          ]
+        },
+        {
+          "radius": 3,
+          "ring_values": [
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "radius": 3,
+          "ring_values": [
+            5,
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "ds_offset": "0x7AD8",
+      "name": "Raketen",
+      "mp_cost": [
+        2,
+        4,
+        8
+      ],
+      "target_mode": 1,
+      "effect_type": 1,
+      "anim_id": 1,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 2,
+          "ring_values": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "radius": 2,
+          "ring_values": [
+            4,
+            2,
+            2
+          ]
+        },
+        {
+          "radius": 2,
+          "ring_values": [
+            5,
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "ds_offset": "0x7AF6",
+      "name": "Blenden",
+      "mp_cost": [
+        2,
+        4,
+        8
+      ],
+      "target_mode": 1,
+      "effect_type": 2,
+      "anim_id": 0,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 1,
+          "ring_values": [
+            1
+          ]
+        },
+        {
+          "radius": 2,
+          "ring_values": [
+            1,
+            1
+          ]
+        },
+        {
+          "radius": 3,
+          "ring_values": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "ds_offset": "0x7B14",
+      "name": "Gefrieren",
+      "mp_cost": [
+        4,
+        6,
+        10
+      ],
+      "target_mode": 1,
+      "effect_type": 2,
+      "anim_id": 9,
+      "frames": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        3,
+        4,
+        5,
+        6
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 1,
+          "ring_values": [
+            2
+          ]
+        },
+        {
+          "radius": 2,
+          "ring_values": [
+            3,
+            2
+          ]
+        },
+        {
+          "radius": 2,
+          "ring_values": [
+            4,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "ds_offset": "0x79CA",
+      "name": "Alle Heilen",
+      "mp_cost": [
+        4,
+        8,
+        16
+      ],
+      "target_mode": 0,
+      "effect_type": 7,
+      "anim_id": 12,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      "anim_only_valid_targets": true,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 1,
+          "ring_values": [
+            1
+          ]
+        },
+        {
+          "radius": 1,
+          "ring_values": [
+            2
+          ]
+        },
+        {
+          "radius": 1,
+          "ring_values": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "ds_offset": "0x7B32",
+      "name": "Feuer",
+      "mp_cost": [
+        4,
+        8,
+        16
+      ],
+      "target_mode": 1,
+      "effect_type": 1,
+      "anim_id": 7,
+      "frames": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 3,
+          "ring_values": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "radius": 3,
+          "ring_values": [
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "radius": 3,
+          "ring_values": [
+            5,
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "ds_offset": "0x7B6E",
+      "name": "Schild",
+      "mp_cost": [
+        2,
+        4,
+        8
+      ],
+      "target_mode": 1,
+      "effect_type": 5,
+      "anim_id": 11,
+      "frames": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 2,
+          "ring_values": [
+            2,
+            2
+          ]
+        },
+        {
+          "radius": 2,
+          "ring_values": [
+            4,
+            4
+          ]
+        },
+        {
+          "radius": 2,
+          "ring_values": [
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "ds_offset": "0x7B8C",
+      "name": "Magischer Pfeil",
+      "mp_cost": [
+        2,
+        4,
+        6
+      ],
+      "target_mode": 1,
+      "effect_type": 1,
+      "anim_id": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 1,
+          "ring_values": [
+            2
+          ]
+        },
+        {
+          "radius": 1,
+          "ring_values": [
+            4
+          ]
+        },
+        {
+          "radius": 1,
+          "ring_values": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "ds_offset": "0x7BAA",
+      "name": "Magische Falle",
+      "mp_cost": [
+        2,
+        4,
+        6
+      ],
+      "target_mode": 2,
+      "effect_type": 6,
+      "anim_id": 4,
+      "frames": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 1,
+          "ring_values": [
+            2
+          ]
+        },
+        {
+          "radius": 1,
+          "ring_values": [
+            4
+          ]
+        },
+        {
+          "radius": 1,
+          "ring_values": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "ds_offset": "0x7A06",
+      "name": "Lähmung",
+      "mp_cost": [
+        6,
+        0,
+        0
+      ],
+      "target_mode": 1,
+      "effect_type": 2,
+      "anim_id": 11,
+      "frames": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 2,
+          "ring_values": [
+            2,
+            1,
+            1
+          ]
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "id": 15,
+      "ds_offset": "0x7A7E",
+      "name": "Giftregen",
+      "mp_cost": [
+        4,
+        0,
+        0
+      ],
+      "target_mode": 1,
+      "effect_type": 1,
+      "anim_id": 10,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 3,
+          "ring_values": [
+            3,
+            0,
+            3
+          ]
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "id": 16,
+      "ds_offset": "0x7B50",
+      "name": "Zeit",
+      "mp_cost": [
+        16,
+        0,
+        0
+      ],
+      "target_mode": 3,
+      "effect_type": 4,
+      "anim_id": 12,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 1,
+          "ring_values": [
+            0
+          ]
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "id": 17,
+      "ds_offset": "0x7A9C",
+      "name": "Rakete",
+      "mp_cost": [
+        2,
+        0,
+        0
+      ],
+      "target_mode": 1,
+      "effect_type": 1,
+      "anim_id": 50,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "anim_only_valid_targets": false,
+      "shakes_screen": false,
+      "levels": [
+        {
+          "radius": 1,
+          "ring_values": [
+            3
+          ]
+        },
+        {
+          "radius": 1,
+          "ring_values": [
+            5
+          ]
+        },
+        null
+      ]
+    }
+  ],
+  "aoe_tables": {
+    "half_plane_counts": [
+      0,
+      3,
+      7,
+      13,
+      21,
+      21
+    ],
+    "tile_offsets": [
+      0,
+      64,
+      1,
+      128,
+      2,
+      65,
+      63,
+      192,
+      3,
+      66,
+      62,
+      129,
+      127,
+      256,
+      4,
+      193,
+      191,
+      130,
+      126,
+      67,
+      61
+    ],
+    "ring_distances": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ]
+  }
+}

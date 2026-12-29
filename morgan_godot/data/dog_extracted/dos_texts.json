@@ -1,0 +1,4771 @@
+{
+  "intro": [
+    {
+      "portrait": "wer",
+      "lines": [
+        "(Werthas)",
+        "\"Ich sage Dir ein",
+        "letztes mal, daß Du",
+        "hierbleiben mußt,",
+        "denn ohne Deine Hilfe",
+        "wird unser Name unter-",
+        "gehen.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "rav",
+      "lines": [
+        "(Raven)",
+        "\"Ich kann das alles",
+        "nicht verstehen und",
+        "glaube es auch nicht!",
+        "Warum soll Xhor ver-",
+        "antwortlich sein für",
+        "all die Ereignisse,",
+        "die uns nun schon seit",
+        "Monaten in Atem",
+        "halten?\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "cer",
+      "lines": [
+        "(Cerano)",
+        "\"Nur wer vor der",
+        "Gegenwart die Augen",
+        "verschließt, sieht",
+        "eine Zukunft mit sich",
+        "selbst im Mittel-",
+        "punkt.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "wer",
+      "lines": [
+        "(Werthas)",
+        "\"Schweig, Du begriffs-",
+        "verdrehender Narr!",
+        "Deine Tage sind sonst",
+        "schneller vorbei als",
+        "Du Dir bei geöffneten",
+        "Augen vorstellen",
+        "kannst.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "wer",
+      "lines": [
+        "(Werthas)",
+        "\"Raven, ich weiß",
+        "nicht, wie ich Dir das",
+        "alles erklären soll.",
+        "Deine Sturheit ist",
+        "stärker als jegliches",
+        "Argument! Daher be-",
+        "fehle ich Dir als Dein",
+        "oberster Kriegsherr:",
+        "Bleib und steh hier",
+        "Deinen Mann im Kampf.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "rav",
+      "lines": [
+        "(Raven)",
+        "\"Merkst Du denn nicht,",
+        "daß Deine Verbissen-",
+        "heit im Kampf stell-",
+        "vertretend ist für",
+        "die Sorgen und Aengste",
+        "in Deinem Herzen?",
+        "Alles, was wir wissen,",
+        "ist aus dritter Hand",
+        "und von Gerüchten",
+        "aufgebauscht.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "cer",
+      "lines": [
+        "(Cerano)",
+        "\"Jede Unwahrheit",
+        "wurzelt in der Wahr-",
+        "heit!\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "wer",
+      "lines": [
+        "(Werthas)",
+        "\"Schweig, Nervtöter!\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "wer",
+      "lines": [
+        "(Werthas)",
+        "\"Tatsache ist, daß",
+        "Dein Halbbruder die",
+        "Hand nach dem Thron",
+        "ausstreckt, der Dir",
+        "einmal zusteht!",
+        "Und um seine Ankunft",
+        "vorzubereiten schickt",
+        "er all diese Hand-",
+        "langer des Bösen da",
+        "draußen.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "rav",
+      "lines": [
+        "(Raven)",
+        "\"Behauptungen, nichts",
+        "als Behauptungen! Den",
+        "Beweis bleibst Du mir",
+        "jedesmal schuldig!",
+        "Daher möchte ich mir",
+        "selbst ein Bild ver-",
+        "schaffen, um ein",
+        "eigenes Urteil fällen",
+        "zu können!\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "cer",
+      "lines": [
+        "(Cerano)",
+        "\"Die Sinne können ge-",
+        "täuscht werden, das",
+        "Herz aber erkennt die",
+        "Wahrheit auch im",
+        "Finsteren.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "wer",
+      "lines": [
+        "(Werthas)",
+        "\"Narren! Alle beide.",
+        "Wenn Du gehst, dann",
+        "ohne Hilfe, ohne Geld",
+        "und alleine! Denn",
+        "einem Fahnenflüchtig-",
+        "gen gebührt nur die",
+        "Schmach als Reise-",
+        "begleiter.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "cer",
+      "lines": [
+        "(Cerano)",
+        "\"Herr, gebt ihm eine",
+        "Chance und schickt ihn",
+        "nicht hilflos in sein",
+        "Verderben.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "wer",
+      "lines": [
+        "(Werthas)",
+        "\"Recht gesprochen,",
+        "Cerano. Ich weiß auch",
+        "schon jemanden, der",
+        "für diese Aufgabe",
+        "wie geschaffen ist.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "rav",
+      "lines": [
+        "(Raven)",
+        "\"Ich verzichte dankend",
+        "auf das angebotene",
+        "Almosen! Ich habe",
+        "eigene Mittel und",
+        "werde eine Söldner-",
+        "truppe anwerben.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "cer",
+      "lines": [
+        "(Cerano)",
+        "Jemand mit einem",
+        "reichen Schatz an Er-",
+        "fahrungen ist von-",
+        "nöten. Die Welt da",
+        "draußen ist voller",
+        "Gefahren und Wesen,",
+        "die nur sich selbst",
+        "der Nächste sind!\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "wer",
+      "lines": [
+        "(Werthas)",
+        "\"Also gehst Du mit.",
+        "Ich bin Deiner sowieso",
+        "überdrüssig! Und",
+        "jetzt raus, ich muß",
+        "mich schließlich von",
+        "nun an alleine um",
+        "alles kümmern. Ihr",
+        "seid beide Geächtete",
+        "bis ans Ende Eurer",
+        "Tage!!\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "rav",
+      "lines": [
+        "(Raven)",
+        "\"Schöne Hilfe hab ich",
+        "da. Cerano, hoffentlich",
+        "kannst Du auf Dich",
+        "selbst aufpassen.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "cer",
+      "lines": [
+        "(Cerano)",
+        "\"Ich bin gut im Reden",
+        "schnell beim Denken",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "rav",
+      "lines": [
+        "(Raven)",
+        "\"Zum Reden haben wir",
+        "jetzt keine Zeit mehr.",
+        "Laß uns gehen...\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "cer",
+      "lines": [
+        "(Cerano)",
+        "\"Darf man fragen wo-",
+        "hin?\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "rav",
+      "lines": [
+        "(Raven)",
+        "\"Nebensächlich, das",
+        "wird sich schon",
+        "finden! Erst mal weg",
+        "von hier heißt das",
+        "Gebot der Stunde.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "cer",
+      "lines": [
+        "(Cerano)",
+        "\"Lass uns doch den",
+        "Eremiten Armitas be-",
+        "fragen! Vielleicht",
+        "weiß er etwas über",
+        "den Verbleib von",
+        "Xhor.\"",
+        "(Weiter)"
+      ]
+    },
+    {
+      "portrait": "rav",
+      "lines": [
+        "(Raven)",
+        "\"Gut. Machen",
+        "wir uns auf den Weg!\"",
+        "(Weiter)"
+      ]
+    }
+  ],
+  "prologs": {
+    "prolog1": [
+      "PROLOG",
+      "Noch unter dem Eindruck des",
+      "gerade überstandenen Kampfes",
+      "drängt Raven auf die unmit-",
+      "telbare Fortsetzung der Reise.",
+      "Die Frage nach dem Aufenthalt",
+      "von Xhor kann Armitas nicht",
+      "direkt beantworten, aber er",
+      "gibt einen Hinweis auf Burg",
+      "Morgont im nordwestlichen Teil",
+      "der Insel.",
+      "Diese Statthalterresidenz",
+      "sei zum Zentrum der dunklen",
+      "Mächte geworden und wenn",
+      "Xhor sich mit dem Bösen",
+      "verbündet habe, dann sei er ",
+      "mit großer Sicherheit dort ",
+      "anzutreffen.",
+      "So führt Raven seine kleine",
+      "Streitmacht weiter in",
+      "Richtung Norden, in eine",
+      "Gegend aus der seit Wochen",
+      "keinerlei Kunde mehr nach",
+      "MORGANA gelangt war.",
+      "Alsbald sollte er die Gründe",
+      "dafür erfahren.",
+      " ",
+      "Es war der Abend des ersten",
+      "Tages..."
+    ],
+    "prolog10": [
+      "PROLOG",
+      "Vergeblich war all das Hoffen",
+      "umsonst all die Mühen. An-",
+      "stelle der Rettung des Bruders",
+      "und der Aufklärung dieser",
+      "sonderbaren und mysteriösen",
+      "Verschwörung gegen das Herr-",
+      "scherhaus erreichte Raven",
+      "eher das Gegenteil:",
+      "der Gegner hatte ihn und die",
+      "besten Kämpfer am Hofe des",
+      "Königs auf eine von den",
+      "Göttern verlassene Insel ge-",
+      "lockt, auf der sie ohne Aus-",
+      "sicht auf Rettung, geschweige",
+      "denn auf ein rechtzeitiges Ein-",
+      "greifen in die sich abzeich-",
+      "nende Entscheidungsschlacht",
+      "festsaßen. Auch die Renewal",
+      "war in Folge der Ereignisse",
+      "schwer beschädigt worden und",
+      "fiel daher als Transportmittel",
+      "aus. Kaum hatten sie die",
+      "Insel mit ihren glühenden",
+      "Lavaströmen verlassen, begann",
+      "plötzlich die ganze Luft",
+      "über ihnen zu leuchten und",
+      "sich gleichzeitig zu einem",
+      "gleißend hellen Gebilde zu-",
+      "sammen zu ballen. Diese Kugel",
+      "aus purer Energie setzte sich",
+      "dann in Bewegung,",
+      "beschleunigte und verschwand",
+      "im Eingang der Kerkerhöhle. Im",
+      "selben Augenblick erhob sich",
+      "vor der Küste eine riesige",
+      "Flutwelle, die in wenigen",
+      "Augenblicken die ganze Insel",
+      "überschwemmte, das Schiff",
+      "gleichsam einem Korken empor-",
+      "hob und auf das Ufer warf.",
+      "Wie durch ein Wunder kamen",
+      "alle mit dem Schrecken da-",
+      "von. Das ablaufende Wasser",
+      "toste wie ein Höllensud und",
+      "dann zeigte sich die Insel so,",
+      "als ob nie ein Vulkan auf ihr",
+      "ausgebrochen wäre. Späher",
+      "meldeten kurz darauf, daß in",
+      "der Wand der Zelle ein großes",
+      "Loch klaffe, hinter dem sich",
+      "eine riesige Höhle auftue. In",
+      "Ermangelung an sinnvollen",
+      "Alternativen wurde die Unter-",
+      "suchung dieses Weges, den die",
+      "Kugel scheinbar benutzt hatte,",
+      "beschlossen. Die Besatzung",
+      "des Schiffes blieb als Rücken-",
+      "deckung vor dem Eingang zu-",
+      "rück. Kaum jedoch hatte der",
+      "letzte Soldat den Eingang",
+      "durchschritten, donnerte die",
+      "Decke des Zellenraumes herun-",
+      "ter und Dunkelheit umschloß",
+      "die kleine Gruppe um Raven."
+    ],
+    "prolog11": [
+      "PROLOG",
+      "War dies das Ende?",
+      "Der Schmerz der Entstofflich-",
+      "ung durchzuckte sein Gehirn",
+      "wie ein greller Blitz und",
+      "dann spürte er nur noch, wie",
+      "ihn kosmische Gewalten aus",
+      "der Gegenwart der körperlichen",
+      "Existenz im Hier und Jetzt in",
+      "einen Zustand der Entstoff-",
+      "lichung zerrten und an einen",
+      "anderen Ort des Universums",
+      "rissen. Er versuchte ver-",
+      "zweifelt sich gegen diese",
+      "Kraft zu wehren, die ihn von",
+      "seinen Gefährten wegtrug -",
+      "aber er erntete nur ein höhn-",
+      "isches Gelächter, das aus ihm",
+      "selbst zu kommen schien. Nach",
+      "einer Zeit, die irgendwo zwi-",
+      "schen einem Augenblick und der",
+      "Unendlichkeit lag, fühlte er,",
+      "einen Sog der ihn einfing und",
+      "erst langsam und dann immer",
+      "schneller werdend herum-",
+      "wirbelte, bis ihn die Bewußt-",
+      "losigkeit wie ein schwarzes",
+      "Leichentuch einhüllte. Den",
+      "Aufprall mit dem er auf den",
+      "feuchten Steinboden einer",
+      "fensterlosen, dunklen Kerker-",
+      "zelle landete, spürte er schon",
+      "nicht mehr. Als sich dann nach",
+      "einer Weile die Schleier um",
+      "ihn hebten und ihm die ganze",
+      "Hoffnungslosigkeit seiner Lage",
+      "bewußt wurde, fühlte er sich",
+      "so matt und elend, daß er sich",
+      "nicht einmal mehr vom Boden",
+      "erheben wollte.",
+      "Sein Widerstand gegen die an-",
+      "scheinend unüberwindliche",
+      "Macht des Gegners schien",
+      "endgültig gebrochen ... "
+    ],
+    "prolog12": [
+      "PROLOG",
+      "So war das scheinbar Unmög-",
+      "liche nun doch noch Wirklich-",
+      "keit geworden und die beiden",
+      "Brüder traten gemeinsam den",
+      "Kampf gegen die Horden des",
+      "Bösen an. Nach einer kurzen",
+      "Aussprache über die jüngsten",
+      "Ereignisse und die Lage in",
+      "Morgana sowie die Gefangen-",
+      "nahme Xhor's in einem,",
+      "Hinterhalt auf Schloß Brodbar,",
+      "beschlossen sie gemeinsam auf",
+      "dem schnellsten Wege in die",
+      "Hauptstadt zu eilen. Dort",
+      "sollte der König über seinen",
+      "Irrglauben, sein ältester Sohn",
+      "stecke hinter all den Attacken",
+      "auf die Krone, aufgeklärt",
+      "werden und mit Hilfe der",
+      "weißen Magier geeignete Gegen-",
+      "maßnahmen geplant werden.",
+      "Bardolo, der sich bei der Be-",
+      "freiung aus dem Gefängnis als",
+      "wertvolle Stütze erwiesen",
+      "hatte, trennte sich von den",
+      "beiden Gefährten um nach sei-",
+      "nem Stamm zu sehen. Zuvor je-",
+      "joch brachte er sie ein Stück",
+      "des Weges und gab ihnen Rat-",
+      "schläge wie sie den lauernden",
+      "Gefahren jener unwirtlichen",
+      "Gegend aus dem Weg gehen",
+      "könnten. Währendessen hatte",
+      "der restliche Trupp unbe-",
+      "helligt das Ende jenes Tunnels",
+      "erreicht,der die Vulkan-Insel",
+      "mit dem Festland verbindet und",
+      "waren nach ununterbrochenen",
+      "Eilmärschen auf ihrem Weg",
+      "nach Süden ebenfalls zur",
+      "selben Zeit in jene Gegend ge-",
+      "langt. Nyana und Xhor die",
+      "beide über latente Esper-",
+      "Fähigkeiten verfügten, führten",
+      "nach einem ersten überraschten",
+      "Geisteskontakt die beiden",
+      "Gruppen zusammen. Aber gerade",
+      "diesen Moment der Unaufmerk-",
+      "samkeit, in dem Freude und Er-",
+      "leichterung über das Wieder-",
+      "sehen auch die härtesten der",
+      "Kämpfer für einen Moment ab-",
+      "lenkte, nutzten die dunklen",
+      "Magier zu einem erneuten",
+      "Schlag gegen die Anhänger",
+      "ihrer Gegner. Sie schickten",
+      "dazu niemand anderes als den",
+      "Verlierer des Kampfes im",
+      "Tunnel - Durgham! Sie rech-",
+      "neten dabei mit dessen unbe-",
+      "dingten Ergeiz seine Sache",
+      "diesmal zu ihrer vollsten Zu-",
+      "friedenheit zu erledigen."
+    ],
+    "prolog13": [
+      "PROLOG",
+      "Und einmal mehr blieb die",
+      "blutgetränkte Erde eines",
+      "Schlachtfeldes voller Toter,",
+      "zerbrochener Pfeile und",
+      "schartiger Schwerter als Weg-",
+      "markierung auf dem Kreuzzug",
+      "gegen die dunklen Mächte zu-",
+      "rück. Aber dieses mal blieb",
+      "bei den Gefährten nicht die",
+      "erdrückende Last des Zweifels",
+      "das erhoffte Ziel vielleicht",
+      "nicht zu erreichen. Sie hatte",
+      "der Hoffnung den Platz räumen",
+      "müssen, die Aggressoren in",
+      "letzter Minute doch noch ab-",
+      "wehren zu können.",
+      "Der endgültige Sieg über",
+      "Durgham hatte bewiesen, daß",
+      "die Macht der negativen Kräfte",
+      "die das Land in ihren eisernen",
+      "Würgegriff zu bringen drohte,",
+      "durch die Entschlossenheit",
+      "des Widerstandes und den Mut",
+      "der Aufrechten besiegt werden",
+      "konnte. Die königlichen Brü-",
+      "der verpflichteten alle Strei-",
+      "ter durch einen Eid auf die",
+      "Krone auf Gedeih und Verderb",
+      "den Kampf bis zum Ende fort-",
+      "zuführen. Nach einer kurzen",
+      "Erholungspause die vornehm-",
+      "lich zur Pflege der Wunden",
+      "genutzt wurde, brach der",
+      "Trupp in Richtung Hauptstadt",
+      "auf. Trotz der Gewißheit",
+      "über kurz oder lang erneut",
+      "angegriffen zu werden er-",
+      "folgte die nächste Attacke",
+      "ebenso unvermittelt wie",
+      "heftig."
+    ],
+    "prolog14": [
+      "PROLOG",
+      "Noch benommen von der Heftig-",
+      "keit der Attacken durch die",
+      "Berg-Luurghs hasteten die Ge-",
+      "färten unter Zurücklassung",
+      "aller überflüssiger Gerät-",
+      "schaften und des Großteils der",
+      "Verpflegung weiter durch die",
+      "immer steiler werdenden Berge",
+      "von Ost-Morgan. Eile schien,",
+      "geboten, denn der Stand der",
+      "Monde näherte sich dem Punkt",
+      "an welchem alle drei Silber-",
+      "scheiben der Trabanten inein-",
+      "ander verschmelzen würden.",
+      "In diesem Moment, so wußten",
+      "alle Magier, erreichten ihre",
+      "Kräfte die größtmögliche Wirk-",
+      "ung und mit an Sicherheit",
+      "grenzender Wahrscheinlichkeit",
+      "war dies auch der Zeitpunkt",
+      "an dem der entscheidende",
+      "Schlag gegen Morgana statt-",
+      "finden würde. So spürten Sie",
+      "denn auch nicht die bleierne",
+      "Schwere in den Gliedern,",
+      "sondern nur den brennenden",
+      "Wunsch im Herzen, rechtzeitig",
+      "zu den Regierungstruppen zu",
+      "stossen. Es erschien als ein",
+      "Geschenk der Götter, daß in",
+      "einer langgezogenen Schlucht,",
+      "an deren Hängen das verbotene",
+      "Kloster den einzigen Paß block-",
+      "ierte, plötzlich der Abt des",
+      "hier lebenden Ordens vor ihnen",
+      "erschien. Er sagte, er wisse",
+      "von der Not der Gruppe und bot",
+      "an, daß sie die Abkürzung über",
+      "die alte Paßstraße nehmen",
+      "könnten, um damit fast zwei",
+      "Marschtage einzusparen. Aller-",
+      "dings machte er zur Bedingung,",
+      "daß alle Waffen verdeckt sein",
+      "mußten und keiner den Kloster-",
+      "betrieb stören dürfe. Darüber-",
+      "hinaus mußten sie vor Ablauf",
+      "einer bestimmten Zeitspanne",
+      "die geweihte Stätte wieder",
+      "verlassen haben. Ohne Zögern",
+      "entschloß sich die Gruppe das",
+      "Angebot anzunehmen - wenn auch",
+      "unter Wahrung aller erdenk-",
+      "licher Vorsichtsmaßnahmen. So",
+      "begaben sie sich auf den stei-",
+      "len, gewundenen Pfad, der zu",
+      "dem gigantischen steinernen",
+      "Bollwerk auf dem Kamm des",
+      "des Passes führte. Immer mehr",
+      "dunkel verhüllte Gestalten",
+      "tauchten um sie herum auf und",
+      "nach einiger Zeit umfing die",
+      "Krieger ein dunkler monotoner",
+      "Singsang der zunehmend ihre",
+      "Wachsamkeit einschläferte.",
+      "Endlich schien der Plan der",
+      "Meister aufzugehen..."
+    ],
+    "prolog15": [
+      "PROLOG",
+      "Nach dem gelungenen Bravour-",
+      "stück, trotz der offensicht-",
+      "lichen Falle, dennoch die Ab- ",
+      "kürzung durch die Klosteran-",
+      "lage zu wählen, gelang es der",
+      "verwegenen und zu allem berei-",
+      "ten Kampfgruppe am Morgen des",
+      "Tages der Mondvereinigung nahe",
+      "den Toren der Hauptstadt ein-",
+      "zutreffen. Die Furcht nur noch",
+      "brennende Häuser und die",
+      "Körper der Gefallenen vorzu-",
+      "finden hatte ihre Herzen auf",
+      "dem letzten Stück des Weges",
+      "wie eine eiserne Klammer um-",
+      "fangen. Kaum daß ein Wort ge-",
+      "wechselt wurde, das über die",
+      "notwendigen militärischen Kom-",
+      "mandos hinnaus ging. Aber da",
+      "waren keine gewaltigen Heere,",
+      "die kurz vor dem Aufeinander-",
+      "prallen standen - im Gegen-",
+      "teil! Eine übernatürliche Ruhe",
+      "lag über dem Land. Die Luft",
+      "stand still, kein Laut drang",
+      "an ihr Ohr, gerade so als ob",
+      "die Natur die Luft anhalten",
+      "würde. Die Ursache war auf den",
+      "ersten Blick nicht zu erkennen.",
+      "Nur von der Weihestätte der",
+      "weißen Magier drang ein",
+      "purpurfarbenes Leuchten durch",
+      "die dicht stehenden Blumen.",
+      "Dies versprach nichts Gutes.",
+      "Die beiden Brüder beschlossen",
+      "dieser merkwürdigen Erscheinung",
+      "auf den Grund zu gehen. Und auf",
+      "diesen Moment hatten die dunk-",
+      "len Magier schon seit Monaten",
+      "gewartet..."
+    ],
+    "prolog17": [
+      "PROLOG",
+      "Mit letzter Kraft konnten die",
+      "Angreifer abgeschlagen werden.",
+      "Es blieb aber immer noch die",
+      "Frage offen, was es mit diesem",
+      "Energieschirm auf sich hat, der",
+      "nach wie vor den Palast ohne",
+      "sichtbare Lücke umgab. Nur am",
+      "Hauptportal machte die Hülle",
+      "einen leicht transparenten Ein-",
+      "druck. Xhor versuchte an dieser",
+      "Stelle hindurchzugelangen - und",
+      "siehe da, unter Aufbietung al-",
+      "ler Kräfte gelang im tatsäch-",
+      "lich der Durchbruch. Allerdings",
+      "gestattete dieses zeitraubende",
+      "Verfahren nicht, einen größeren",
+      "Trupp einzuschleußen. Daher dran-",
+      "gen nur eine handvoll Kämpfer in",
+      "die vollkommene Finsternis im",
+      "Innern des riesigen Gebäudes ein."
+    ],
+    "prolog18": [
+      "PROLOG",
+      "Der Alptraum schien gar kein Ende",
+      "nehmen zu wollen. Die Gegner der",
+      "Truppe um Prinz Raven kämpften",
+      "in zunehmendem Maße gegen Wesen,",
+      "die eindeutig nicht von ihrer Welt",
+      "waren. Aber anstatt zu verzagen",
+      "stachelte es die erfahrenen Käm-",
+      "pfer nur noch mehr an, ihr Bes-",
+      "tes zu geben. Die Geräusche aus",
+      "Richtung des Thronsaales wurden",
+      "immer lauter und bedrohlicher.",
+      "Dort gingen offenbar Dinge vor,",
+      "von denen sich niemand eine Vor-",
+      "stellung machen konnte. Eines",
+      "aber schien klar zu sein: wenn",
+      "sie jetzt noch versagen sollten,",
+      "dann waren alle Kämpfe, alle Op-",
+      "fer und alle Gefallenen umsonst",
+      "gewesen. Dann konnte das einst",
+      "so blühende Land niemand mehr",
+      "vor dem Untergang bewahren.",
+      "Dann war alles aus.........."
+    ],
+    "prolog2": [
+      "Auch die Tatsache, daß die",
+      "Horden der schwarzen Macht in",
+      "unmittelbarer Nähe des",
+      "Regierungssitzes so massiv",
+      "ihr Unwesen treiben, konnte",
+      "Raven nicht von der Durch-",
+      "führung seines Planes ab-",
+      "halten. ",
+      "Der weitere Weg führte in",
+      "Richtung des großen Sees ",
+      "und der dahinterliegenden",
+      "Sandwüste Legirt. Plötz-",
+      "lich, am Abend des vierten",
+      "Tages sichten die Späher",
+      "eine Rauchwolke aus der",
+      "Gegend des Fischerdorfes",
+      "Alaen.",
+      "Einer plötzlichen Ein-",
+      "gebung nach beschloß",
+      "Raven, die Lage zu er-",
+      "kunden und ordnete den ",
+      "Marsch zur Siedlung an.",
+      "Schon von weitem waren die",
+      "Spuren der Zerstörung er-",
+      "kennbar, die ein großer",
+      "Trupp Barani bei einem ",
+      "ihrer gefürchteten Beute-",
+      "züge angerichtet hatte..."
+    ],
+    "prolog3": [
+      "Nachdem die Flucht des Anfüh-",
+      "rers mitsamt seiner Gefangenen",
+      "nicht verhindert werden konnte,",
+      "befahl Raven kurzerhand die",
+      "Verfolgung. Obwohl sie in",
+      "keiner Weise für ein solches",
+      "Unterfangen ausgerüstet waren,",
+      "gelang es den Verbündeten nach",
+      "einem nächtlichen Gewaltmarsch",
+      "durch die südlichen Ausläufer",
+      "der Wüste Legirt Rangor zu",
+      "stellen. Seine Oasenfestung",
+      "Kutar schon vor Augen läßt",
+      "dieser erst recht nicht von",
+      "seiner Beute ab, sondern hofft",
+      "auf Unterstützung durch herum-",
+      "streifende Barani-Horden.",
+      "Raven sieht keinen anderen Weg",
+      "die Geisel zu befreien, als",
+      "Rangor zu stellen und es auf",
+      "eine Auseinandersetzung an-",
+      "kommen zu lassen..."
+    ],
+    "prolog4": [
+      "Nach einer kurzen Besprechung",
+      "waren sich Raven und Nyana einig,",
+      "die Suche nach Xhor gemeinsam",
+      "fortzusetzen. Leider wußte",
+      "Nyana auch nicht mehr zu be-",
+      "richten, als daß ein Bote ihr",
+      "die Nachricht überbrachte, Xhor",
+      "erwarte sie am gestrigen Tage",
+      "dort am Ufer des Sees. Der",
+      "Bote hatte sich mit dessen",
+      "Siegelring ausgewiesen, so daß",
+      "sie keinerlei Verdacht",
+      "schöpfte. Die nachfolgenden",
+      "Ereignisse jedoch bewiesen",
+      "das Gegenteil.",
+      "Die Kämpfer entschieden, sich",
+      "nur eine kurze Rast zu gönnen,",
+      "bevor sie in der ursprünglich",
+      "eingeschlagenen Richtung",
+      "weiterzogen",
+      "Aber schon nach kurzer Zeit",
+      "meldeten die Späher Scharen",
+      "von Wüstenratten, die ganz",
+      "entgegen ihrer sonstigen",
+      "Jagdgewohnheiten die Gruppe",
+      "verfolgten und dabei ein-",
+      "kreisten. Aber sie griffen",
+      "nicht an - noch nicht. Als",
+      "nach zwei weiteren Tagen der",
+      "nordöstliche Rand der Wüste",
+      "endlich in Sichtweite kam,",
+      "spitzte sich die Situation",
+      "schnell zu und ein weiterer",
+      "Kampf wurde unausweichlich."
+    ],
+    "prolog5": [
+      "Nach dem Sieg über den Dunklen",
+      "Ritter fällt der Bann der",
+      "schwarzen Magier von ihm ab",
+      "und er gibt seinem Vertrauten",
+      "Urbos den Auftrag,",
+      "Raven und seine Getreuen nach",
+      "Schloß Brodbar zu bringen. Dem",
+      "dortigen Statthalter solle",
+      "Raven das Schwert zeigen, das",
+      "er im Kampf geführt hatte.",
+      "Dieser würde dann schon wissen,",
+      "was er zu tun habe und jede ge-",
+      "wünschte Auskunft über die Ver-",
+      "schwörung der Schwarzen Magier",
+      "gegen den König geben. Als der",
+      "Dunkle Ritter daraufhin starb",
+      "und keine von Raven's",
+      "Fragen über diese ungeheuer-",
+      "liche Verschwörung mehr beant-",
+      "worten konnte, beschloß man,",
+      "der Sache auf den Grund zu",
+      "gehen - zumal niemand eine",
+      "bessere Idee hatte, wo Xhor",
+      "zu finden sei. Also brach",
+      "man auf und begab sich unter",
+      "der Führung von Urbos zu be-",
+      "sagtem Schloß."
+    ],
+    "prolog6": [
+      "Obwohl niemand ernsthaft damit",
+      "gerechnet hatte, daß die",
+      "Eroberung von Schloß Brodbar",
+      "leicht werden würde, so über-",
+      "raschte doch die Ver-",
+      "bissenheit, mit der die Ver-",
+      "teidiger bis zum letzten",
+      "Moment den Eingang zu dem",
+      "unterirdischen Verließ zu",
+      "schützen versuchten.",
+      "Dies konnte nur eines bedeuten:",
+      "endlich war Raven am Ziel ange-",
+      "langt und stand kurz vor dem",
+      "Wiedersehen mit seinem Bruder",
+      "Xhor. Urbos, der sich bei der",
+      "vorangegangenen Auseinander-",
+      "setzung sehr zurückgehalten",
+      "hatte bot sich als Führer für",
+      "das Gewölbe an und eilte auch",
+      "sofort hinein. Verflogen war",
+      "alle Müdigkeit angesichts des",
+      "bevorstehenden Endes der Reise,",
+      "vergessen der Schmerz und die",
+      "Entbehrungen. Und genau des-",
+      "halb bemerkte niemand, daß sie",
+      "alle in eine Falle liefen, aus",
+      "der es kein Entkommen geben",
+      "sollte.",
+      "Es war die Falle des Meisters."
+    ],
+    "prolog7": [
+      "PROLOG",
+      "Jetzt, mit dem Ziel scheinbar",
+      "in greifbarer Nähe mußte Raven",
+      "erfahren, daß man ihn von An-",
+      "fang an zum Narren gehalten",
+      "hatte, weder war es gelungen",
+      "Xhor zu finden, noch hatte man",
+      "im Bezug auf die Verschwör-",
+      "ung gegen das Herrscherhaus",
+      "nähere Informationen beschaf-",
+      "fen können. Im Gegenteil, er",
+      "war sogar in eine tödliche",
+      "Falle gelaufen, aus der die",
+      "Flucht nur mit knapper Not",
+      "gelingen konnte. Der geheime",
+      "Ausgang aus der Gefängnis-",
+      "höhle führte in einem steilen",
+      "sich schier endlos windenden",
+      "Gang  - zweifelsohne ein",
+      "immer noch benutzter Schmugg-",
+      "lerweg - bis hinunter an einen",
+      "versteckt liegenden Strand am",
+      "Ufer des nördlichen Nebel-",
+      "meeres. Aber anstatt daß die",
+      "Gefährten ihre nächsten",
+      "Schritte besprechen konnten",
+      "stellten die Späher fest, daß",
+      "man nicht allein war und mit-",
+      "ten in eine mysteriös erschein-",
+      "ende Versammlung geplatzt war."
+    ],
+    "prolog8": [
+      "PROLOG",
+      "Nach dem Kampf gegen Bargana,",
+      "dem Fluch der Küsten von Morgan",
+      "Alptraum der Handelsschiffahrt",
+      "und gegen die N'Luurghs,",
+      "einer nichtmenschlichen Rasse",
+      "aus den unerforschten Gebieten",
+      "des nördlichen Nebelmeeres er-",
+      "gaben sich immer mehr Fragen",
+      "über den wahren Hintergrund",
+      "der bedrohlichen Geschehnisse.",
+      "Erst als Targod seine wahre",
+      "Identität enthüllt und von",
+      "den regelmäßigen Treffen",
+      "Bargana's mit N'Luurghs",
+      "und Vertretern der dunklen",
+      "Bruderschaft berichtet, er-",
+      "kennt Raven, daß alle bisheri-",
+      "gen Beobachtungen zu dem",
+      "gleichen, monströsen Feldzug",
+      "gegen das Volk von Morgan ge-",
+      "hören. Jetzt war guter Rat",
+      "teuer. Zum einen fehlten ihm",
+      "zu einer Rückkehr nach Morgana",
+      "noch eindeutige Beweise für",
+      "seine Vermutungen, zum anderen",
+      "wußte Targod am Ende seiner-",
+      "Ausführungen noch von einem",
+      "höchst interessanten Ereignis",
+      "zu berichten. Zwei Nächte zuvor",
+      "war er Bargana heimlich ge-",
+      "folgt, als dieser einen in",
+      "Fesseln gelegten Gefangenen",
+      "zur Vulkaninsel Murhmog hin-",
+      "überbrachte. Raven entschließt",
+      "sich, ein letztes mal einem",
+      "Hinweis auf den Verbleib seines",
+      "Bruders nachzugehen und bittet",
+      "Targod um eine Passage zu eben",
+      "dieser Insel, die dieser ihm",
+      "gewährt.",
+      "Danach wollte er sofort dem",
+      "König zu Hilfe eilen. Unter-",
+      "dessen gelang es einem schwer-",
+      "verletzten Muur' Than",
+      "unbemerkt zu entkommen und ein",
+      "in der Nähe befindliches Groß-",
+      "kampfschiff seiner Herren zu",
+      "alarmieren..."
+    ],
+    "prolog9": [
+      "PROLOG",
+      "Durch einen tollkühnen Hand-",
+      "streich konnte die Ngoru'",
+      "Fokarth zumindest soweit zer-",
+      "stört werden, daß die schnell-",
+      "ere und wendigere Renewal",
+      "nahezu unbeschädigt entkommen",
+      "konnte. Obwohl es sicherer,",
+      "gewesen wäre, verzichtete",
+      "Raven auf ein Verbrennen des",
+      "Schiffes, denn er wollte den",
+      "verwundeten Gegnern eine faire",
+      "Chance zum überleben geben.",
+      "Um weitere unliebsame Vor-",
+      "fälle dieser Art zu vermeiden",
+      "schlug Targod einen weiten",
+      "Bogen nach Süden. Schon eine",
+      "ganze Weile bevor Muhrmog in",
+      "Sichtweite war, meldete der",
+      "Ausguck eine große, schwarze",
+      "Rauchsäule. Der Rauch konnte",
+      "nur von dem Vulkan stammen,",
+      "dem die Insel ihre Existenz",
+      "verdankte. Da der Vulkan",
+      "aber seit Generationen in-",
+      "aktiv war, sah das Ganze nach",
+      "einer Aktion der Dunklen",
+      "Magier aus. Diese bereiteten",
+      "mit Sicherheit gerade wieder",
+      "eine Falle vor, um die Ver-",
+      "folger endgültig zu erle-",
+      "digen."
+    ]
+  },
+  "stseqs": {
+    "stseq1": [
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Was wollt ihr Strauch-",
+          "diebe von mir?\""
+        ]
+      },
+      {
+        "unit_id": 90,
+        "portrait": "unt",
+        "lines": [
+          "(Unterführer)",
+          "\"Gold und Leben, um es",
+          "kurz zu sagen!\""
+        ]
+      },
+      {
+        "unit_id": 100,
+        "portrait": "gho",
+        "lines": [
+          "(Ghorlan)",
+          "\"Schweig!\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Schändliches",
+          "Gesindel!",
+          "Schert Euch von",
+          "dannen.\""
+        ]
+      },
+      {
+        "unit_id": 100,
+        "portrait": "gho",
+        "lines": [
+          "(Ghorlan)",
+          "\"Auf Leute! Leistet",
+          "saubere und schnelle",
+          "Arbeit!\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Zu Hilfe! Ihr Trolle",
+          "kommt und helft!\""
+        ]
+      }
+    ],
+    "stseq10": [
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Wohin ist der Skla-",
+          "venhändler nur ver-",
+          "schwunden? Er hatte",
+          "eine Geisel dabei.\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Zwei Tagesmärsche",
+          "von hier liegt die",
+          "Oase Kutar. Da die",
+          "Jäger nicht für",
+          "längere Ritte ge-",
+          "rüstet schienen, muß",
+          "sie ihr Ziel sein.\""
+        ]
+      },
+      {
+        "unit_id": 80,
+        "portrait": "keul",
+        "lines": [
+          "(Keulosso)",
+          "\"Nehmt meinen Stab",
+          "zum Dank für Eure",
+          "Hilfe, Prinz Raven.\""
+        ]
+      }
+    ],
+    "stseq11": [
+      {
+        "unit_id": 80,
+        "portrait": "rang",
+        "lines": [
+          "(Rangor)",
+          "\"Zu spät!",
+          "Diesen Kampf habt",
+          "ihr endgültig ver-",
+          "loren."
+        ]
+      }
+    ],
+    "stseq12": [
+      {
+        "unit_id": 140,
+        "portrait": "leut",
+        "lines": [
+          "(Leutnant-Barani)",
+          "\"Werft die Ein-",
+          "dringlinge zurück!\""
+        ]
+      }
+    ],
+    "stseq13": [
+      {
+        "unit_id": 40,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Dank sei Euch. Wer",
+          "seid Ihr, daß Ihr so",
+          "verwegen gegen eine",
+          "solche Uebermacht zu",
+          "Felde zieht?\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Wir sind auf der",
+          "Suche nach Wahrheit",
+          "und Gerechtigkeit.\""
+        ]
+      },
+      {
+        "unit_id": 130,
+        "portrait": "leut",
+        "lines": [
+          "(Leutnant-Barani)",
+          "\"Rache für unseren",
+          "Führer - tretet ihre",
+          "Gebeine in den Sand.\""
+        ]
+      }
+    ],
+    "stseq14": [
+      {
+        "unit_id": 40,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Eure Fahne zeigt",
+          "das Wappen von Mor-",
+          "gan. Ich wollte mich",
+          "mit jemanden treffen,",
+          "der ebenfalls die Sym-",
+          "bole dieses Herrscher-",
+          "hauses trägt, als mich",
+          "diese Bande von Dieben",
+          "gefangen nahm. Sein",
+          "Name ist Xhor, er ist",
+          "mein Lebensgefährte.\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Prinz Raven, wir ",
+          "können Ihr vertrauen,",
+          "denn sie trägt das",
+          "Zeichen eines meiner",
+          "Brüder. Vielleicht",
+          "weiß sie etwas von",
+          "Xhor's Schicksal?\""
+        ]
+      }
+    ],
+    "stseq15": [
+      {
+        "unit_id": 80,
+        "portrait": "rang",
+        "lines": [
+          "(Rangor)",
+          "\"Die hängen an uns",
+          "wie die Kletten. Wir",
+          "m;ssen uns beeilen",
+          "sonst blockieren sie",
+          "unseren Rückweg.\""
+        ]
+      },
+      {
+        "unit_id": 120,
+        "portrait": "leut",
+        "lines": [
+          "(Leutnant-Barani)",
+          "\"Rangor wird von",
+          "Fremden bedrängt. Wir",
+          "greifen an, um ihn zu",
+          "entlasten.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Gleich haben wir",
+          "sie eingeholt. Jetzt",
+          "heißt's aufgepaßt!\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Es wird Tag und wir",
+          "sind weithin sichtbar",
+          "für den Gegner.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Schneidet dem Halun-",
+          "ken den Weg ab, sonst",
+          "verschwindet er noch",
+          "in seinem Rattennest",
+          "und wir holen uns",
+          "eine blutige Nase.\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Oh du ungestüme",
+          "Jugend. Raven, wir",
+          "haben andere Aufgaben.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Diese Tat kann ich",
+          "nicht dulden. Das",
+          "Chaos muß immer und",
+          "überall bekämpft wer-",
+          "den. Wir greifen daher",
+          "unverzüglich an.\""
+        ]
+      }
+    ],
+    "stseq16": [
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Vorsicht, da kommen",
+          "noch mehr Bewohner",
+          "dieser Gegend.\""
+        ]
+      }
+    ],
+    "stseq17": [
+      {
+        "unit_id": 40,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Die Biester kreisen",
+          "uns ein! Wir sollten",
+          "von hier verschwinden,",
+          "und uns auf festem Ge-",
+          "lände dem Kampf stel-",
+          "len.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Wenn es wenigstens",
+          "Gegner wären, denen",
+          "man beim Erschlagen",
+          "in's Auge sehen kann.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Auch sie werden uns",
+          "nicht aufhalten. Jeder",
+          "Widerstand muß gebro-",
+          "chen und jeder Feind",
+          "vernichtet werden.\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Ich schätze, daß un-",
+          "sere Gegner da voll-",
+          "kommen der gleichen",
+          "Meinung sind - aller-",
+          "dings aus ihrer Sicht",
+          "der Dinge.\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"In den Bergen hat es",
+          "zu regnen begonnen.",
+          "Wir müssen zusehen,daß",
+          "wir aus den Wadi's",
+          "verschwinden, sonst",
+          "ertrinken wir.\""
+        ]
+      }
+    ],
+    "stseq18": [
+      {
+        "unit_id": 80,
+        "portrait": "dunk",
+        "lines": [
+          "(Dunkler Ritter)",
+          "\"Bis hierhin und",
+          "nicht weiter! Euer",
+          "Weg ist zu Ende.\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Jetzt reicht's aber!",
+          "Hier glaubt wohl ein",
+          "jeder, sich in Dreis-",
+          "tigkeiten üben zu",
+          "müssen.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Den klopfen wir aus",
+          "seinem Blechhemdchen,",
+          "daß ihm Hören und",
+          "Sehen vergeht - und",
+          "den Hofschranzen neben",
+          "ihm gleich mit.\""
+        ]
+      }
+    ],
+    "stseq19": [
+      {
+        "unit_id": 130,
+        "portrait": "wass",
+        "lines": [
+          "(Wasserschlange)",
+          "\"Szzzschhhisch\""
+        ]
+      }
+    ],
+    "stseq2": [
+      {
+        "unit_id": 60,
+        "portrait": "tscha",
+        "lines": [
+          "(Tscharkas)",
+          "\"Raven, die Götter",
+          "seien mit Dir. Wohin",
+          "des Weges?\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Ich bin auf der Suche",
+          "nach Xhor. Kannst Du",
+          "mir helfen?\""
+        ]
+      },
+      {
+        "unit_id": 60,
+        "portrait": "tscha",
+        "lines": [
+          "(Tscharkas)",
+          "\"Du willst es also",
+          "wagen!",
+          "Wie groß ist Dein",
+          "Heer, welche Taktik",
+          "hast Du im Sinn?\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Ähem... Cerano ist",
+          "meine Truppe.\""
+        ]
+      },
+      {
+        "unit_id": 60,
+        "portrait": "tscha",
+        "lines": [
+          "(Tscharkas)",
+          "\"Ihr beide habt nicht",
+          "zufällig etwas über",
+          "den Durst getrunken",
+          "und wollt einen alten",
+          "Haudegen zum Narren",
+          "halten?\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Nein, aber der Ge-",
+          "danke hat etwas für",
+          "sich.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Nichts da, die heil-",
+          "ige Pflicht ruft!\""
+        ]
+      },
+      {
+        "unit_id": 60,
+        "portrait": "tscha",
+        "lines": [
+          "(Tscharkas)",
+          "\"Das klingt fürwahr",
+          "nach Kampf, Prinz.",
+          "\"Hier mein altes Schild",
+          "soll Euch helfen.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Danke, damit haben",
+          "wir bessere Chancen",
+          "meinen Bruder zu",
+          "finden...\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"...und zwar lebendig.",
+          "Doch meiner Meinung",
+          "nach ist der Verstand",
+          "immer noch die",
+          "beste aller Waffen.\""
+        ]
+      },
+      {
+        "unit_id": 60,
+        "portrait": "tscha",
+        "lines": [
+          "(Tscharkas)",
+          "\"Ja, solange der Kopf",
+          "auf dem Hals bleibt.",
+          "Nichts für ungut.",
+          "Ich würde Euch be-",
+          "gleiten, wenn die",
+          "alten Knochen mit-",
+          "machten. Aber so",
+          "bleibt mir nur, Euch",
+          "viel Glück auf Eurer",
+          "Reise zu wünschen.\""
+        ]
+      }
+    ],
+    "stseq20": [
+      {
+        "unit_id": 40,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Es sieht so aus, als",
+          "ob wir erwartet wer-",
+          "den.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Allerdings anders",
+          "als erhofft. Haltet",
+          "die Waffen bereit",
+          "und seid auf der Hut.",
+          "Wir können uns keine",
+          "weiteren Verluste",
+          "erlauben.\""
+        ]
+      },
+      {
+        "unit_id": 150,
+        "portrait": "urb",
+        "lines": [
+          "(Urbos)",
+          "\"Ich übernehme die",
+          "Flankensicherung. Hier",
+          "stimmt etwas nicht.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Sichere lieber Dei-",
+          "ne eigene Flanke",
+          "und komm' uns nicht in",
+          "die Quere. Ich trau'",
+          "Dir nicht, Kamerad.\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Wenn es zum Kampf",
+          "kommt, dann eliminiert",
+          "zuerst die Einheiten",
+          "auf dem Eingangsfort.",
+          "Wir werden sonst im",
+          "Kreuzfeuer aufge-",
+          "rieben.\""
+        ]
+      },
+      {
+        "unit_id": 90,
+        "portrait": "wach",
+        "lines": [
+          "(Wachoffizier)",
+          "\"Wie lauten die Be-",
+          "fehle, Herr?\""
+        ]
+      },
+      {
+        "unit_id": 80,
+        "portrait": "statt",
+        "lines": [
+          "(Statthalter)",
+          "\"Wir sollen sie so",
+          "lange aufhalten, wie",
+          "es irgend geht. Der",
+          "Meister muß die Falle",
+          "noch vorbereiten."
+        ]
+      }
+    ],
+    "stseq21": [
+      {
+        "unit_id": 100,
+        "portrait": "wach",
+        "lines": [
+          "(Wachoffizier)",
+          "\"Daß mir niemand von",
+          "der Stelle weicht! Wir",
+          "halten die Stellung",
+          "bis zum letzten Mann",
+          "und bis zum letzten",
+          "Blutstropfen.\""
+        ]
+      }
+    ],
+    "stseq22": [
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Habt ihr das auch",
+          "gehört? Es klang, als",
+          "ob sich eine schwere",
+          "Tür bewegt hätte.\""
+        ]
+      }
+    ],
+    "stseq23": [
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Aufpassen, der",
+          "Eingang ist verrie-",
+          "gelt und wir können",
+          "nicht mehr zurück.\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Bleibt zusammen,",
+          "in dieser modrigen",
+          "Gruft sieht man ja die",
+          "Hand vor den Augen",
+          "nicht.\""
+        ]
+      },
+      {
+        "unit_id": 40,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Wo ist übrigens Ur-",
+          "bos abgeblieben?\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"So streng, wie es",
+          "hier riecht kann man",
+          "sich nur wünschen,",
+          "daß die Verursacher",
+          "gerade nicht zu Hause",
+          "sind.\""
+        ]
+      }
+    ],
+    "stseq24": [
+      {
+        "unit_id": 40,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Dies war der Raum,",
+          "in dem Xhor festgehal-",
+          "ten wurde. Ich spüre",
+          "es ganz deutlich, daß",
+          "er noch vor kurzem",
+          "hier war.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Hier ist etwas in",
+          "die Wand geritzt:",
+          "Gespräch belauscht ..",
+          "Ausgang .. Tür, Norden",
+          "..versteckter Hebel ..",
+          "Wand, links...Falle..",
+          "Einsturzgefahr..Xh..\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Jetzt haben wir den",
+          "Beweis, daß Xhor gegen",
+          "seinen Willen von un-",
+          "seren Gegnern festge-",
+          "halten wurde und wahr-",
+          "scheinlich noch wird.",
+          "Die Frage ist, wo?\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Da war wieder so ein",
+          "Rumpeln! Als ob volle",
+          "Weinfässer rollen...\""
+        ]
+      }
+    ],
+    "stseq25": [
+      {
+        "unit_id": 120,
+        "portrait": "urb",
+        "lines": [
+          "(Urbos)",
+          "\"Es nützt alles",
+          "nichts, denn soeben",
+          "habt ihr einen Me-",
+          "chanismus ausgelöst,",
+          "der die Höhle zerstö-",
+          "ren und Eure Körper",
+          "zerschmettern wird.\""
+        ]
+      }
+    ],
+    "stseq26": [
+      {
+        "unit_id": 120,
+        "portrait": "barg",
+        "lines": [
+          "(Bargana)",
+          "\"Vorsicht, da ist je-",
+          "mand bei den Klippen!.",
+          "Wir werden belauscht.\""
+        ]
+      },
+      {
+        "unit_id": 110,
+        "portrait": "luu1",
+        "lines": [
+          "(N'Luurgh Nr. 1)",
+          "\"Kuurnohggh serfdrog.",
+          "Dorklak nurodung'gark",
+          "sssdarsch!\""
+        ]
+      },
+      {
+        "unit_id": 130,
+        "portrait": "krus",
+        "lines": [
+          "(Krusko)",
+          "\"Was hat er gemur-",
+          "melt, Vargas? Diesen",
+          "Slang raff ich nie.\""
+        ]
+      },
+      {
+        "unit_id": 140,
+        "portrait": "varg",
+        "lines": [
+          "(Vargas)",
+          "\"Der Grünhäutige hat",
+          "befohlen, daß alle",
+          "Zeugen sterben müssen,",
+          "um die Invasion nicht",
+          "zu gefährden.\""
+        ]
+      },
+      {
+        "unit_id": 80,
+        "portrait": "targ",
+        "lines": [
+          "(Targod)",
+          "\"Wir sollten uns zu-",
+          "rückziehen, wir haben",
+          "genug gesehen. Doch",
+          "halt...da ist noch je-",
+          "mand.\""
+        ]
+      },
+      {
+        "unit_id": 90,
+        "portrait": "skar",
+        "lines": [
+          "(Skarla)",
+          "\"Den Farben nach sind",
+          "es Regierungstreue.",
+          "Sie laufen diesen mör-",
+          "derischen Bestien ge-",
+          "radezu in die Fänge.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Das sieht nicht nach",
+          "einem freundlichen Em-",
+          "pfang aus. Haltet die",
+          "Waffen bereit und",
+          "nehmt die Verwundeten",
+          "in die Mitte.\""
+        ]
+      },
+      {
+        "unit_id": 80,
+        "portrait": "targ",
+        "lines": [
+          "(Targod)",
+          "\"Meiner Seel', das",
+          "ist doch Prinz Raven.",
+          "Wir müssen ihm zur",
+          "Seite stehen, auch",
+          "wenn unsere Tarnung",
+          "zum Teufel geht.\""
+        ]
+      }
+    ],
+    "stseq27": [
+      {
+        "unit_id": 150,
+        "portrait": "skel",
+        "lines": [
+          "(Skelett-Lord)",
+          "\"Ich werde dafür",
+          "Sorge tragen, daß",
+          "ihr uns nicht mehr in",
+          "die Quere kommt.\""
+        ]
+      },
+      {
+        "unit_id": 40,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Jetzt kommt doch",
+          "noch Stimmung auf!\""
+        ]
+      }
+    ],
+    "stseq28": [
+      {
+        "unit_id": 130,
+        "portrait": "barg",
+        "lines": [
+          "(Bargana)",
+          "\"Jetzt haben wir sie!",
+          "Jetzt machen wir die",
+          "Höflinge platt. Die",
+          "Schönheit gehört",
+          "mir - vielleicht",
+          "taugt sie als Eheweib - ",
+          "oder sonst was. Haha\""
+        ]
+      },
+      {
+        "unit_id": 140,
+        "portrait": "krus",
+        "lines": [
+          "(Krusko)",
+          "\"Wir haben noch eine",
+          "Rechnung zu beglei-",
+          "chen. Tötet die An-",
+          "führer zuletzt, damit",
+          "sie länger leiden.\""
+        ]
+      },
+      {
+        "unit_id": 130,
+        "portrait": "barg",
+        "lines": [
+          "(Bargana)",
+          "\"Jetzt sind wir aber",
+          "in Schwierigkeiten,",
+          "mein Prinz. Dieser",
+          "Alptraum von Schlacht-",
+          "schiff ist uns turm-",
+          "hoch überlegen.\""
+        ]
+      },
+      {
+        "unit_id": 40,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Können wir nicht",
+          "fliehen?\""
+        ]
+      },
+      {
+        "unit_id": 90,
+        "portrait": "skar",
+        "lines": [
+          "(Skarla)",
+          "\"Schon beim Versuch",
+          "würde uns die schwere",
+          "Artillerie in Stücke",
+          "schießen. Wir haben",
+          "Glück gehabt, daß wir",
+          "zu nahe waren, als sie",
+          "uns bemerkten\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Dann bleibt nur der",
+          "Angriff als Ausweg.",
+          "Attacke!\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Dieses 'mitten durch'",
+          "bietet sich erschrek-",
+          "kend oft als letzter",
+          "Ausweg - für meinen",
+          "Geschmack zumindest.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Lamentieren hilft",
+          "nicht. Packt alle mit",
+          "an, diesmal sind es",
+          "selbst für mich zu",
+          "viele.\""
+        ]
+      }
+    ],
+    "stseq29": [
+      {
+        "unit_id": 100,
+        "portrait": "luu1",
+        "lines": [
+          "(N'Luurgh Nr. 1)",
+          "\"Drosnarrh Mbworgh?\""
+        ]
+      },
+      {
+        "unit_id": 130,
+        "portrait": "barg",
+        "lines": [
+          "(Bargana)",
+          "\"Na und? Laßt sie",
+          "doch in ihr Verderben",
+          "rennen.\""
+        ]
+      }
+    ],
+    "stseq3": [
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Raven! Den Göttern",
+          "sei gedankt für Dein",
+          "rechtzeitiges Auf-",
+          "tauchen.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Das war in der Tat",
+          "knapp am Tod vorbei.",
+          "Was wollten diese",
+          "Halsabschneider von",
+          "einem zurückgezogen",
+          "lebenden Magier der",
+          "weißen Gilde?\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Dieser Akt gehört",
+          "wohl zu den Zeichen",
+          "des näherkommenden",
+          "Chaos. Die magischen",
+          "Sphären erbeben unter",
+          "dem Ansturm der",
+          "schwarzen Kräfte.\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Aber was führt Euch",
+          "zu mir?",
+          "Langeweile wird es",
+          "wohl kaum sein?\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Das ist wahrlich",
+          "nicht der Grund. Wir",
+          "sind auf der Suche",
+          "nach Xhor. Wir brau-",
+          "chen Klarheit über",
+          "seine Rolle bei die-",
+          "sem Intrigenspiel um",
+          "die Thronfolge.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Kennt Ihr denn seinen",
+          "Aufenthaltsort?\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Hmm... Nicht genau,",
+          "aber Richtung Norden",
+          "sind die negativen",
+          "Kräfte am stärksten.",
+          "Ich werde Euch ",
+          "begleiten, wenn Ihr",
+          "erlaubt.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Wir danken Euch. Uns",
+          "sind guter Rat und",
+          "magische Kräfte",
+          "eine willkommene",
+          "Verstärkung.\""
+        ]
+      }
+    ],
+    "stseq30": [
+      {
+        "unit_id": 40,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Wo sollen wir jetzt",
+          "suchen?\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Den alten Geschich-",
+          "ten nach liegt am Fuße",
+          "des Vulkankegels ein",
+          "Verließ. Skorlo er-",
+          "zählte mir auf der",
+          "Fahrt, daß es dort",
+          "wirklich etwas gibt.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Dann laßt uns nicht",
+          "länger reden, wie",
+          "die Waschweiber son-",
+          "dern dorthin gehen und",
+          "nachschauen.\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Ich spüre einen",
+          "mächtigen Gegner. Seid",
+          "auf der Hut.\""
+        ]
+      }
+    ],
+    "stseq31": [
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Hoffentlich finden",
+          "wir den Gesuchten hier",
+          "- wenn nicht, dann keh-",
+          "ren wir sofort um und",
+          "sehen zu Hause nach",
+          "dem Rechten.\""
+        ]
+      }
+    ],
+    "stseq33": [
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "Die Lava schneidet",
+          "uns den Weg zum Boot",
+          "ab. Wir ziehen uns zu-",
+          "rück so schnell es",
+          "geht. Beeilt euch!,\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Wir müssen jedem",
+          "Kampf ausweichen,",
+          "sonst verbrennen wir",
+          "uns gewaltig den Hin-",
+          "tern.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Wer hier wem den",
+          "Hintern versengt ist",
+          "noch nicht raus!\""
+        ]
+      }
+    ],
+    "stseq34": [
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Das hätten wir gera-",
+          "de noch mal geschafft.",
+          "Jetzt geht's heim.\""
+        ]
+      }
+    ],
+    "stseq35": [
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"An dieser Stelle",
+          "wird die Höhle brei-",
+          "ter. Sichert nach al-",
+          "len Seiten, paßt aber",
+          "auf, daß ihr Euch da-",
+          "bei nicht aus den Au-",
+          "gen verliert.\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Ich habe das Gefühl,",
+          "als beobachte uns je-",
+          "mand. Seine mentale",
+          "Energie weht wie ein",
+          "Eishauch durch dieses",
+          "dunkle Gewölbe.\""
+        ]
+      },
+      {
+        "unit_id": 90,
+        "portrait": "durg",
+        "lines": [
+          "(Durgham)",
+          "\"Willkommen in Eurem",
+          "Grab! Dein Weg ist",
+          "hier zu Ende, Sohn des",
+          "Werthas. Mach Dich zum",
+          "Sterben bereit. Dein",
+          "Tod bringt mir mein",
+          "Ansehen zurück.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Mach die Rechnung",
+          "nicht ohne den Wirt,",
+          "Spaßvogel. Du wärst'",
+          "nicht der erste, der",
+          "an seiner großen",
+          "Schnauze erstickt.\""
+        ]
+      },
+      {
+        "unit_id": 40,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Zeig' Dein Gesicht,",
+          "wenn Du Dich traust.",
+          "Nur Feiglinge verstek-",
+          "ken sich in der Dun-",
+          "kelheit. Kämpfe gefäl-",
+          "ligst wie ein Mann.\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Diese Ratte wird uns",
+          "nicht den Gefallen tun",
+          "und sich offen einem",
+          "fairen Kampf stellen,",
+          "sonst wäre er nicht",
+          "der Oberschließer in",
+          "einem solchen Loch.\""
+        ]
+      },
+      {
+        "unit_id": 90,
+        "portrait": "durg",
+        "lines": [
+          "(Durgham)",
+          "\"Ihr seid für eure",
+          "provozierende Reden",
+          "bekannt, aber hier",
+          "wird nach meiner Pfei-",
+          "fe getanzt, hier gel-",
+          "ten meine Spielregeln.",
+          "Wir warten auf Euch.\""
+        ]
+      }
+    ],
+    "stseq36": [
+      {
+        "unit_id": 80,
+        "portrait": "poml",
+        "lines": [
+          "(Pomlorz)",
+          "\"Haltet ein und tut",
+          "uns nichts! Wir sind",
+          "nur ehrliche Diebe auf",
+          "der Suche nach glit-",
+          "zernden Steinen, die",
+          "wir hier vermuten. Wir",
+          "wollten gerade weg.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Gemach, gemach. Dann",
+          "kennt Ihr also den",
+          "Ausgang mein Freund?\""
+        ]
+      },
+      {
+        "unit_id": 80,
+        "portrait": "poml",
+        "lines": [
+          "(Pomlorz)",
+          "\"Ja, er liegt im Sü-",
+          "den. Aber der Schlüs-",
+          "sel dazu muß noch in",
+          "einer der Kisten ver-",
+          "steckt sein.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Dann suchen wir ihn",
+          "und Ihr begleitet uns",
+          "hinaus - gemeinsam",
+          "haben wir eine grös-",
+          "sere Chance.\""
+        ]
+      }
+    ],
+    "stseq37": [
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Was ist das? Ich",
+          "kann mich nicht mehr",
+          "bewegen ... \""
+        ]
+      },
+      {
+        "unit_id": 150,
+        "portrait": "dunk",
+        "lines": [
+          "(Dunkler Magier)",
+          "\"Genug der Störungen!",
+          "Sohn des Werthas, ich",
+          "bringe Euch jetzt an",
+          "einen sicheren Ort,",
+          "bis über Euer Schick-",
+          "sal entschieden ist.\""
+        ]
+      }
+    ],
+    "stseq38": [
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Wer seid Ihr und was",
+          "wollt Ihr?\""
+        ]
+      },
+      {
+        "unit_id": 80,
+        "portrait": "bard",
+        "lines": [
+          "(Bardolo)",
+          "\"Seid leise. Ich will",
+          "hier ausbrechen bevor",
+          "diese Sadisten mich",
+          "umbringen - so wie al-",
+          "le anderen auch. Dabei",
+          "ist mir jede Unter-",
+          "stützung willkommen.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Dann laßt uns gehen.",
+          "Ich habe nichts zu",
+          "verlieren.\""
+        ]
+      },
+      {
+        "unit_id": 80,
+        "portrait": "bard",
+        "lines": [
+          "(Bardolo)",
+          "\"Irgendwo muß noch",
+          "ein Gefangener sein.",
+          "Die Wachen reden in",
+          "sehr respektvollen Ton",
+          "von ihm. Wir werden",
+          "ihn als Verstärkung",
+          "gebrauchen können.\""
+        ]
+      }
+    ],
+    "stseq39": [
+      {
+        "unit_id": 50,
+        "portrait": "xhor",
+        "lines": [
+          "(Xhor)",
+          "\"Was...?",
+          "Na wenn das nicht",
+          "der kleine Thronerbe",
+          "ist! Wie kommst Du",
+          "denn in diesen Bau,",
+          "Raven?\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Spar' Dir die Iro-",
+          "nie, wenn wir uns",
+          "nicht beeilen, dann",
+          "ist's aus mit der Kro-",
+          "ne und demjenigen, der",
+          "sie trägt. Komm, reden",
+          "können wir später.\""
+        ]
+      },
+      {
+        "unit_id": 80,
+        "portrait": "bard",
+        "lines": [
+          "(Bardolo)",
+          "\"Ihr kennt Euch?...",
+          "Egal, wir müssen wei-",
+          "ter. Reden könnt Ihr",
+          "später noch genug.",
+          "Hört - der Alarm wurde",
+          "ausgelöst. Bloß raus",
+          "hier\""
+        ]
+      },
+      {
+        "unit_id": 90,
+        "portrait": "kerk",
+        "lines": [
+          "(Kerkermeister)",
+          "\"Sperrt die Ausgänge!",
+          "Die Zelle Nr. 1 wurde",
+          "gewaltsam geöffnet.\""
+        ]
+      }
+    ],
+    "stseq4": [
+      {
+        "unit_id": 90,
+        "portrait": "unt",
+        "lines": [
+          "(Unterführer)",
+          "\"Die Zeit ist gut",
+          "gewählt, der Alte",
+          "scheint allein zu",
+          "sein. Wir können",
+          "losschlagen!\""
+        ]
+      },
+      {
+        "unit_id": 100,
+        "portrait": "gho",
+        "lines": [
+          "(Ghorlan)",
+          "\"Paßt auf, daß wir",
+          "nicht gestört werden.",
+          "Ein Trupp bewacht die",
+          "Straße zur Stadt, die",
+          "anderen machen kurzen",
+          "Prozeß.\""
+        ]
+      },
+      {
+        "unit_id": 80,
+        "portrait": "unt",
+        "lines": [
+          "(Unterführer)",
+          "\"Wir übernehmen",
+          "die Rückendeckung.",
+          "Beeilt Euch!",
+          "Da kommen Leute aus",
+          "der Stadt.\""
+        ]
+      },
+      {
+        "unit_id": 100,
+        "portrait": "rav",
+        "lines": [
+          "(Ghorlan)",
+          "\"Haltet sie auf!",
+          "Wir können keine",
+          "Zeugen gebrauchen!\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"...Räuber!",
+          "Wir müssen dem",
+          "alten Magier",
+          "helfen!",
+          "Schnell...\""
+        ]
+      }
+    ],
+    "stseq40": [
+      {
+        "unit_id": 40,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Xhor! Wirklich, Du",
+          "bist es. Ich wußte,",
+          "daß wir uns wiederse-",
+          "hen. Niemals wieder",
+          "soll uns etwas tren-",
+          "nen.\""
+        ]
+      },
+      {
+        "unit_id": 50,
+        "portrait": "xhor",
+        "lines": [
+          "(Xhor)",
+          "\"Schön, Dich zu se-",
+          "hen Nyana. Ja, in der",
+          "Tat - nichts und nie-",
+          "mand soll uns jetzt",
+          "noch einmal auseinan-",
+          "derbringen.\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Die Ereignisse zei-",
+          "gen, daß die Macht der",
+          "weißen Bruderschaft",
+          "längst nicht so unbe-",
+          "deutend ist, wie es",
+          "sich manche gerne wün-",
+          "schten.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Ja, ich glaube, daß",
+          "wir jetzt eine kleine",
+          "Armee sind, die sich",
+          "selbst gegen die Macht",
+          "der Hölle zu wehren",
+          "weiß.\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Wir sollten uns hier",
+          "nicht allzu lange auf-",
+          "halten, die Zeit",
+          "drängt und wir haben",
+          "nur eine einzige Chan-",
+          "ce - Morgana vor dem",
+          "Gegner zu erreichen.\""
+        ]
+      }
+    ],
+    "stseq41": [
+      {
+        "unit_id": 80,
+        "portrait": "zur",
+        "lines": [
+          "(Zurgud)",
+          "\"Sieht aus, als wür-",
+          "den wir gebraucht,",
+          "Männer.\""
+        ]
+      }
+    ],
+    "stseq44": [
+      {
+        "unit_id": 140,
+        "portrait": "nurd",
+        "lines": [
+          "(Nurdog)",
+          "\"Euch jetzt töten...\""
+        ]
+      }
+    ],
+    "stseq45": [
+      {
+        "unit_id": 150,
+        "portrait": "schm",
+        "lines": [
+          "(Schmurg)",
+          "\".. und dann fressen.\""
+        ]
+      }
+    ],
+    "stseq46": [
+      {
+        "unit_id": 100,
+        "portrait": "gref",
+        "lines": [
+          "(Greffon)",
+          "\"Oouuhhrrgg...\""
+        ]
+      }
+    ],
+    "stseq47": [
+      {
+        "unit_id": 30,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Das Gelände in die-",
+          "ser von den Göttern",
+          "verlassenen Gegend",
+          "wird immer unwegsamer.",
+          "Werden wir noch recht-",
+          "zeitig in Morgana ein-",
+          "treffen?\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Das schwierigste",
+          "Stück liegt sogar noch",
+          "vor uns. Trotzdem muß",
+          "es uns einfach gelin-",
+          "gen, vor den Meistern",
+          "auf die Regierungs-",
+          "truppen zu treffen\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Und wieder einmal",
+          "führt uns der Weg der",
+          "Erkenntnis an den",
+          "Punkt zurück, an dem",
+          "alles begann.\""
+        ]
+      },
+      {
+        "unit_id": 50,
+        "portrait": "xhor",
+        "lines": [
+          "(Xhor)",
+          "\"Ich glaube nicht,",
+          "daß wir so ohne wei-",
+          "teres durch dieses Tal",
+          "ziehen können. Irgend-",
+          "etwas liegt in der",
+          "Luft\""
+        ]
+      }
+    ],
+    "stseq48": [
+      {
+        "unit_id": 80,
+        "portrait": "berg",
+        "lines": [
+          "(Berg-Luurg)",
+          "\"Grroouuuwwwll...\""
+        ]
+      }
+    ],
+    "stseq49": [
+      {
+        "unit_id": 90,
+        "portrait": "berg",
+        "lines": [
+          "(Berg-Luurg)",
+          "\"Ffaarrrrchch...\""
+        ]
+      }
+    ],
+    "stseq5": [
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(ARMITAS)",
+          "\"Es wird Nacht. Wir",
+          "sollten eine Rast",
+          "einlegen, um die",
+          "Wunden zu heilen",
+          "und wieder zu",
+          "Kräften zu kommen.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(RAVEN)",
+          "\"Wenn wir weiter so",
+          "zÖgerlich zu Werke",
+          "gehen, erreichen wir",
+          "unser Ziel wahr-",
+          "scheinlich nie!\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(CERANO)",
+          "\"Ganz ohne Vorräte",
+          "könnten wir das Ende",
+          "der Suche schneller",
+          "erreichen als uns",
+          "lieb ist.\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(ARMITAS)",
+          "\"Nicht weit von hier",
+          "liegt die Schenke",
+          "des Henkers von",
+          "Morgana, dessen",
+          "Gastfreundschaft wir",
+          "in Anspruch nehmen",
+          "können.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(BERETTAR)",
+          "\"Welch hoher Besuch.",
+          "Wer ist es denn heute,",
+          "der meiner Dienste be-",
+          "darf?\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(CERANO)",
+          "\"Niemand! Doch wenn es",
+          "Euch an Arbeit man-",
+          "gelt, dann schließt",
+          "Euch doch uns'rer Ge-",
+          "sellschaft an. Wie",
+          "es sich bis jetzt an-",
+          "läßt, werdet Ihr ",
+          "reichlich zu tun ",
+          "haben.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(BERETTAR)",
+          "\"Wohl denn. Wenn kluge",
+          "Worte nichts er-",
+          "reichen, dann soll ",
+          "mein Beil Euch Ge-",
+          "hör verschaffen.\""
+        ]
+      }
+    ],
+    "stseq50": [
+      {
+        "unit_id": 100,
+        "portrait": "berg",
+        "lines": [
+          "(Berg-Luurg)",
+          "\"Iiiieeehhh...\""
+        ]
+      }
+    ],
+    "stseq51": [
+      {
+        "unit_id": 110,
+        "portrait": "berg",
+        "lines": [
+          "(Berg-Luurg)",
+          "\"Booorrghuunn...\""
+        ]
+      }
+    ],
+    "stseq55": [
+      {
+        "unit_id": 150,
+        "portrait": "berg",
+        "lines": [
+          "(Berg-Luurg)",
+          "\"Aaieehhh...\""
+        ]
+      }
+    ],
+    "stseq56": [
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Da hast Du die Ty-",
+          "pen, nach denen es",
+          "vorhin so gerochen",
+          "hat. Die sehen ver-",
+          "dammt nach Krawall",
+          "aus, wenn Ihr mich",
+          "fragt.\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Eins muß man diesen",
+          "Typen lassen - denen",
+          "fällt immer etwas neu-",
+          "es ein. Nur die Bosse",
+          "drücken sich davor,",
+          "auch mal eins auf die",
+          "Mütze zu kriegen.\""
+        ]
+      },
+      {
+        "unit_id": 40,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Meine Güte! Was",
+          "ist denn das?\""
+        ]
+      },
+      {
+        "unit_id": 50,
+        "portrait": "xhor",
+        "lines": [
+          "(Xhor)",
+          "\"Berg-Luurgs! Die ha-",
+          "ben uns gerade noch in",
+          "der Sammlung gefehlt.\""
+        ]
+      }
+    ],
+    "stseq57": [
+      {
+        "unit_id": 50,
+        "portrait": "xhor",
+        "lines": [
+          "(Xhor)",
+          "\"Das ist ein merkwür-",
+          "diger Verein hier.",
+          "Gibt es diesen Orden",
+          "schon länger?\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Ich habe von diesen",
+          "Betbrüdern noch nie",
+          "gehört.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Für den Moment kann",
+          "uns das egal sein,",
+          "Hauptsache, wir haben",
+          "durch diese Abkürzung",
+          "eine Chance noch",
+          "rechtzeitig nach Hause",
+          "zu kommen!\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"Nehmt Euch in Acht",
+          "vor dieser Art von",
+          "Frömmigkeit. Hier wird",
+          "zu den falschen Göt-",
+          "tern gebetet.\""
+        ]
+      }
+    ],
+    "stseq58": [
+      {
+        "unit_id": 80,
+        "portrait": "magi",
+        "lines": [
+          "(Magier-Meister)",
+          "\"Bekehrt sie! Unge-",
+          "horsam wird nicht",
+          "geduldet.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Ts, ts, ts... Die",
+          "geben wohl nie auf.",
+          "Arme Irre, verpfeift",
+          "euch lieber, sonst",
+          "fliegen die Fetzen.\""
+        ]
+      },
+      {
+        "unit_id": 40,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Der Tanz beginnt.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Auf und durch!\""
+        ]
+      }
+    ],
+    "stseq59": [
+      {
+        "unit_id": 80,
+        "portrait": "dunk",
+        "lines": [
+          "(Dunkler Magier)",
+          "\"Gebt auf und öffnet",
+          "Euch der wahren Lehre",
+          "des universellen und",
+          "unabwendbaren Chaos.\""
+        ]
+      },
+      {
+        "unit_id": 70,
+        "portrait": "wert",
+        "lines": [
+          "(Werthas)",
+          "\"Schert Euch zu dem",
+          "Teufel zurück, der Euch",
+          "geschickt hat. Andern-",
+          "falls m;ssen wir dabei",
+          "nachhelfen.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Vater! Gottseidank,",
+          "wir kommen nicht zu",
+          "spät. Aber wo sind die",
+          "Truppen der Verteidi-",
+          "ger?\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Ich habe das ungute",
+          "Gefühl, daß wir diese",
+          "in voller Pracht vor",
+          "uns sehen - und das",
+          "auch nicht mehr lange,",
+          "wie es scheint.\""
+        ]
+      },
+      {
+        "unit_id": 70,
+        "portrait": "wert",
+        "lines": [
+          "(Werthas)",
+          "\"Da kommen noch mehr",
+          "von den Verrätern.",
+          "Nur zu, das macht auch",
+          "keinen Unterschied",
+          "mehr.\""
+        ]
+      },
+      {
+        "unit_id": 50,
+        "portrait": "xhor",
+        "lines": [
+          "(Xhor)",
+          "\"Ich habe geahnt, daß",
+          "es so kommt. Du hast",
+          "Dich wahrlich nicht",
+          "sehr verändert seit",
+          "unserer letzten Be-",
+          "gegnung.\""
+        ]
+      },
+      {
+        "unit_id": 70,
+        "portrait": "wert",
+        "lines": [
+          "(Werthas)",
+          "\"Spar Dir deinen",
+          "Spott. Es genügt auch",
+          "so schon, was Du uns",
+          "allen angetan hast.",
+          "Aber dem machen wir",
+          "jetzt ein Ende.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Anscheinend ist der",
+          "Alte auf dem Kriegs-",
+          "pfad.\""
+        ]
+      },
+      {
+        "unit_id": 60,
+        "portrait": "tscha",
+        "lines": [
+          "(Tscharkas)",
+          "\"Jetzt ist es aber",
+          "genug, Du alter Quer-",
+          "schädel. Sei froh, daß",
+          "die Grünschnäbel end-",
+          "lich zurück sind. Das",
+          "gibt den alten Knochen",
+          "wieder Schwung.\""
+        ]
+      }
+    ],
+    "stseq6": [
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Heh..., ist da je-",
+          "mand? Hier ist Prinz",
+          "Raven von Morgan. Gebt",
+          "Euch zu erkennen,",
+          "sonst räuchern wir",
+          "Euch aus!\""
+        ]
+      },
+      {
+        "unit_id": 110,
+        "portrait": "wac",
+        "lines": [
+          "(Der Wächter)",
+          "\"Führwahr, allein die",
+          "Dreistigkeit an diesem",
+          "geweihten Ort nur im",
+          "Hemd und mit einem",
+          "Brotmesser bewaffnet",
+          "zu erscheinen, beweist",
+          "Eure Abstammung zur",
+          "Genüge. Ist es wieder",
+          "an der Zeit? Wo habt",
+          "Ihr die Zeichen der",
+          "Macht?\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Oh... Wer bist Du",
+          "denn? Weshalb fragst",
+          "Du mich nach einer",
+          "Legitmation, wo Du",
+          "mich doch erkannt",
+          "hast?\""
+        ]
+      },
+      {
+        "unit_id": 110,
+        "portrait": "wac",
+        "lines": [
+          "(Der Wächter)",
+          "\"Verschwindet von",
+          "hier, wenn der König",
+          "Euch nicht eingeweiht",
+          "hat. Unbefugten ist",
+          "der Zutritt nicht ge-",
+          "stattet. Es sei denn,",
+          "Ihr besiegt mich im",
+          "Kampf.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Du hast Glück, daß",
+          "wir in großer Eile",
+          "sind, aber ich komme",
+          "auf diese Herausfor-",
+          "derung zurück und wenn",
+          "es erst in Teil 3",
+          "ist.\""
+        ]
+      }
+    ],
+    "stseq60": [
+      {
+        "unit_id": 70,
+        "portrait": "wert",
+        "lines": [
+          "(Werthas)",
+          "\"Nicht übel, Jungs.",
+          "Vielleicht wird aus",
+          "Euch doch noch was!\""
+        ]
+      },
+      {
+        "unit_id": 50,
+        "portrait": "xhor",
+        "lines": [
+          "(Xhor)",
+          "\"Hat der Mensch noch",
+          "Töne? Vater hat mal",
+          "nicht gemeckert.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Das fehlt einem ir-",
+          "gendwie schon, nicht",
+          "wahr?\""
+        ]
+      }
+    ],
+    "stseq61": [
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Schon alle?",
+          "Es fing gerade an",
+          "Spaß zu machen.\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "arm",
+        "lines": [
+          "(Raven)",
+          "\"Ich fühle, daß sich",
+          "noch jemand hier be-",
+          "findet. Bleibt wach-",
+          "sam, Leute.\""
+        ]
+      }
+    ],
+    "stseq66": [
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Da sieht man ja",
+          "nicht die Hand vor",
+          "Augen. Xhor?\""
+        ]
+      },
+      {
+        "unit_id": 50,
+        "portrait": "xhor",
+        "lines": [
+          "(Xhor)",
+          "\"Ja, was ist?\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Hier unten gibt es",
+          "Waffenkammern, die es",
+          "lohnt, aufzusuchen.",
+          "Wie wär's?\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Ich kann keinen Geg-",
+          "ner riechen - aber ich",
+          "spüre, daß welche",
+          "da sind.\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Wir sollten auf alles",
+          "gefaßt sein. Wer eine",
+          "solche Energieglocke",
+          "beherrscht, hat noch",
+          "andere Nettigkeiten",
+          "auf Lager.\""
+        ]
+      }
+    ],
+    "stseq67": [
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Jetzt nach oben!",
+          "Hoffentlich bekommen",
+          "wir den Drahtzieher",
+          "endlich zu Gesicht\""
+        ]
+      }
+    ],
+    "stseq68": [
+      {
+        "unit_id": 50,
+        "portrait": "xhor",
+        "lines": [
+          "(Xhor)",
+          "\"Da wären wir - ",
+          "und keine Sekunde zu",
+          "früh, wie's scheint.\""
+        ]
+      },
+      {
+        "unit_id": 40,
+        "portrait": "nyan",
+        "lines": [
+          "(Nyana)",
+          "\"Was ist das?\""
+        ]
+      },
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Räumen wir erst",
+          "einmal unter den Geg-",
+          "nern auf, dann sehen",
+          "wir weiter.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Die oder wir.",
+          "Die Entscheidung ist",
+          "gekommen.\""
+        ]
+      },
+      {
+        "unit_id": 20,
+        "portrait": "arm",
+        "lines": [
+          "(Armitas)",
+          "\"So sehen wir uns",
+          "denn endlich einmal",
+          "von Angesicht zu An-",
+          "gesicht, Eminenz der",
+          "Hölle.\""
+        ]
+      },
+      {
+        "unit_id": 80,
+        "portrait": "dunk",
+        "lines": [
+          "(Dunkler Kaiser)",
+          "\"Dieser Anblick ist",
+          "allen Todgeweihten",
+          "gewährt. Warum nicht",
+          "auch Euch?\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Schon mal in den",
+          "Spiegel gesehen?\""
+        ]
+      }
+    ],
+    "stseq7": [
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Achtung mit diesen",
+          "Gestalten der Nacht",
+          "ist sicher nicht zu",
+          "spaßen!\""
+        ]
+      }
+    ],
+    "stseq70": [
+      {
+        "unit_id": 120,
+        "portrait": "arm",
+        "lines": [
+          "(Flammenseelen)",
+          "\"...\""
+        ]
+      }
+    ],
+    "stseq71": [
+      {
+        "unit_id": 100,
+        "portrait": "arm",
+        "lines": [
+          "(Vampire)",
+          "\"AAARRRHHRG\""
+        ]
+      }
+    ],
+    "stseq72": [
+      {
+        "unit_id": 80,
+        "portrait": "arm",
+        "lines": [
+          "(Ghoule)",
+          "\"GRRRRRR...\""
+        ]
+      }
+    ],
+    "stseq8": [
+      {
+        "unit_id": 9,
+        "portrait": "rav",
+        "lines": [
+          "(Raven)",
+          "\"Barani!",
+          "Sie haben das Dorf",
+          "überfallen und wollen",
+          "sich gerade mit der",
+          "Beute und einer Geisel",
+          "davonmachen.\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Wir sollten sie",
+          "aufhalten und ein",
+          "Exempel statuieren.\""
+        ]
+      },
+      {
+        "unit_id": 90,
+        "portrait": "rang",
+        "lines": [
+          "(Rangor)",
+          "\"Wer wagt es, uns",
+          "bei der Arbeit zu",
+          "stören? Haltet sie",
+          "auf, damit ich zu-",
+          "erst einmal unseren",
+          "Fang in Sicherheit",
+          "bringen kann.\""
+        ]
+      },
+      {
+        "unit_id": 120,
+        "portrait": "barani",
+        "lines": [
+          "(Barani)",
+          "\"Attacke!",
+          "Eure Gebeine werden in",
+          "der Sonne bleichen!\""
+        ]
+      },
+      {
+        "unit_id": 130,
+        "portrait": "barani",
+        "lines": [
+          "(Barani)",
+          "\"Das Ziel Eurer",
+          "Reise ist das Reich",
+          "der Toten!\""
+        ]
+      },
+      {
+        "unit_id": 140,
+        "portrait": "barani",
+        "lines": [
+          "(Barani)",
+          "\"Wer sich wehrt,",
+          "der stirbt einen",
+          "qualvollen Tod!\""
+        ]
+      }
+    ],
+    "stseq9": [
+      {
+        "unit_id": 100,
+        "portrait": "gho",
+        "lines": [
+          "(Ghorlan)",
+          "\"Wir sind genau",
+          "richtig! Diesmal wird",
+          "der Kampf entschie-",
+          "den, Prinz Raven.",
+          "Jetzt seid Ihr dran!\""
+        ]
+      },
+      {
+        "unit_id": 10,
+        "portrait": "cer",
+        "lines": [
+          "(Cerano)",
+          "\"Achtung, der",
+          "Strauchdieb mit sei-",
+          "nen Kumpanen ist im",
+          "Anmarsch. Wir dürfen",
+          "nicht zwischen die",
+          "Gegner geraten!\""
+        ]
+      },
+      {
+        "unit_id": 30,
+        "portrait": "ber",
+        "lines": [
+          "(Berettar)",
+          "\"Noch mehr Kund-",
+          "schaft. Nur nicht",
+          "drängeln, hier be-",
+          "kommt jeder, was er",
+          "verdient.\""
+        ]
+      },
+      {
+        "unit_id": 80,
+        "portrait": "keul",
+        "lines": [
+          "(Keulosso)",
+          "\"Endlich krieg ich",
+          "den Unhold zu fassen!\""
+        ]
+      },
+      {
+        "unit_id": 100,
+        "portrait": "gho",
+        "lines": [
+          "(Ghorlan)",
+          "\"Verflixt, der Stein-",
+          "haufen ist uns auf",
+          "den Fersen!\""
+        ]
+      }
+    ]
+  },
+  "infos": {
+    "info0": [
+      "Einsiedler, vormals",
+      "erster Denker im Reich",
+      "Morgans. Die",
+      "Güte seines Wesens",
+      "und die Stärke seines",
+      "Charakters prägen ihn",
+      "als Quell der Macht",
+      "und Hilfsbereitschaft."
+    ],
+    "info1": [
+      "Der königliche ",
+      "Scharfrichter, wegen ",
+      "seiner Freude an der",
+      "Arbeit von allen ge-",
+      "mieden, macht auch im",
+      "offenen Kampf seinem",
+      "Ruf alle Ehre."
+    ],
+    "info10": [
+      "Raubmörder unbekann-",
+      "ter Herkunft, dessen",
+      "Gesicht noch kein",
+      "Lebender je gesehen",
+      "hat. Gerüchten zu-",
+      "folge steckt unter der",
+      "Maske eine bekannte",
+      "Persönlichkeit..."
+    ],
+    "info11": [
+      "Die selbstständigen",
+      "Jagdtruppenführer",
+      "genießen das Ver-",
+      "trauen Ihres Stammes-",
+      "fürsten und opfern",
+      "sich blind auf dessen",
+      "Kommando."
+    ],
+    "info12": [
+      "Die selbstständigen",
+      "Jagdtruppenführer",
+      "genießen das Ver-",
+      "trauen Ihres Stammes-",
+      "fürsten und opfern",
+      "sich blind auf dessen",
+      "Kommando."
+    ],
+    "info13": [
+      "Die selbstständigen",
+      "Jagdtruppenführer",
+      "genießen das Ver-",
+      "trauen Ihres Stammes-",
+      "fürsten und opfern",
+      "sich blind auf dessen",
+      "Kommando."
+    ],
+    "info14": [
+      "Der Stammesfürst der",
+      "Barani verweigert den",
+      "Aid auf das Herrscher-",
+      "haus, das ihm den",
+      "Sklavenhandel ver-",
+      "bieten will."
+    ],
+    "info15": [
+      "Riesennager, die beim",
+      "Geruch von Blut meist",
+      "in Scharen blindwütig",
+      "alles anfallen, was",
+      "ihnen in die Quere",
+      "kommt."
+    ],
+    "info16": [
+      "Die selbstständigen",
+      "Jagdtruppenführer",
+      "genießen das Ver-",
+      "trauen Ihres Stammes-",
+      "fürsten und opfern",
+      "sich blind auf dessen",
+      "Kommando."
+    ],
+    "info17": [
+      "Der ehemalge erste Rit-",
+      "ter am Hofe König Wer-",
+      "tha's hat sich seit",
+      "Jahren den negativen",
+      "Kräften verschrieben",
+      "und fungiert seither",
+      "als deren Handlanger."
+    ],
+    "info18": [
+      "Wüstenbewohner, die",
+      "sich tagsüber auf",
+      "glühenden Steinen",
+      "mit Hitze auftanken,",
+      "um Nachts ihren Opfern",
+      "nachzustellen."
+    ],
+    "info19": [
+      "Sie kommen in der Nähe",
+      "von warmen Gewässern",
+      "vor und können sowohl",
+      "zu Lande als auch (be-",
+      "vorzugt) im Wasser ja-",
+      "gen."
+    ],
+    "info2": [
+      "Gelehrter und jüng-",
+      "ster Absolvent der",
+      "Akademie der univer-",
+      "sellen Künste. Sein",
+      "Rang als königlicher",
+      "Hofnarr eröffnet ihm",
+      "vielfältige Entwick-",
+      "lungsmöglichkeiten."
+    ],
+    "info20": [
+      "Vertrauter des dunklen",
+      "Ritters und stellver-",
+      "tretender Befehlsha-",
+      "ber von dessen Streit-",
+      "kräfte bei Feldzügen."
+    ],
+    "info21": [
+      "Der Herr auf Schloß",
+      "Brodbar ist Wächter",
+      "über ein grausiges",
+      "Geheimverlies der",
+      "schwarzen Gilde."
+    ],
+    "info22": [
+      "Er steht als letzte",
+      "Abwehr vor seinem",
+      "Herrn und ist bereit",
+      "sich bedingungslos",
+      "zu opfern, wenn es",
+      "die Situation erfor-",
+      "dert."
+    ],
+    "info23": [
+      "Ihm untersteht die",
+      "Wacheinheit des Forts",
+      "vor den Toren von",
+      "Schloß Brodbar. Ein",
+      "Zurückweichen ist für",
+      "ihn undenkbar - lieber",
+      "geht er in den Tod."
+    ],
+    "info24": [
+      "Als letztes Kommando",
+      "besetzen sie die Türme",
+      "der gesamten Anlage,um",
+      "eventuelle Eindring-",
+      "linge zurückzuschla-",
+      "gen."
+    ],
+    "info25": [
+      "Als letztes Kommando",
+      "besetzen sie die Türme",
+      "der gesamten Anlage,um",
+      "eventuelle Eindring-",
+      "linge zurückzuschla-",
+      "gen."
+    ],
+    "info26": [
+      "Aus Rache für die Zer-",
+      "störung ihrer Nistplät-",
+      "ze am Berghang über-",
+      "fallen einzelne Sippen",
+      "dieser Raubvögel ab",
+      "und an das Schloß."
+    ],
+    "info27": [
+      "Der Wächter ist ein",
+      "Pendler zwischen den",
+      "Dimensionen, der mit",
+      "den Seelen der Ermor-",
+      "deten den Tunnel zwi-",
+      "schen seinen Existenz-",
+      "ebenen festigt."
+    ],
+    "info28": [
+      "Vertrauter des dunklen",
+      "Ritters und stellver-",
+      "tretender Befehlsha-",
+      "ber von dessen Streit-",
+      "kräfte bei Feldzügen."
+    ],
+    "info29": [
+      "Ehemals königlicher",
+      "Admiral, der offi-",
+      "ziell wegen eigenmäch-",
+      "tigen Handelns geäch-",
+      "tet wurde, in Wahrheit",
+      "aber im Dienste der",
+      "weißen Magier steht."
+    ],
+    "info3": [
+      "Ehemaliger Söldner,",
+      "den seine unehrenhafte",
+      "Entlassung aus der",
+      "Truppe vom rechten",
+      "Weg abgebracht hat.",
+      "Spezialität:",
+      "Keinerlei Zeugen zu",
+      "hinterlassen."
+    ],
+    "info30": [
+      "Targod's Gefährtin und",
+      "1.Maat auf dem Leicht-",
+      "kampfschiff 'Renewal'.",
+      "Sie ist als einzige an",
+      "Bord über dessen",
+      "Doppelagentenrolle",
+      "informiert"
+    ],
+    "info31": [
+      "Der Anführer eines",
+      "Trupps wechselblütiger",
+      "Kroohul aus dem nörd-",
+      "lichen Nebelmeer hat",
+      "von seiner Rasse den",
+      "Auftrag, südliche Regi-",
+      "onen zu unterwerfen."
+    ],
+    "info32": [
+      "Der Rangfolge entspre-",
+      "chend ist der zweit-",
+      "höchste Nichtmensch-",
+      "liche vor Ort sowohl",
+      "stellvertretender Be-",
+      "fehlshaber als auch",
+      "Führer der Muur'Than."
+    ],
+    "info33": [
+      "Der verhaßte Piraten-",
+      "führer der Morgan-See,",
+      "dessen Taten eine blu-",
+      "tige Spur in der Ge-",
+      "schichte der Seefahrt",
+      "sind, verrät Morgan an",
+      "die Kroohuls."
+    ],
+    "info34": [
+      "Er ist Unterführer auf",
+      "Bargana's Schiff und",
+      "hat sich als Komman-",
+      "dant der Entermann-",
+      "schaft den Ruf eines",
+      "gnadenlosen Schläch-",
+      "ters erworben."
+    ],
+    "info35": [
+      "Krusko's Schatten beim",
+      "Plündern und der ein-",
+      "zige Morganer, der die",
+      "Sprache der Krohuuls",
+      "beherrscht."
+    ],
+    "info36": [
+      "Nach einem weiteren",
+      "Schritt in der diabo-",
+      "lischen Metamorphose",
+      "zum dunklen Meister",
+      "kehrt der Gegner aus",
+      "der Höhle mit Rache-",
+      "gelüsten zurück."
+    ],
+    "info37": [
+      "Aus den Muur'Than ge-",
+      "züchtetes Kampfreptil,",
+      "das mit selbstzerstö-",
+      "rerischer Aggression",
+      "seine Artgenossen in",
+      "den Kampf führt."
+    ],
+    "info38": [
+      "Der verhaßte Piraten-",
+      "führer der Morgan-See,",
+      "dessen Taten eine blu-",
+      "tige Spur in der Ge-",
+      "schichte der Seefahrt",
+      "sind, verrät Morgan an",
+      "die Kroohuls."
+    ],
+    "info39": [
+      "Steinerne Statuen, die",
+      "als Wächter über die",
+      "Insel verteilt sind",
+      "und durch negative Ma-",
+      "gie zu Scheinleben er-",
+      "weckt werden können."
+    ],
+    "info4": [
+      "Raubmörder unbekann-",
+      "ter Herkunft, dessen",
+      "Gesicht noch kein",
+      "Lebender je gesehen",
+      "hat. Gerüchten zu-",
+      "folge steckt unter der",
+      "Maske eine bekannte",
+      "Persönlichkeit..."
+    ],
+    "info40": [
+      "Steinerne Statuen, die",
+      "als Wächter über die",
+      "Insel verteilt sind",
+      "und durch negative Ma-",
+      "gie zu Scheinleben er-",
+      "weckt werden können."
+    ],
+    "info41": [
+      "Steinerne Statuen, die",
+      "als Wächter über die",
+      "Insel verteilt sind",
+      "und durch negative Ma-",
+      "gie zu Scheinleben er-",
+      "weckt werden können."
+    ],
+    "info42": [
+      "Skorpionartige Riesen-",
+      "insekten, die in Spal-",
+      "ten und Schründen des",
+      "heißen Vulkangesteins",
+      "hausen. Sie sind die",
+      "heimlichen Herrscher",
+      "der Insel."
+    ],
+    "info43": [
+      "Von den dunklen Meis-",
+      "tern direkt eingesetz-",
+      "ter Statthalter vor",
+      "Ort und Bewacher des",
+      "Hochsicherheitsgefäng-",
+      "nisses am Fuße des",
+      "Vulkankegels."
+    ],
+    "info44": [
+      "Anführer einer Horde",
+      "von Gnomen, die bevor-",
+      "zugt in unterirdischen,",
+      "Gewölben nach Edel-",
+      "steinen sucht und je-",
+      "glichen Kontakt zu an-",
+      "deren Wesen meidet."
+    ],
+    "info45": [
+      "Verstoßener Meister",
+      "des inneren Zirkels",
+      "der dunklen Magier,",
+      "welcher in der Fest-",
+      "setzung von Raven sei-",
+      "ne Chance zur Rehabi-",
+      "litierung sieht."
+    ],
+    "info46": [
+      "Sie sind die Wöchter",
+      "der Unterwelt und kön-",
+      "nen im Dunklen sehen.",
+      "Aufgrund eines magi-",
+      "schen Feldes regene-",
+      "rieren sie sich stän-",
+      "dig."
+    ],
+    "info47": [
+      "Stammesfürst aus den",
+      "wilden Gegenden des",
+      "nördlichen Berglandes",
+      "der sein Volk vom Joch",
+      "der dunklen Fürsten",
+      "befreien will und dazu",
+      "dringend Hilfe sucht."
+    ],
+    "info48": [
+      "Herr über ein Gefäng-",
+      "nis, aus dem noch nie",
+      "jemand lebend entkam.",
+      "Er kümmert sich gerne",
+      "persönlich um seine",
+      "'Schutzbefohlenen'"
+    ],
+    "info49": [
+      "Der Sektionschef des",
+      "Obergeschoßes hat die",
+      "besondere Aufgabe bei",
+      "Ausbruchsversuchen den",
+      "Ausgang zu blockieren"
+    ],
+    "info5": [
+      "Untoter, der wegen",
+      "seines Hungers auf das",
+      "Fleisch Lebender ge-",
+      "fürchtet ist. Sein",
+      "Biß verwandelt sein",
+      "Opfer in Seines-",
+      "gleichen."
+    ],
+    "info50": [
+      "Die Wachleiter vom",
+      "Dienst patroullieren",
+      "in allen Gängen und",
+      "halten sich in den",
+      "Wachräumen für den",
+      "Alarmfall bereit."
+    ],
+    "info51": [
+      "Die Wachleiter vom",
+      "Dienst patroullieren",
+      "in allen Gängen und",
+      "halten sich in den",
+      "Wachräumen für den",
+      "Alarmfall bereit."
+    ],
+    "info52": [
+      "Die Wachleiter vom",
+      "Dienst patroullieren",
+      "in allen Gängen und",
+      "halten sich in den",
+      "Wachräumen für den",
+      "Alarmfall bereit."
+    ],
+    "info53": [
+      "Die Wachleiter vom",
+      "Dienst patroullieren",
+      "in allen Gängen und",
+      "halten sich in den",
+      "Wachräumen für den",
+      "Alarmfall bereit."
+    ],
+    "info54": [
+      "Die Wachleiter vom",
+      "Dienst patroullieren",
+      "in allen Gängen und",
+      "halten sich in den",
+      "Wachräumen für den",
+      "Alarmfall bereit."
+    ],
+    "info55": [
+      "Als Regionalfürst der",
+      "nordwestlichen Terri-",
+      "torien Morgan's und",
+      "ständiges Ratsmitglied",
+      "am Königshof stützt",
+      "seine Loyalität die",
+      "Krone entscheidend."
+    ],
+    "info56": [
+      "Verstoßener Meister",
+      "des inneren Zirkels",
+      "der dunklen Magier,",
+      "welcher in der Fest-",
+      "setzung von Raven sei-",
+      "ne Chance zur Rehabi-",
+      "litierung sieht."
+    ],
+    "info57": [
+      "Eine in Morgan unbe-",
+      "kannte Rasse von Flug-",
+      "wesen. Ihre katzenhaf-",
+      "te Gewandtheit und die",
+      "Schnelligkeit eines",
+      "Raubvogels machen sie",
+      "enorm gefährlich."
+    ],
+    "info58": [
+      "Jagdtrupp-Führer der",
+      "Tronks, einer halbin-",
+      "telligenten Kanniba-",
+      "lenrasse. Er trägt den",
+      "Ehrennamen 'Schädel-",
+      "sammler'"
+    ],
+    "info59": [
+      "Jagdtrupp-Führer der",
+      "Tronks, einer halbin-",
+      "telligenten Kanniba-",
+      "lenrasse. Er trägt den",
+      "Ehrennamen 'Knochen-",
+      "fresser.'"
+    ],
+    "info6": [
+      "Gnadenloser Nacht-",
+      "jäger, dessen wüt-",
+      "ende Attacken zu ",
+      "Schwächeanfällen",
+      "der Angegriffenen",
+      "wegen Blutverlustes",
+      "führen."
+    ],
+    "info60": [
+      "Jagdtrupp-Führer der",
+      "Tronks, einer halbin-",
+      "telligenten Kanniba-",
+      "lenrasse. Er trägt den",
+      "Ehrennamen 'Kiefer-",
+      "knacker.'"
+    ],
+    "info61": [
+      "Gefürchteter Echsen-",
+      "mensch des östlichen",
+      "Morgan. Seine Spezia-",
+      "lität ist das Fallen-",
+      "stellen und das erbar-",
+      "mungslose zu Tode het-",
+      "zen seiner Opfer."
+    ],
+    "info62": [
+      "Mitglied des Ringes",
+      "der Fünf, deren Ziel",
+      "die vollständige Un-",
+      "terjochung des Plane-",
+      "ten Draghkars ist."
+    ],
+    "info63": [
+      "Vorbeter eines neuen",
+      "Ordens, dessen Arbeit",
+      "die Machtübernahme in",
+      "Morgan durch die dun-",
+      "klen Magier vorberei-",
+      "ten soll."
+    ],
+    "info64": [
+      "Vorbeter eines neuen",
+      "Ordens, dessen Arbeit",
+      "die Machtübernahme in",
+      "Morgan durch die dun-",
+      "klen Magier vorberei-",
+      "ten soll."
+    ],
+    "info65": [
+      "Vorbeter eines neuen",
+      "Ordens, dessen Arbeit",
+      "die Machtübernahme in",
+      "Morgan durch die dun-",
+      "klen Magier vorberei-",
+      "ten soll."
+    ],
+    "info66": [
+      "Vorbeter eines neuen",
+      "Ordens, dessen Arbeit",
+      "die Machtübernahme in",
+      "Morgan durch die dun-",
+      "klen Magier vorberei-",
+      "ten soll."
+    ],
+    "info67": [
+      "Vorbeter eines neuen",
+      "Ordens, dessen Arbeit",
+      "die Machtübernahme in",
+      "Morgan durch die dun-",
+      "klen Magier vorberei-",
+      "ten soll."
+    ],
+    "info68": [
+      "Mitglied des Ringes",
+      "der Fünf, deren Ziel",
+      "die vollständige Un-",
+      "terjochung des Plane-",
+      "ten Draghkars ist."
+    ],
+    "info69": [
+      "Einer der fünf Meis-",
+      "ter des inneren Zir-",
+      "kels. Er kümmert sich",
+      "persönlich darum, daß",
+      "der Widerstand der Re-",
+      "gierungstreuen endgül-",
+      "tig gebrochen wird."
+    ],
+    "info7": [
+      "Die Geister von ehe-",
+      "maligen Priestern der",
+      "schwarzen Künste,",
+      "denen eine Aufnahme in",
+      "den Orden verwehrt",
+      "wurde."
+    ],
+    "info70": [
+      "Reservist der könig-",
+      "lichen Garde. Er führt",
+      "eine Miliz-Einheit,",
+      "die letzte Verteidi- ",
+      "gungslinie Morganas."
+    ],
+    "info71": [
+      "Gepanzerter Reiter",
+      "aus der Steppe Kwars.",
+      "Ihre Religion der Un-",
+      "terwerfung hat sie zu",
+      "nahezu perfekten",
+      "Kampfmaschinen werden",
+      "lassen."
+    ],
+    "info72": [
+      "Krieger aus der Garde",
+      "der dunklen Magier.",
+      "Sie tragen Schwebean-",
+      "züge unbekannter Her-",
+      "kunft, die ihnen im",
+      "flachen Land großen",
+      "Vorteil verschafft."
+    ],
+    "info73": [
+      "Geweihter Zeremonien-",
+      "meister der Thorgulls.",
+      "Seine Magie ergänzt",
+      "deren Waffenstärke",
+      "zur schieren Unüber-,",
+      "windlichkeit."
+    ],
+    "info74": [
+      "Wesen aus materiali-",
+      "sierter kosmischer",
+      "Energie. Eine unbe-",
+      "kannte Macht stellt",
+      "sie den Angreifern",
+      "unterstützend zur"
+    ],
+    "info75": [
+      "Hüter eines Feldes aus",
+      "reiner Energie, mit",
+      "deren Hilfe der dun-",
+      "kle Kaiser ein Tor",
+      "zwischen den Dimen-",
+      "sionen öffnen will."
+    ],
+    "info76": [
+      "Leibwächter und stän-",
+      "dige Begleiter des",
+      "dunklen Kaisers.Für",
+      "ihre Aufgabe stehen",
+      "sie mit ihrer Exi-",
+      "stenz ein."
+    ],
+    "info77": [
+      "Ursurpator aller ne-",
+      "gativer Gewalt auf",
+      "Morgan. Nach der Nie-",
+      "derlage der Gilde der",
+      "fünf will er seine ul-",
+      "timate Waffe einset-",
+      "zen: die Hölle selbst."
+    ],
+    "info78": [
+      "Prinz und einzig legi-",
+      "timer Sohn König",
+      "Werthas. Seine charis-",
+      "matische Ausstrahlung",
+      "und Begeisterungs-",
+      "fähigkeit machen ihn",
+      "zum geborenen Führer",
+      "und Feldherrn."
+    ],
+    "info79": [
+      "Die Prinzessin aus dem",
+      "fernen Land Xanxac ist",
+      "eine Amazone, die als",
+      "Gefährtin von Xhor ein",
+      "Leben in ständiger",
+      "Bedrohung führt."
+    ],
+    "info8": [
+      "Der König der Trolle",
+      "und Freund der weißen",
+      "Magier, will seinem",
+      "ärgsten Feind den Gar",
+      "ausmachen, wobei er",
+      "sich für Hilfe dank-",
+      "bar zeigt."
+    ],
+    "info80": [
+      "Der älteste Sohn Kö-",
+      "nig Werthas ist ein",
+      "Mann von starkem, un-",
+      "beugsamem Charakter,",
+      "der seinem Drang nach",
+      "Ungebundenheit allzu",
+      "oft freien Lauf läßt."
+    ],
+    "info9": [
+      "Der Stammesfürst der",
+      "Barani verweigert den",
+      "Aid auf das Herrscher-",
+      "haus, das ihm den",
+      "Sklavenhandel ver-",
+      "bieten will."
+    ]
+  },
+  "deaths": {
+    "death0": [
+      "(Armitas)",
+      "\"So geht es dann zu",
+      "Ende, ohne das Licht",
+      "der Weisheit je er-",
+      "blickt zu haben.\""
+    ],
+    "death1": [
+      "(BERETTAR)",
+      "\"Es ist soweit!",
+      "Gevatter Tod streckt",
+      "seine Hand aus nach",
+      "mir...\""
+    ],
+    "death10": [
+      "(Ghorlan)",
+      "\"Wieder hast Du mich",
+      "besiegt! Doch auch Du",
+      "kannst nicht ewig",
+      "leben!\""
+    ],
+    "death11": [
+      "(Leutnant-Barani)",
+      "\"Dafür werden Euch",
+      "die Maden auffressen",
+      "Ihr dreistes Pack!\""
+    ],
+    "death12": [
+      "(Leutnant-Barani)",
+      "\"Endlich darf ich in",
+      "das Reich der Ahnen.\""
+    ],
+    "death13": [
+      "(Leutnant-Barani)",
+      "\"Ich beuge den",
+      "Rücken vor soviel",
+      "Mut...Aaaahhhhh.\""
+    ],
+    "death14": [
+      "(Rangor)",
+      "\"Diese Schmach!",
+      "Ein freier Sohn der",
+      "Wüste wird besiegt",
+      "von verweichlichten",
+      "Stadtmenschen.\""
+    ],
+    "death15": [
+      "(Wüstenratte)",
+      "\"Ffffiiiieeehhhh...\""
+    ],
+    "death16": [
+      "(Leutnant-Barani)",
+      "\"Betrüger! Wer so",
+      "gut kämpft sollte",
+      "auch wie ein Krieger",
+      "aussehen und nicht",
+      "wie ein Haufen von",
+      "Narren und Kindern.\""
+    ],
+    "death17": [
+      "(Dunkler Ritter)",
+      "\"Jetzt, wo sich der",
+      "Schleier über meine",
+      "Augen legt erkenne ich",
+      "den Frevel meiner Ta-",
+      "ten. ",
+      "Hier, nehmt mein",
+      "Schwert.\""
+    ],
+    "death18": [
+      "(Felswurm)",
+      "\"Liiääääeeechhh...\""
+    ],
+    "death19": [
+      "(Schlange)",
+      "\"Zzzsssschhaarrgh...\""
+    ],
+    "death2": [
+      "(Cerano)",
+      "\"Wenn das Leben meiner",
+      "nicht mehr bedarf,",
+      "dann müssen wir uns",
+      "nun trennen, Raven.",
+      "Viel Glück auf",
+      "Deinem weiteren Weg!\""
+    ],
+    "death20": [
+      "\"Gnade, Prinz Raven!",
+      "Wir wurden falsch in-",
+      "formiert und unser An-",
+      "griff traf den Fal-",
+      "schen. Gebt uns eine",
+      "Chance dies wieder gut",
+      "zu machen.\""
+    ],
+    "death21": [
+      "(Statthalter)",
+      "\"So habt Ihr es doch",
+      "geschafft. Tretet denn",
+      "ein in die Kammern des",
+      "Meisters, wenn Ihr den",
+      "Mut dazu habt...",
+      "Harharharhar\""
+    ],
+    "death22": [
+      "(1. Wachoffizier)",
+      "\"Kommt schon Ihr",
+      "Feiglinge und macht",
+      "dem Spiel ein Ende.\""
+    ],
+    "death23": [
+      "(2. Wachoffizier)",
+      "\"Fahrt zur Hölle!",
+      "Hoffentlich ersauft",
+      "ihr wie die Ratten.\""
+    ],
+    "death24": [
+      "(Wachreserve-Führer)",
+      "\"Sie sind zu stark,",
+      "wir müssen uns zurück-",
+      "ziehen.\""
+    ],
+    "death25": [
+      "(Wachreserve-Führer)",
+      "\"Sie sind zu stark,",
+      "wir müssen uns zurück-",
+      "ziehen.\""
+    ],
+    "death26": [
+      "(Falken-Führer)",
+      "\"Krraaaaagghhhh...\""
+    ],
+    "death27": [
+      "(Skelett-Meister)",
+      "\"Narren, die Ihr doch",
+      "seid. Ihr könnt mich",
+      "gar nicht töten, Ihr",
+      "macht mich nur jedes-",
+      "mal stärker."
+    ],
+    "death28": [
+      "(Urbos)",
+      "\"Was habe ich Euch ge-",
+      "tan Ihr Meister, daß",
+      "Ihr mich so demütigt?",
+      "Die Falle ist doch zu-",
+      "geschnappt, das Opfer",
+      "bereitet...Aaahhh...\""
+    ],
+    "death29": [
+      "(Targod)",
+      "\"Aaargh...Der Hund",
+      "hat mich erwischt.",
+      "Skarla, sag' Prinz",
+      "Raven, daß sein Bru-",
+      "der und die schwar-",
+      "zen Magier.......\""
+    ],
+    "death3": [
+      "(Unterführer)",
+      "\"Wir sehen uns in der ",
+      "Hölle wieder...\""
+    ],
+    "death30": [
+      "(Skarla)",
+      "\"Ich hatte immer sol-",
+      "che Angst, daß Du vor",
+      "mir gehen mußt, Tar-",
+      "god. Jetzt verlasse",
+      "ich Dich. Das Chaos",
+      "war am Ende doch stär-",
+      "ker als die Liebe.\""
+    ],
+    "death31": [
+      "(N'Luurgh 1)",
+      "\"Molchs'naradal Uyhdo",
+      "sfaarnaumgihlk nar",
+      "...kroohuul..äch...\""
+    ],
+    "death32": [
+      "(N'Luurgh 2)",
+      "\"Braaghul.....",
+      "braaghuuul öd'em",
+      "sindfdrarsch\""
+    ],
+    "death33": [
+      "(Bargana)",
+      "\"Tötet mich nur! Mei-",
+      "ne Seele wird wieder-",
+      "kehren und mit ihr",
+      "alle Dämonen des Jen-",
+      "seits.\""
+    ],
+    "death34": [
+      "(Krusko)",
+      "\"Hoffentlich nehme",
+      "ich genug mit ins",
+      "Grab, um nicht alleine",
+      "in die Hölle zu müs-",
+      "sen.\""
+    ],
+    "death35": [
+      "(Vargas)",
+      "\"Die Grünhäutigen",
+      "werden die Macht über-",
+      "nehmen und euch alle",
+      "vernichten. Lang lebe",
+      "die Bruderschaft...\""
+    ],
+    "death36": [
+      "(Skelettlord)",
+      "\"Der Tod ist mein",
+      "Verbündeter. Eure",
+      "Bemühungen sind",
+      "vergebens, Euer",
+      "Schicksal besie-",
+      "gelt!\""
+    ],
+    "death37": [
+      "(NasargThan)",
+      "\"Brouuuuhhhgrrr...\""
+    ],
+    "death38": [
+      "(Bargana)",
+      "\"Tötet mich nur! Mei-",
+      "ne Seele wird wieder-",
+      "kehren und mit ihr",
+      "alle Dämonen des Jen-",
+      "seits.\""
+    ],
+    "death39": [
+      "(Felsenmensch)",
+      "\"Die Mutter wird Euch",
+      "verschlingen und zu",
+      "dem machen, was wir",
+      "sind. Euer Kampf ist",
+      "verloren, gebt auf.\""
+    ],
+    "death4": [
+      "(Ghorlan)",
+      "\"Diesmal bist Du noch",
+      "der Sieger!",
+      "Aber die Zeit der",
+      "Rache wird kommen...\""
+    ],
+    "death40": [
+      "(Felsenmensch)",
+      "\"Narren, die ihr",
+      "meint die Natur be-",
+      "zwingen zu können.\""
+    ],
+    "death41": [
+      "(Felsenmensch)",
+      "\"Mein Stein legt der",
+      "Meister auf euer",
+      "Gebein.\""
+    ],
+    "death42": [
+      "(Karaoki)",
+      "\"Krschss...hiijeehk\""
+    ],
+    "death43": [
+      "(Androndor)",
+      "\"Lächerliche Wichte,",
+      "die ihr seid. Euch",
+      "wird das Glück nicht",
+      "mehr lange helfen.",
+      "Den ihr sucht ist",
+      "an einem sicheren",
+      "Ort.\""
+    ],
+    "death44": [
+      "(Pomlorz)",
+      "\"Und ich wollte noch",
+      "so viel, schöne Steine",
+      "klauen...\""
+    ],
+    "death45": [
+      "(Durgham)",
+      "\"Ihr werdet es noch",
+      "bitter bereuen, die",
+      "Hand gegen einen Mei-",
+      "ster im Dienste der",
+      "wahren Herren dieser",
+      "Welt...Nein, nicht..,",
+      "ich...Herr...aaahhh\""
+    ],
+    "death46": [
+      "(Höhlendrache)",
+      "\"Groouuwhhwwwl...\""
+    ],
+    "death47": [
+      "(Bardolo)",
+      "\"Es war den Versuch",
+      "wert, oder? Viel Glück",
+      "mit mir ist's aus.\""
+    ],
+    "death48": [
+      "(Kerkermeister)",
+      "\"Hier kommt keiner",
+      "'raus. Nur über meine",
+      "Leiche....aaaahhhh.\""
+    ],
+    "death49": [
+      "(Oberaufseher)",
+      "\"Diese Schmach. ein",
+      "paar lausige Gefangene",
+      "zerstören meine Kar-",
+      "riere. Das überlebe",
+      "ich nicht.\""
+    ],
+    "death5": [
+      "(Ghoul)",
+      "\"Uuuurrrghhh!\""
+    ],
+    "death50": [
+      "(Aufseher)",
+      "\"Jedes Auflehnen ge-",
+      "gen uns ist sinnlos.\""
+    ],
+    "death51": [
+      "(Aufseher)",
+      "\"Zurück in Eure Zel-",
+      "len, sonst wird es",
+      "Euch übel ergehen.\""
+    ],
+    "death52": [
+      "(Aufseher)",
+      "\"Habt ihr denn keinen",
+      "Respekt vor Euren Her-",
+      "ren...nicht..uuuhhh.\""
+    ],
+    "death53": [
+      "(Aufseher)",
+      "\"Hätten wir Euch nur",
+      "gleich um die Ecke ge-",
+      "bracht.....,\""
+    ],
+    "death54": [
+      "(Aufseher)",
+      "\"Verdammte Teufel in",
+      "Menschengestalt, wer-",
+      "det Ihr wohl..eecchh\""
+    ],
+    "death55": [
+      "(Zurgud)",
+      "\"Aus und vorbei!",
+      "Sagt dem alten Hau-",
+      "degen Werthas, daß",
+      "ich bis zum letzten",
+      "Atemzug die gemeinsame",
+      "Sache verteidigt",
+      "habe.\""
+    ],
+    "death56": [
+      "(Durgham)",
+      "\"Ihr werdet es noch",
+      "bitter bereuen, die",
+      "Hand gegen einen Mei-",
+      "ster im Dienste der",
+      "wahren Herren dieser",
+      "Welt...Nein, nicht..,",
+      "ich...Herr...aaahhh\""
+    ],
+    "death57": [
+      "(Greffon-Führer)",
+      "\"Ooouuwwll..iieeeckk\""
+    ],
+    "death58": [
+      "(Halrog)",
+      "\"Halrog gleich tot...",
+      "...nicht gut, Halrog",
+      "noch viele Feinde",
+      "fressen will...viele",
+      "schöne Schädel...\""
+    ],
+    "death59": [
+      "(Nurdog)",
+      "\"Kommt... ich nicht",
+      "feige..ihr viel stark,",
+      "ihr gute Knochen, nix",
+      "kaputt..dicke Schädel,",
+      "muß einschlagen....",
+      "Aaarrrgghhhh....\""
+    ],
+    "death6": [
+      "(Vampir)",
+      "\"Solange Dein Fleisch",
+      "noch warm ist, werden",
+      "wir Dich wieder",
+      "heimsuchen...\""
+    ],
+    "death60": [
+      "(Schmurg)",
+      "\"Noch ich nicht tot..",
+      "noch nicht tot.....",
+      "noch nicht..oooohh..\""
+    ],
+    "death61": [
+      "(Berg-Luurg)",
+      "\"Ahoouuuuwwwlll...\""
+    ],
+    "death62": [
+      "(Dunkler Magier)",
+      "\"Ihr könnt uns nicht",
+      "besiegen! Jeder Wider-",
+      "stand verzögert eure",
+      "Bekehrung nur unnötig.",
+      "Euch zu richten wird",
+      "unser Lohn, Euer Tod",
+      "bringt uns zurück.\""
+    ],
+    "death63": [
+      "(Blut-Mönch Nr.1)",
+      "\"Wenn Ihr die sanfte",
+      "Zusprache ablehnt, so",
+      "muß ich halt ener-",
+      "gischer predigen!\""
+    ],
+    "death64": [
+      "(Blut-Mönch Nr.2)",
+      "\"Laßt euch mit dem",
+      "wahren Glauben ruhig",
+      "Zeit. Ich stehe wei-",
+      "terhin zu euren Dien-",
+      "sten.\""
+    ],
+    "death65": [
+      "(Blut-Mönch Nr.3)",
+      "\"Verzeiht mein Unge-",
+      "schick, aber gebt die",
+      "Hoffnung nicht auf!\""
+    ],
+    "death66": [
+      "(Todes-Mönch)",
+      "\"So habt doch ein",
+      "Einsehen, daß euch",
+      "diese Sturheit den Zu-",
+      "gang zur wahren Lehre",
+      "versagt.\""
+    ],
+    "death67": [
+      "(Höllen-Mönch )",
+      "\"So bleibt denn Un-",
+      "gläubige, bis die Dä-",
+      "monen der Unterwelt",
+      "sich eurer Leiber",
+      "annehmen.\""
+    ],
+    "death68": [
+      "(Dunkler Magier)",
+      "\"Ihr könnt uns nicht",
+      "besiegen! Jeder Wider-",
+      "stand verzögert eure",
+      "Bekehrung nur unnötig.",
+      "Euch zu richten wird",
+      "unser Lohn, Euer Tod",
+      "bringt uns zurück.\""
+    ],
+    "death69": [
+      "(Magier-Meister)",
+      "\"Wie könnt Ihr Sterb-",
+      "liche es wagen, einen",
+      "aus der Bruderschaft",
+      "der Fünf abzuweisen?",
+      "Ihr habt euch mit den",
+      "zukünftigen Herren",
+      "der Welt angelegt.\""
+    ],
+    "death7": [
+      "(Flammenseele)",
+      "\"Ihr könnt Eurem",
+      "Schicksal nicht",
+      "entfliehen...\""
+    ],
+    "death70": [
+      "(Sergeant)",
+      "\"Für König, Volk und",
+      "Vaterland...\""
+    ],
+    "death71": [
+      "(Thorgull-Anführer)",
+      "\"Der Geist der un-",
+      "endlichen Steppe nimmt",
+      "mich zu sich.\""
+    ],
+    "death72": [
+      "(Kranghal-Anführer)",
+      "\"Die Sphäre wird",
+      "uns wiedergebären.",
+      "Unsere Herrschaft",
+      "ist unvermeidbar.\""
+    ],
+    "death73": [
+      "(Hohepriester)",
+      "\"Nur Sterbliche hän-",
+      "gen so am Leben wie",
+      "ihr armen Wichte!\""
+    ],
+    "death74": [
+      "(Gorgol)",
+      "\"Sssshhhhhhhtttt...\""
+    ],
+    "death75": [
+      "(Sphären-Wächter)",
+      "\"Die Arbeit ist nicht",
+      "getan - verzeih,",
+      "Gebieter!\""
+    ],
+    "death76": [
+      "(Höllengarde-Führer)",
+      "\"Dem Kaiser das Le-",
+      "ben, dem Feind den",
+      "Tod!\""
+    ],
+    "death77": [
+      "(Dunkler Kaiser)",
+      "\"Wisset denn, ihr",
+      "Kinder des Alls:",
+      "keine Macht ist größer",
+      "als die meine und Euer",
+      "Schicksal liegt in",
+      "meiner Hand -    ",
+      "der ewige Tod!\""
+    ],
+    "death78": [
+      "(Raven)",
+      "\"Verzeih, Vater. Ich",
+      "habe gefehlt, das",
+      "Reich, den Thron und",
+      "die Ehre unseres",
+      "Reiches hochzuhalten.\""
+    ],
+    "death79": [
+      "(Nyana)",
+      "\"Xhor, hilf mir! Die",
+      "Schwingen des Todes",
+      "tragen mich fort.\""
+    ],
+    "death8": [
+      "(Keulosso)",
+      "\"Es soll wohl nicht",
+      "sein, daß das Gute",
+      "die Welt regiert...\""
+    ],
+    "death80": [
+      "(Xhor)",
+      "\"Hilfe! Die",
+      "Schwingen des Todes",
+      "tragen mich fort.\""
+    ],
+    "death9": [
+      "(Rangor)",
+      "\"Diese Schmach!",
+      "Ein freier Sohn der",
+      "Wüste wird besiegt",
+      "von verweichlichten",
+      "Stadtmenschen.\""
+    ]
+  }
+}

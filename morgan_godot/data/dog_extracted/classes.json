@@ -1,0 +1,908 @@
+[
+  {
+    "id": 0,
+    "title": "Ritter",
+    "rank": 2,
+    "bb": 9,
+    "mv": 0,
+    "move_type": 1,
+    "ap": 22,
+    "vp": 18,
+    "bw": 6,
+    "a_plus": 5,
+    "v_plus": 2,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 720,
+    "portrait_id": 101,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 1
+      },
+      {
+        "unit_id": 4
+      }
+    ],
+    "next_classes": [
+      2,
+      3
+    ],
+    "berserk": false
+  },
+  {
+    "id": 1,
+    "title": "Graf",
+    "rank": 2,
+    "bb": 10,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 20,
+    "vp": 16,
+    "bw": 6,
+    "a_plus": 5,
+    "v_plus": 4,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 720,
+    "portrait_id": 102,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 8
+      },
+      {
+        "unit_id": 1
+      }
+    ],
+    "next_classes": [
+      3,
+      4
+    ],
+    "berserk": false
+  },
+  {
+    "id": 2,
+    "title": "Eiserner Ritter",
+    "rank": 3,
+    "bb": 10,
+    "mv": 0,
+    "move_type": 1,
+    "ap": 28,
+    "vp": 24,
+    "bw": 5,
+    "a_plus": 8,
+    "v_plus": 3,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 0,
+    "portrait_id": 103,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 2
+      },
+      {
+        "unit_id": 5
+      },
+      {
+        "unit_id": 9
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 3,
+    "title": "Eiserner Fürst",
+    "rank": 3,
+    "bb": 11,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 26,
+    "vp": 22,
+    "bw": 5,
+    "a_plus": 6,
+    "v_plus": 4,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 0,
+    "portrait_id": 104,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 9
+      },
+      {
+        "unit_id": 10
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 4,
+    "title": "König",
+    "rank": 3,
+    "bb": 12,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 24,
+    "vp": 22,
+    "bw": 6,
+    "a_plus": 5,
+    "v_plus": 8,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 0,
+    "portrait_id": 105,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 11
+      },
+      {
+        "unit_id": 12
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 5,
+    "title": "Magier",
+    "rank": 2,
+    "bb": 7,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 17,
+    "vp": 17,
+    "bw": 6,
+    "a_plus": 2,
+    "v_plus": 2,
+    "mp": 12,
+    "max_mp": 12,
+    "xp_threshold": 540,
+    "portrait_id": 107,
+    "spell_mask_hex": "0x00028008",
+    "recruit_types": [
+      {
+        "unit_id": 13
+      },
+      {
+        "unit_id": 14
+      }
+    ],
+    "next_classes": [
+      7,
+      8
+    ],
+    "berserk": false
+  },
+  {
+    "id": 6,
+    "title": "Wissenschaftler",
+    "rank": 2,
+    "bb": 8,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 18,
+    "vp": 19,
+    "bw": 6,
+    "a_plus": 3,
+    "v_plus": 2,
+    "mp": 6,
+    "max_mp": 6,
+    "xp_threshold": 540,
+    "portrait_id": 108,
+    "spell_mask_hex": "0x80000800",
+    "recruit_types": [
+      {
+        "unit_id": 4
+      },
+      {
+        "unit_id": 16
+      }
+    ],
+    "next_classes": [
+      8,
+      9
+    ],
+    "berserk": false
+  },
+  {
+    "id": 7,
+    "title": "Magierfürst",
+    "rank": 3,
+    "bb": 8,
+    "mv": 2,
+    "move_type": 0,
+    "ap": 20,
+    "vp": 22,
+    "bw": 6,
+    "a_plus": 3,
+    "v_plus": 2,
+    "mp": 25,
+    "max_mp": 25,
+    "xp_threshold": 0,
+    "portrait_id": 109,
+    "spell_mask_hex": "0x0003C00C",
+    "recruit_types": [
+      {
+        "unit_id": 19
+      },
+      {
+        "unit_id": 15
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 8,
+    "title": "Kriegsfürst",
+    "rank": 3,
+    "bb": 10,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 28,
+    "vp": 22,
+    "bw": 5,
+    "a_plus": 5,
+    "v_plus": 3,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 0,
+    "portrait_id": 110,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 20
+      },
+      {
+        "unit_id": 21
+      },
+      {
+        "unit_id": 24
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 9,
+    "title": "Forscherfürst",
+    "rank": 3,
+    "bb": 9,
+    "mv": 1,
+    "move_type": 1,
+    "ap": 24,
+    "vp": 22,
+    "bw": 7,
+    "a_plus": 4,
+    "v_plus": 3,
+    "mp": 15,
+    "max_mp": 15,
+    "xp_threshold": 0,
+    "portrait_id": 111,
+    "spell_mask_hex": "0x80003C00",
+    "recruit_types": [
+      {
+        "unit_id": 25
+      },
+      {
+        "unit_id": 5
+      },
+      {
+        "unit_id": 17
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 10,
+    "title": "Magierheiler",
+    "rank": 2,
+    "bb": 5,
+    "mv": 2,
+    "move_type": 7,
+    "ap": 12,
+    "vp": 15,
+    "bw": 6,
+    "a_plus": 0,
+    "v_plus": 2,
+    "mp": 16,
+    "max_mp": 16,
+    "xp_threshold": 225,
+    "portrait_id": 113,
+    "spell_mask_hex": "0x00008008",
+    "recruit_types": [
+      {
+        "unit_id": 27
+      },
+      {
+        "unit_id": 29
+      }
+    ],
+    "next_classes": [
+      12,
+      13
+    ],
+    "berserk": false
+  },
+  {
+    "id": 11,
+    "title": "Heilerfürst",
+    "rank": 2,
+    "bb": 4,
+    "mv": 2,
+    "move_type": 7,
+    "ap": 15,
+    "vp": 16,
+    "bw": 6,
+    "a_plus": 1,
+    "v_plus": 1,
+    "mp": 12,
+    "max_mp": 12,
+    "xp_threshold": 225,
+    "portrait_id": 114,
+    "spell_mask_hex": "0x00080008",
+    "recruit_types": [
+      {
+        "unit_id": 27
+      },
+      {
+        "unit_id": 31
+      }
+    ],
+    "next_classes": [
+      13,
+      14
+    ],
+    "berserk": false
+  },
+  {
+    "id": 12,
+    "title": "Schwarzer Magier",
+    "rank": 3,
+    "bb": 5,
+    "mv": 3,
+    "move_type": 10,
+    "ap": 20,
+    "vp": 18,
+    "bw": 6,
+    "a_plus": 1,
+    "v_plus": 2,
+    "mp": 32,
+    "max_mp": 32,
+    "xp_threshold": 0,
+    "portrait_id": 115,
+    "spell_mask_hex": "0x40308008",
+    "recruit_types": [
+      {
+        "unit_id": 30
+      },
+      {
+        "unit_id": 33
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 13,
+    "title": "Magierfürst",
+    "rank": 3,
+    "bb": 6,
+    "mv": 3,
+    "move_type": 10,
+    "ap": 18,
+    "vp": 22,
+    "bw": 7,
+    "a_plus": 2,
+    "v_plus": 3,
+    "mp": 28,
+    "max_mp": 28,
+    "xp_threshold": 0,
+    "portrait_id": 116,
+    "spell_mask_hex": "0x400C800C",
+    "recruit_types": [
+      {
+        "unit_id": 28
+      },
+      {
+        "unit_id": 34
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 14,
+    "title": "Heiliger",
+    "rank": 3,
+    "bb": 4,
+    "mv": 4,
+    "move_type": 10,
+    "ap": 10,
+    "vp": 26,
+    "bw": 8,
+    "a_plus": 0,
+    "v_plus": 2,
+    "mp": 40,
+    "max_mp": 40,
+    "xp_threshold": 0,
+    "portrait_id": 117,
+    "spell_mask_hex": "0x00CC000C",
+    "recruit_types": [
+      {
+        "unit_id": 28
+      },
+      {
+        "unit_id": 32
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 15,
+    "title": "Wahnsinniger",
+    "rank": 2,
+    "bb": 5,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 23,
+    "vp": 18,
+    "bw": 6,
+    "a_plus": 2,
+    "v_plus": 2,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 900,
+    "portrait_id": 119,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 35
+      },
+      {
+        "unit_id": 37
+      },
+      {
+        "unit_id": 39
+      }
+    ],
+    "next_classes": [
+      17,
+      18
+    ],
+    "berserk": false
+  },
+  {
+    "id": 16,
+    "title": "Kopfjäger",
+    "rank": 2,
+    "bb": 6,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 25,
+    "vp": 17,
+    "bw": 5,
+    "a_plus": 2,
+    "v_plus": 1,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 900,
+    "portrait_id": 120,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 35
+      },
+      {
+        "unit_id": 7
+      }
+    ],
+    "next_classes": [
+      18,
+      19
+    ],
+    "berserk": false
+  },
+  {
+    "id": 17,
+    "title": "Mordbrenner",
+    "rank": 3,
+    "bb": 7,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 32,
+    "vp": 21,
+    "bw": 5,
+    "a_plus": 5,
+    "v_plus": 0,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 0,
+    "portrait_id": 121,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 40
+      },
+      {
+        "unit_id": 38
+      },
+      {
+        "unit_id": 41
+      }
+    ],
+    "next_classes": [],
+    "berserk": true
+  },
+  {
+    "id": 18,
+    "title": "Kopfjägerfürst",
+    "rank": 3,
+    "bb": 9,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 29,
+    "vp": 23,
+    "bw": 6,
+    "a_plus": 4,
+    "v_plus": 3,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 0,
+    "portrait_id": 122,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 40
+      },
+      {
+        "unit_id": 36
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 19,
+    "title": "Henkerfürst",
+    "rank": 3,
+    "bb": 8,
+    "mv": 0,
+    "move_type": 1,
+    "ap": 30,
+    "vp": 22,
+    "bw": 6,
+    "a_plus": 3,
+    "v_plus": 2,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 0,
+    "portrait_id": 123,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 42
+      },
+      {
+        "unit_id": 36
+      },
+      {
+        "unit_id": 43
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 20,
+    "title": "Amazonenfürstin",
+    "rank": 2,
+    "bb": 6,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 20,
+    "vp": 18,
+    "bw": 6,
+    "a_plus": 3,
+    "v_plus": 2,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 675,
+    "portrait_id": 125,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 45
+      },
+      {
+        "unit_id": 46
+      }
+    ],
+    "next_classes": [
+      22,
+      23
+    ],
+    "berserk": false
+  },
+  {
+    "id": 21,
+    "title": "Magiejägerin",
+    "rank": 2,
+    "bb": 5,
+    "mv": 1,
+    "move_type": 0,
+    "ap": 18,
+    "vp": 16,
+    "bw": 6,
+    "a_plus": 2,
+    "v_plus": 1,
+    "mp": 8,
+    "max_mp": 8,
+    "xp_threshold": 675,
+    "portrait_id": 126,
+    "spell_mask_hex": "0x12000000",
+    "recruit_types": [
+      {
+        "unit_id": 45
+      },
+      {
+        "unit_id": 47
+      }
+    ],
+    "next_classes": [
+      23,
+      24
+    ],
+    "berserk": false
+  },
+  {
+    "id": 22,
+    "title": "Amazonenkönigin",
+    "rank": 3,
+    "bb": 8,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 23,
+    "vp": 23,
+    "bw": 7,
+    "a_plus": 4,
+    "v_plus": 3,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 0,
+    "portrait_id": 127,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 49
+      },
+      {
+        "unit_id": 50
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 23,
+    "title": "Jagdfürstin",
+    "rank": 3,
+    "bb": 7,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 26,
+    "vp": 21,
+    "bw": 6,
+    "a_plus": 3,
+    "v_plus": 2,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 0,
+    "portrait_id": 128,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 50
+      },
+      {
+        "unit_id": 48
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 24,
+    "title": "Inquisitorin",
+    "rank": 3,
+    "bb": 6,
+    "mv": 2,
+    "move_type": 0,
+    "ap": 20,
+    "vp": 24,
+    "bw": 6,
+    "a_plus": 2,
+    "v_plus": 2,
+    "mp": 20,
+    "max_mp": 20,
+    "xp_threshold": 0,
+    "portrait_id": 129,
+    "spell_mask_hex": "0x1F000000",
+    "recruit_types": [
+      {
+        "unit_id": 48
+      },
+      {
+        "unit_id": 51
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 25,
+    "title": "Dunkler Ritter",
+    "rank": 2,
+    "bb": 7,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 26,
+    "vp": 22,
+    "bw": 4,
+    "a_plus": 1,
+    "v_plus": 0,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 890,
+    "portrait_id": 131,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 23
+      },
+      {
+        "unit_id": 18
+      },
+      {
+        "unit_id": 55
+      }
+    ],
+    "next_classes": [
+      27,
+      28
+    ],
+    "berserk": false
+  },
+  {
+    "id": 26,
+    "title": "Ritter",
+    "rank": 2,
+    "bb": 8,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 24,
+    "vp": 20,
+    "bw": 5,
+    "a_plus": 3,
+    "v_plus": 2,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 890,
+    "portrait_id": 132,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 53
+      },
+      {
+        "unit_id": 23
+      },
+      {
+        "unit_id": 54
+      }
+    ],
+    "next_classes": [
+      28,
+      29
+    ],
+    "berserk": false
+  },
+  {
+    "id": 27,
+    "title": "Kampfbestie",
+    "rank": 3,
+    "bb": 10,
+    "mv": 0,
+    "move_type": 0,
+    "ap": 29,
+    "vp": 22,
+    "bw": 6,
+    "a_plus": 5,
+    "v_plus": 4,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 0,
+    "portrait_id": 133,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 19
+      },
+      {
+        "unit_id": 56
+      },
+      {
+        "unit_id": 58
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 28,
+    "title": "Magiekämpfer",
+    "rank": 3,
+    "bb": 8,
+    "mv": 1,
+    "move_type": 0,
+    "ap": 25,
+    "vp": 24,
+    "bw": 6,
+    "a_plus": 3,
+    "v_plus": 2,
+    "mp": 15,
+    "max_mp": 15,
+    "xp_threshold": 0,
+    "portrait_id": 134,
+    "spell_mask_hex": "0x0000C30C",
+    "recruit_types": [
+      {
+        "unit_id": 56
+      },
+      {
+        "unit_id": 24
+      },
+      {
+        "unit_id": 20
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  },
+  {
+    "id": 29,
+    "title": "Panzerritter",
+    "rank": 3,
+    "bb": 9,
+    "mv": 0,
+    "move_type": 1,
+    "ap": 27,
+    "vp": 26,
+    "bw": 5,
+    "a_plus": 3,
+    "v_plus": 5,
+    "mp": 0,
+    "max_mp": 0,
+    "xp_threshold": 0,
+    "portrait_id": 135,
+    "spell_mask_hex": "0x00000000",
+    "recruit_types": [
+      {
+        "unit_id": 21
+      },
+      {
+        "unit_id": 57
+      }
+    ],
+    "next_classes": [],
+    "berserk": false
+  }
+]

@@ -1,0 +1,12123 @@
+[
+  {
+    "id": 0,
+    "name": "Baum",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "403010"
+    ],
+    "ground": 6,
+    "foot": {
+      "cost": 384,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 1,
+    "name": "Brücke",
+    "map_colors": [
+      "605010",
+      "504010",
+      "605010",
+      "504010"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 2,
+    "name": "Berg",
+    "map_colors": [
+      "004400",
+      "004400",
+      "004400",
+      "948ca0"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 3,
+    "name": "Berg",
+    "map_colors": [
+      "004400",
+      "004400",
+      "706c7c",
+      "004400"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 4,
+    "name": "Wald",
+    "map_colors": [
+      "007000",
+      "004400",
+      "004400",
+      "948ca0"
+    ],
+    "ground": 4,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 5,
+    "name": "Berg",
+    "map_colors": [
+      "948ca0",
+      "948ca0",
+      "948ca0",
+      "948ca0"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 6,
+    "name": "Berg",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 7,
+    "name": "Wald",
+    "map_colors": [
+      "007000",
+      "004400",
+      "706c7c",
+      "004400"
+    ],
+    "ground": 4,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 8,
+    "name": "Berg",
+    "map_colors": [
+      "948ca0",
+      "948ca0",
+      "004400",
+      "004400"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 9,
+    "name": "Berg",
+    "map_colors": [
+      "948ca0",
+      "948ca0",
+      "004400",
+      "004400"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 10,
+    "name": "Berg",
+    "map_colors": [
+      "948ca0",
+      "706c7c",
+      "004400",
+      "004400"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 11,
+    "name": "Berg",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "004400",
+      "004400"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 12,
+    "name": "Wald",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 4,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 13,
+    "name": "Wald",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 4,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 14,
+    "name": "Boden",
+    "map_colors": [
+      "000000",
+      "000000",
+      "000000",
+      "000000"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 15,
+    "name": "Düne",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 11,
+    "foot": {
+      "cost": 768,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 16,
+    "name": "Düne",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "806040",
+      "a07c6c"
+    ],
+    "ground": 11,
+    "foot": {
+      "cost": 768,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 17,
+    "name": "Wüste",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 10,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 18,
+    "name": "Düne",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 11,
+    "foot": {
+      "cost": 768,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 19,
+    "name": "Düne",
+    "map_colors": [
+      "806040",
+      "605010",
+      "806040",
+      "806040"
+    ],
+    "ground": 11,
+    "foot": {
+      "cost": 768,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 20,
+    "name": "Wüste",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "605010",
+      "a07c6c"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 21,
+    "name": "Düne",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 11,
+    "foot": {
+      "cost": 768,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 22,
+    "name": "Düne",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 11,
+    "foot": {
+      "cost": 768,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 23,
+    "name": "Düne",
+    "map_colors": [
+      "806040",
+      "806040",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 11,
+    "foot": {
+      "cost": 768,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 24,
+    "name": "Düne",
+    "map_colors": [
+      "806040",
+      "605010",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 11,
+    "foot": {
+      "cost": 768,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 25,
+    "name": "Wüste",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 15,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 26,
+    "name": "Wüste",
+    "map_colors": [
+      "806040",
+      "806040",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 15,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 27,
+    "name": "Erde",
+    "map_colors": [
+      "403010",
+      "403010",
+      "403010",
+      "403010"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 28,
+    "name": "FIRST",
+    "map_colors": [
+      "900000",
+      "540000",
+      "540000",
+      "540000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 29,
+    "name": "Galgen",
+    "map_colors": [
+      "101020",
+      "101020",
+      "504010",
+      "101020"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 30,
+    "name": "Gebäude",
+    "map_colors": [
+      "000000",
+      "000000",
+      "000000",
+      "000000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 31,
+    "name": "Grab",
+    "map_colors": [
+      "706c7c",
+      "007000",
+      "706c7c",
+      "007000"
+    ],
+    "ground": 9,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 32,
+    "name": "Haus",
+    "map_colors": [
+      "504010",
+      "403010",
+      "403010",
+      "403010"
+    ],
+    "ground": 2,
+    "foot": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 33,
+    "name": "Hütte",
+    "map_colors": [
+      "d0b000",
+      "a08010",
+      "a08010",
+      "a08010"
+    ],
+    "ground": 2,
+    "foot": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 34,
+    "name": "Haus",
+    "map_colors": [
+      "900000",
+      "540000",
+      "540000",
+      "540000"
+    ],
+    "ground": 2,
+    "foot": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 35,
+    "name": "Haus",
+    "map_colors": [
+      "000000",
+      "000000",
+      "000000",
+      "000000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 36,
+    "name": "Hügel",
+    "map_colors": [
+      "605010",
+      "504010",
+      "605010",
+      "504010"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 37,
+    "name": "Hügel",
+    "map_colors": [
+      "007000",
+      "605010",
+      "605010",
+      "605010"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 38,
+    "name": "Hügel",
+    "map_colors": [
+      "504010",
+      "007000",
+      "504010",
+      "504010"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 39,
+    "name": "Hügel",
+    "map_colors": [
+      "605010",
+      "605010",
+      "605010",
+      "605010"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 40,
+    "name": "Hügel",
+    "map_colors": [
+      "504010",
+      "504010",
+      "504010",
+      "504010"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 41,
+    "name": "Hügel",
+    "map_colors": [
+      "504010",
+      "504010",
+      "504010",
+      "007000"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 42,
+    "name": "Hügel",
+    "map_colors": [
+      "605010",
+      "605010",
+      "007000",
+      "605010"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 43,
+    "name": "Hügel",
+    "map_colors": [
+      "605010",
+      "605010",
+      "605010",
+      "605010"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 44,
+    "name": "Hügel",
+    "map_colors": [
+      "504010",
+      "504010",
+      "504010",
+      "504010"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 45,
+    "name": "Hügel",
+    "map_colors": [
+      "605010",
+      "605010",
+      "605010",
+      "605010"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 46,
+    "name": "Hügel",
+    "map_colors": [
+      "504010",
+      "504010",
+      "504010",
+      "504010"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 47,
+    "name": "Höhle",
+    "map_colors": [
+      "101020",
+      "101020",
+      "101020",
+      "101020"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 48,
+    "name": "Höhle",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 26,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 49,
+    "name": "Insel",
+    "map_colors": [
+      "002850",
+      "403010",
+      "403010",
+      "403010"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 512,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 50,
+    "name": "Insel",
+    "map_colors": [
+      "403010",
+      "002850",
+      "403010",
+      "403010"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 512,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 51,
+    "name": "Insel",
+    "map_colors": [
+      "403010",
+      "403010",
+      "002850",
+      "403010"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 512,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 52,
+    "name": "Insel",
+    "map_colors": [
+      "403010",
+      "403010",
+      "403010",
+      "002850"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 512,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 53,
+    "name": "Kaktus",
+    "map_colors": [
+      "007000",
+      "a07c6c",
+      "007000",
+      "a07c6c"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 384,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 54,
+    "name": "Küste",
+    "map_colors": [
+      "006ccc",
+      "806040",
+      "806040",
+      "806040"
+    ],
+    "ground": 16,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 55,
+    "name": "Küste",
+    "map_colors": [
+      "806040",
+      "006ccc",
+      "806040",
+      "806040"
+    ],
+    "ground": 16,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 56,
+    "name": "Küste",
+    "map_colors": [
+      "806040",
+      "806040",
+      "006ccc",
+      "806040"
+    ],
+    "ground": 16,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 57,
+    "name": "Küste",
+    "map_colors": [
+      "806040",
+      "806040",
+      "806040",
+      "006ccc"
+    ],
+    "ground": 16,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 58,
+    "name": "Küste",
+    "map_colors": [
+      "006ccc",
+      "806040",
+      "006ccc",
+      "806040"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 59,
+    "name": "Küste",
+    "map_colors": [
+      "806040",
+      "006ccc",
+      "806040",
+      "006ccc"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 60,
+    "name": "Küste",
+    "map_colors": [
+      "806040",
+      "806040",
+      "006ccc",
+      "006ccc"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 61,
+    "name": "Küste",
+    "map_colors": [
+      "006ccc",
+      "006ccc",
+      "806040",
+      "806040"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 62,
+    "name": "Küste",
+    "map_colors": [
+      "000000",
+      "000000",
+      "000000",
+      "000000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 63,
+    "name": "Kapelle",
+    "map_colors": [
+      "900000",
+      "540000",
+      "540000",
+      "540000"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 64,
+    "name": "Mauer",
+    "map_colors": [
+      "404054",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 3,
+    "foot": {
+      "cost": 1024,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 65,
+    "name": "Mauer",
+    "map_colors": [
+      "b0b0c0",
+      "948ca0",
+      "948ca0",
+      "706c7c"
+    ],
+    "ground": 3,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 66,
+    "name": "Palme",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "403010"
+    ],
+    "ground": 13,
+    "foot": {
+      "cost": 384,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 67,
+    "name": "STEP",
+    "map_colors": [
+      "d0b000",
+      "d0b000",
+      "d0b000",
+      "d0b000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 68,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 69,
+    "name": "Straße",
+    "map_colors": [
+      "007000",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 70,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "007000",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 71,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "007000"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 72,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "007000",
+      "706c7c"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 73,
+    "name": "Scheune",
+    "map_colors": [
+      "d0b000",
+      "a08010",
+      "a08010",
+      "a08010"
+    ],
+    "ground": 2,
+    "foot": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 74,
+    "name": "Sumpf",
+    "map_colors": [
+      "504010",
+      "007000",
+      "007000",
+      "504010"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": -2
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 75,
+    "name": "Strand",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 16,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 76,
+    "name": "Säule",
+    "map_colors": [
+      "000000",
+      "000000",
+      "000000",
+      "000000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 77,
+    "name": "Schiff",
+    "map_colors": [
+      "504010",
+      "403010",
+      "403010",
+      "403010"
+    ],
+    "ground": 32,
+    "foot": {
+      "cost": 768,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 1024,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 78,
+    "name": "Tränke",
+    "map_colors": [
+      "007000",
+      "006ccc",
+      "007000",
+      "006ccc"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 768,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 79,
+    "name": "Turm",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "404054"
+    ],
+    "ground": 3,
+    "foot": {
+      "cost": 1536,
+      "bonus": 4
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 80,
+    "name": "Turm",
+    "map_colors": [
+      "e0e0f0",
+      "e0e0f0",
+      "e0e0f0",
+      "b0b0c0"
+    ],
+    "ground": 3,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 81,
+    "name": "Wasser",
+    "map_colors": [
+      "006ccc",
+      "006ccc",
+      "006ccc",
+      "006ccc"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 1024,
+      "bonus": -2
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 307,
+      "bonus": 1
+    }
+  },
+  {
+    "id": 82,
+    "name": "Wasser",
+    "map_colors": [
+      "002850",
+      "002850",
+      "002850",
+      "002850"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 256,
+      "bonus": 2
+    }
+  },
+  {
+    "id": 83,
+    "name": "Wadi",
+    "map_colors": [
+      "806040",
+      "806040",
+      "806040",
+      "806040"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 307,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 84,
+    "name": "Wald",
+    "map_colors": [
+      "007000",
+      "004400",
+      "004400",
+      "004400"
+    ],
+    "ground": 4,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 85,
+    "name": "Wald",
+    "map_colors": [
+      "007000",
+      "004400",
+      "403010",
+      "004400"
+    ],
+    "ground": 4,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 86,
+    "name": "Wand",
+    "map_colors": [
+      "000000",
+      "000000",
+      "000000",
+      "000000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 87,
+    "name": "Weg",
+    "map_colors": [
+      "605010",
+      "007000",
+      "605010",
+      "007000"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 88,
+    "name": "Weg",
+    "map_colors": [
+      "605010",
+      "007000",
+      "605010",
+      "605010"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 89,
+    "name": "Weg",
+    "map_colors": [
+      "605010",
+      "007000",
+      "007000",
+      "605010"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 90,
+    "name": "Weg",
+    "map_colors": [
+      "605010",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 91,
+    "name": "Weg",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "605010"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 92,
+    "name": "Weg",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 93,
+    "name": "Weg",
+    "map_colors": [
+      "605010",
+      "007000",
+      "605010",
+      "605010"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 94,
+    "name": "Insel",
+    "map_colors": [
+      "403010",
+      "403010",
+      "002850",
+      "002850"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 95,
+    "name": "Insel",
+    "map_colors": [
+      "002850",
+      "002850",
+      "403010",
+      "403010"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 96,
+    "name": "Insel",
+    "map_colors": [
+      "403010",
+      "002850",
+      "403010",
+      "002850"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 97,
+    "name": "Insel",
+    "map_colors": [
+      "002850",
+      "403010",
+      "002850",
+      "403010"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 98,
+    "name": "Ufer",
+    "map_colors": [
+      "007000",
+      "006ccc",
+      "007000",
+      "006ccc"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 99,
+    "name": "Ufer",
+    "map_colors": [
+      "006ccc",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 100,
+    "name": "Ufer",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "006ccc"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 101,
+    "name": "Ufer",
+    "map_colors": [
+      "007000",
+      "007000",
+      "006ccc",
+      "007000"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 102,
+    "name": "Ufer",
+    "map_colors": [
+      "007000",
+      "006ccc",
+      "007000",
+      "006ccc"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 103,
+    "name": "Ufer",
+    "map_colors": [
+      "006ccc",
+      "007000",
+      "006ccc",
+      "007000"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 104,
+    "name": "Ufer",
+    "map_colors": [
+      "007000",
+      "007000",
+      "006ccc",
+      "006ccc"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 105,
+    "name": "Ufer",
+    "map_colors": [
+      "006ccc",
+      "006ccc",
+      "007000",
+      "007000"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 106,
+    "name": "Wüste",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 10,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 107,
+    "name": "Wasser",
+    "map_colors": [
+      "504010",
+      "006ccc",
+      "006ccc",
+      "006ccc"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": -2
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": -2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 108,
+    "name": "Wasser",
+    "map_colors": [
+      "006ccc",
+      "006ccc",
+      "006ccc",
+      "a07c6c"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": -2
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": -2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 109,
+    "name": "Wasser",
+    "map_colors": [
+      "006ccc",
+      "006ccc",
+      "605010",
+      "006ccc"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": -2
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": -2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 110,
+    "name": "Wasser",
+    "map_colors": [
+      "006ccc",
+      "a07c6c",
+      "006ccc",
+      "006ccc"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": -2
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": -2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 111,
+    "name": "Wasser",
+    "map_colors": [
+      "605010",
+      "006ccc",
+      "006ccc",
+      "006ccc"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": -2
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": -2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 112,
+    "name": "Wasser",
+    "map_colors": [
+      "006ccc",
+      "605010",
+      "006ccc",
+      "006ccc"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": -2
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": -2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 113,
+    "name": "Wasser",
+    "map_colors": [
+      "a07c6c",
+      "006ccc",
+      "006ccc",
+      "006ccc"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": -2
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": -2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 114,
+    "name": "Wasser",
+    "map_colors": [
+      "006ccc",
+      "a07c6c",
+      "006ccc",
+      "006ccc"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": -2
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": -2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 115,
+    "name": "Wasser",
+    "map_colors": [
+      "006ccc",
+      "006ccc",
+      "605010",
+      "006ccc"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": -2
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": -2
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 116,
+    "name": "Wadi",
+    "map_colors": [
+      "605010",
+      "006ccc",
+      "605010",
+      "006ccc"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 117,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "504010"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 118,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "806040",
+      "a07c6c"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 119,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "605010",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 120,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 121,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "504010"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 122,
+    "name": "Wadi",
+    "map_colors": [
+      "504010",
+      "605010",
+      "605010",
+      "806040"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 123,
+    "name": "Wadi",
+    "map_colors": [
+      "806040",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 124,
+    "name": "Wiese",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 125,
+    "name": "Zaun",
+    "map_colors": [
+      "504010",
+      "007000",
+      "504010",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 768,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 126,
+    "name": "Zaun",
+    "map_colors": [
+      "007000",
+      "007000",
+      "504010",
+      "504010"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 768,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 127,
+    "name": "Zaun",
+    "map_colors": [
+      "007000",
+      "007000",
+      "504010",
+      "504010"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 768,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 128,
+    "name": "Zaun",
+    "map_colors": [
+      "007000",
+      "007000",
+      "504010",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 768,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 129,
+    "name": "Zaun",
+    "map_colors": [
+      "504010",
+      "007000",
+      "504010",
+      "504010"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 768,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 130,
+    "name": "Zaun",
+    "map_colors": [
+      "504010",
+      "007000",
+      "504010",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 768,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 131,
+    "name": "Wiese",
+    "map_colors": [
+      "a07c6c",
+      "007000",
+      "a07c6c",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 132,
+    "name": "Wiese",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "007000",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 133,
+    "name": "Wiese",
+    "map_colors": [
+      "007000",
+      "007000",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 134,
+    "name": "Wiese",
+    "map_colors": [
+      "007000",
+      "a07c6c",
+      "007000",
+      "a07c6c"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 135,
+    "name": "Strand",
+    "map_colors": [
+      "a07c6c",
+      "007000",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 16,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 136,
+    "name": "Strand",
+    "map_colors": [
+      "007000",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 17,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 137,
+    "name": "Strand",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "007000"
+    ],
+    "ground": 16,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 138,
+    "name": "Strand",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "007000",
+      "a07c6c"
+    ],
+    "ground": 17,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 139,
+    "name": "Wiese",
+    "map_colors": [
+      "403010",
+      "007000",
+      "403010",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 140,
+    "name": "Wiese",
+    "map_colors": [
+      "007000",
+      "403010",
+      "007000",
+      "403010"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 141,
+    "name": "Wiese",
+    "map_colors": [
+      "007000",
+      "007000",
+      "403010",
+      "403010"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 142,
+    "name": "Wiese",
+    "map_colors": [
+      "403010",
+      "403010",
+      "007000",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 143,
+    "name": "Erde",
+    "map_colors": [
+      "403010",
+      "403010",
+      "403010",
+      "007000"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 144,
+    "name": "Erde",
+    "map_colors": [
+      "403010",
+      "403010",
+      "007000",
+      "403010"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 145,
+    "name": "Erde",
+    "map_colors": [
+      "403010",
+      "007000",
+      "403010",
+      "403010"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 146,
+    "name": "Erde",
+    "map_colors": [
+      "007000",
+      "403010",
+      "403010",
+      "403010"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 147,
+    "name": "Weg",
+    "map_colors": [
+      "605010",
+      "605010",
+      "605010",
+      "605010"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 148,
+    "name": "Weg",
+    "map_colors": [
+      "007000",
+      "605010",
+      "605010",
+      "605010"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 149,
+    "name": "Weg",
+    "map_colors": [
+      "605010",
+      "007000",
+      "605010",
+      "605010"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 150,
+    "name": "Weg",
+    "map_colors": [
+      "605010",
+      "605010",
+      "605010",
+      "007000"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 151,
+    "name": "Weg",
+    "map_colors": [
+      "605010",
+      "605010",
+      "007000",
+      "605010"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 152,
+    "name": "Insel",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 512,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 153,
+    "name": "Weg",
+    "map_colors": [
+      "806040",
+      "a07c6c",
+      "806040",
+      "a07c6c"
+    ],
+    "ground": 16,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 154,
+    "name": "Weg",
+    "map_colors": [
+      "806040",
+      "a07c6c",
+      "806040",
+      "806040"
+    ],
+    "ground": 16,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 155,
+    "name": "Weg",
+    "map_colors": [
+      "806040",
+      "a07c6c",
+      "a07c6c",
+      "806040"
+    ],
+    "ground": 17,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 156,
+    "name": "Weg",
+    "map_colors": [
+      "806040",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 16,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 157,
+    "name": "Weg",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "806040"
+    ],
+    "ground": 17,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 158,
+    "name": "Weg",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 16,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 159,
+    "name": "Hügel",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 160,
+    "name": "Hügel",
+    "map_colors": [
+      "007000",
+      "007000",
+      "004400",
+      "007000"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 161,
+    "name": "Hügel",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 162,
+    "name": "Hügel",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 163,
+    "name": "Hügel",
+    "map_colors": [
+      "004400",
+      "004400",
+      "004400",
+      "004400"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 164,
+    "name": "Hügel",
+    "map_colors": [
+      "007000",
+      "007000",
+      "004400",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 165,
+    "name": "Hügel",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 166,
+    "name": "Hügel",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 167,
+    "name": "Hügel",
+    "map_colors": [
+      "004400",
+      "004400",
+      "007000",
+      "007000"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 168,
+    "name": "Hügel",
+    "map_colors": [
+      "004400",
+      "004400",
+      "007000",
+      "007000"
+    ],
+    "ground": 5,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 169,
+    "name": "Erde",
+    "map_colors": [
+      "a07c6c",
+      "403010",
+      "a07c6c",
+      "403010"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 170,
+    "name": "Erde",
+    "map_colors": [
+      "403010",
+      "a07c6c",
+      "403010",
+      "a07c6c"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 171,
+    "name": "Erde",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "403010",
+      "403010"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 172,
+    "name": "Erde",
+    "map_colors": [
+      "403010",
+      "403010",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 173,
+    "name": "Erde",
+    "map_colors": [
+      "a07c6c",
+      "403010",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 10,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 174,
+    "name": "Erde",
+    "map_colors": [
+      "403010",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 175,
+    "name": "Erde",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "403010"
+    ],
+    "ground": 15,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 176,
+    "name": "Erde",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "403010",
+      "a07c6c"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 177,
+    "name": "Palme",
+    "map_colors": [
+      "007000",
+      "a07c6c",
+      "007000",
+      "a07c6c"
+    ],
+    "ground": 14,
+    "foot": {
+      "cost": 384,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 178,
+    "name": "Ufer",
+    "map_colors": [
+      "007000",
+      "002850",
+      "007000",
+      "002850"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 307,
+      "bonus": 1
+    }
+  },
+  {
+    "id": 179,
+    "name": "Ufer",
+    "map_colors": [
+      "002850",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 180,
+    "name": "Ufer",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "002850"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 181,
+    "name": "Ufer",
+    "map_colors": [
+      "007000",
+      "007000",
+      "002850",
+      "007000"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 182,
+    "name": "Ufer",
+    "map_colors": [
+      "007000",
+      "002850",
+      "007000",
+      "002850"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 307,
+      "bonus": 1
+    }
+  },
+  {
+    "id": 183,
+    "name": "Ufer",
+    "map_colors": [
+      "002850",
+      "007000",
+      "002850",
+      "007000"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 307,
+      "bonus": 1
+    }
+  },
+  {
+    "id": 184,
+    "name": "Ufer",
+    "map_colors": [
+      "007000",
+      "007000",
+      "002850",
+      "002850"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 307,
+      "bonus": 1
+    }
+  },
+  {
+    "id": 185,
+    "name": "Ufer",
+    "map_colors": [
+      "002850",
+      "002850",
+      "007000",
+      "007000"
+    ],
+    "ground": 7,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 307,
+      "bonus": 1
+    }
+  },
+  {
+    "id": 186,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 187,
+    "name": "Wüste",
+    "map_colors": [
+      "a07c6c",
+      "007000",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 10,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 188,
+    "name": "Wüste",
+    "map_colors": [
+      "007000",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 189,
+    "name": "Wüste",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "007000"
+    ],
+    "ground": 15,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 190,
+    "name": "Wüste",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "007000",
+      "a07c6c"
+    ],
+    "ground": 16,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 191,
+    "name": "Wadi",
+    "map_colors": [
+      "006ccc",
+      "a07c6c",
+      "006ccc",
+      "a07c6c"
+    ],
+    "ground": 15,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 192,
+    "name": "Wadi",
+    "map_colors": [
+      "605010",
+      "605010",
+      "006ccc",
+      "006ccc"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 193,
+    "name": "Wadi",
+    "map_colors": [
+      "006ccc",
+      "006ccc",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 10,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 194,
+    "name": "Brücke",
+    "map_colors": [
+      "605010",
+      "504010",
+      "605010",
+      "504010"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 195,
+    "name": "Riff",
+    "map_colors": [
+      "706c7c",
+      "006ccc",
+      "006ccc",
+      "706c7c"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 1024,
+      "bonus": -2
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 196,
+    "name": "Höhle",
+    "map_colors": [
+      "000000",
+      "000000",
+      "000000",
+      "000000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 197,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 10,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 198,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "504010",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 199,
+    "name": "Wadi",
+    "map_colors": [
+      "605010",
+      "806040",
+      "605010",
+      "605010"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 200,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "806040",
+      "a07c6c"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 201,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 15,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 202,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "504010"
+    ],
+    "ground": 10,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 203,
+    "name": "Wadi",
+    "map_colors": [
+      "504010",
+      "605010",
+      "605010",
+      "806040"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 204,
+    "name": "Wadi",
+    "map_colors": [
+      "806040",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 205,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 10,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 206,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "504010",
+      "a07c6c"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 207,
+    "name": "Wadi",
+    "map_colors": [
+      "605010",
+      "504010",
+      "806040",
+      "605010"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 208,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "806040",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 60,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 209,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 15,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 210,
+    "name": "Wadi",
+    "map_colors": [
+      "504010",
+      "605010",
+      "504010",
+      "605010"
+    ],
+    "ground": 10,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 211,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 212,
+    "name": "Wadi",
+    "map_colors": [
+      "504010",
+      "504010",
+      "605010",
+      "605010"
+    ],
+    "ground": 15,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 213,
+    "name": "Wadi",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 12,
+    "foot": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 384,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 214,
+    "name": "Weg",
+    "map_colors": [
+      "007000",
+      "007000",
+      "605010",
+      "605010"
+    ],
+    "ground": 19,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 215,
+    "name": "Fluß",
+    "map_colors": [
+      "006ccc",
+      "006ccc",
+      "007000",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 512,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 384,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 216,
+    "name": "Thron",
+    "map_colors": [
+      "605010",
+      "504010",
+      "d0b000",
+      "a08010"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 217,
+    "name": "Aufgang",
+    "map_colors": [
+      "b0b0c0",
+      "b0b0c0",
+      "948ca0",
+      "948ca0"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 512,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 218,
+    "name": "",
+    "map_colors": [
+      "000000",
+      "000000",
+      "000000",
+      "000000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 219,
+    "name": "Graben",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 220,
+    "name": "Graben",
+    "map_colors": [
+      "a07c6c",
+      "007000",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 221,
+    "name": "Graben",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 222,
+    "name": "Graben",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 223,
+    "name": "Graben",
+    "map_colors": [
+      "007000",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 224,
+    "name": "Graben",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 384,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 225,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "a07c6c"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 226,
+    "name": "Straße",
+    "map_colors": [
+      "a07c6c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 227,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "a07c6c",
+      "a07c6c",
+      "706c7c"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 228,
+    "name": "Truhe",
+    "map_colors": [
+      "504010",
+      "403010",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 28,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 229,
+    "name": "Tor",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 230,
+    "name": "Tor",
+    "map_colors": [
+      "b0b0c0",
+      "948ca0",
+      "948ca0",
+      "706c7c"
+    ],
+    "ground": 3,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 231,
+    "name": "Tür",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 27,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 232,
+    "name": "Tür",
+    "map_colors": [
+      "706c7c",
+      "504010",
+      "706c7c",
+      "403010"
+    ],
+    "ground": 26,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 233,
+    "name": "Schiff",
+    "map_colors": [
+      "403010",
+      "302010",
+      "302010",
+      "302010"
+    ],
+    "ground": 32,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 234,
+    "name": "Schiff",
+    "map_colors": [
+      "504010",
+      "403010",
+      "403010",
+      "403010"
+    ],
+    "ground": 33,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 235,
+    "name": "Schiff",
+    "map_colors": [
+      "605010",
+      "504010",
+      "504010",
+      "504010"
+    ],
+    "ground": 34,
+    "foot": {
+      "cost": 307,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 236,
+    "name": "Katapult",
+    "map_colors": [
+      "504010",
+      "504010",
+      "302010",
+      "302010"
+    ],
+    "ground": 35,
+    "foot": {
+      "cost": 512,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 237,
+    "name": "Wand",
+    "map_colors": [
+      "806040",
+      "806040",
+      "806040",
+      "806040"
+    ],
+    "ground": 36,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 238,
+    "name": "Aufgang",
+    "map_colors": [
+      "a07c6c",
+      "a07c6c",
+      "a07c6c",
+      "a07c6c"
+    ],
+    "ground": 36,
+    "foot": {
+      "cost": 512,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 239,
+    "name": "Schiff",
+    "map_colors": [
+      "504010",
+      "403010",
+      "403010",
+      "403010"
+    ],
+    "ground": 36,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 240,
+    "name": "Schiff",
+    "map_colors": [
+      "b0b0c0",
+      "948ca0",
+      "948ca0",
+      "b0b0c0"
+    ],
+    "ground": 37,
+    "foot": {
+      "cost": 307,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 241,
+    "name": "Steuer",
+    "map_colors": [
+      "a07c6c",
+      "504010",
+      "a07c6c",
+      "504010"
+    ],
+    "ground": 33,
+    "foot": {
+      "cost": 307,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 242,
+    "name": "Mast",
+    "map_colors": [
+      "403010",
+      "302010",
+      "302010",
+      "302010"
+    ],
+    "ground": 35,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 243,
+    "name": "Wasser",
+    "map_colors": [
+      "806040",
+      "002850",
+      "806040",
+      "002850"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 256,
+      "bonus": 2
+    }
+  },
+  {
+    "id": 244,
+    "name": "Wasser",
+    "map_colors": [
+      "002850",
+      "806040",
+      "002850",
+      "806040"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 256,
+      "bonus": 2
+    }
+  },
+  {
+    "id": 245,
+    "name": "Planke",
+    "map_colors": [
+      "403010",
+      "403010",
+      "403010",
+      "403010"
+    ],
+    "ground": 32,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 246,
+    "name": "Schiff",
+    "map_colors": [
+      "806040",
+      "002850",
+      "806040",
+      "806040"
+    ],
+    "ground": 33,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 247,
+    "name": "Schiff",
+    "map_colors": [
+      "002850",
+      "806040",
+      "806040",
+      "806040"
+    ],
+    "ground": 32,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 248,
+    "name": "Schiff",
+    "map_colors": [
+      "806040",
+      "806040",
+      "806040",
+      "002850"
+    ],
+    "ground": 33,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 249,
+    "name": "Schiff",
+    "map_colors": [
+      "806040",
+      "806040",
+      "002850",
+      "806040"
+    ],
+    "ground": 34,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 250,
+    "name": "Schiff",
+    "map_colors": [
+      "806040",
+      "806040",
+      "403010",
+      "403010"
+    ],
+    "ground": 35,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 251,
+    "name": "Schiff",
+    "map_colors": [
+      "403010",
+      "403010",
+      "806040",
+      "806040"
+    ],
+    "ground": 36,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 252,
+    "name": "Schiff",
+    "map_colors": [
+      "302010",
+      "403010",
+      "403010",
+      "403010"
+    ],
+    "ground": 37,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 253,
+    "name": "Schiff",
+    "map_colors": [
+      "403010",
+      "302010",
+      "403010",
+      "403010"
+    ],
+    "ground": 32,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 254,
+    "name": "Schiff",
+    "map_colors": [
+      "403010",
+      "403010",
+      "403010",
+      "302010"
+    ],
+    "ground": 33,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 255,
+    "name": "Schiff",
+    "map_colors": [
+      "302010",
+      "403010",
+      "403010",
+      "403010"
+    ],
+    "ground": 34,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 256,
+    "name": "Schiff",
+    "map_colors": [
+      "806040",
+      "806040",
+      "002850",
+      "806040"
+    ],
+    "ground": 35,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 257,
+    "name": "Schiff",
+    "map_colors": [
+      "403010",
+      "403010",
+      "806040",
+      "806040"
+    ],
+    "ground": 36,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 258,
+    "name": "Schiff",
+    "map_colors": [
+      "806040",
+      "806040",
+      "806040",
+      "002850"
+    ],
+    "ground": 37,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 259,
+    "name": "Schiff",
+    "map_colors": [
+      "806040",
+      "403010",
+      "806040",
+      "403010"
+    ],
+    "ground": 32,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 260,
+    "name": "Wasser",
+    "map_colors": [
+      "002850",
+      "806040",
+      "002850",
+      "806040"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 256,
+      "bonus": 2
+    }
+  },
+  {
+    "id": 261,
+    "name": "Wasser",
+    "map_colors": [
+      "002850",
+      "806040",
+      "002850",
+      "002850"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 256,
+      "bonus": 2
+    }
+  },
+  {
+    "id": 262,
+    "name": "Schiff",
+    "map_colors": [
+      "403010",
+      "806040",
+      "403010",
+      "806040"
+    ],
+    "ground": 33,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 263,
+    "name": "Wasser",
+    "map_colors": [
+      "806040",
+      "002850",
+      "806040",
+      "002850"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 256,
+      "bonus": 2
+    }
+  },
+  {
+    "id": 264,
+    "name": "Wasser",
+    "map_colors": [
+      "806040",
+      "002850",
+      "002850",
+      "002850"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 256,
+      "bonus": 2
+    }
+  },
+  {
+    "id": 265,
+    "name": "Schiff",
+    "map_colors": [
+      "002850",
+      "806040",
+      "806040",
+      "806040"
+    ],
+    "ground": 34,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 266,
+    "name": "Schiff",
+    "map_colors": [
+      "806040",
+      "806040",
+      "403010",
+      "403010"
+    ],
+    "ground": 35,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 267,
+    "name": "Schiff",
+    "map_colors": [
+      "806040",
+      "002850",
+      "806040",
+      "806040"
+    ],
+    "ground": 36,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 268,
+    "name": "Schiff",
+    "map_colors": [
+      "806040",
+      "403010",
+      "806040",
+      "403010"
+    ],
+    "ground": 37,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 269,
+    "name": "Wasser",
+    "map_colors": [
+      "002850",
+      "806040",
+      "002850",
+      "806040"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 256,
+      "bonus": 2
+    }
+  },
+  {
+    "id": 270,
+    "name": "Wasser",
+    "map_colors": [
+      "002850",
+      "002850",
+      "002850",
+      "806040"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 256,
+      "bonus": 2
+    }
+  },
+  {
+    "id": 271,
+    "name": "Schiff",
+    "map_colors": [
+      "403010",
+      "806040",
+      "403010",
+      "806040"
+    ],
+    "ground": 32,
+    "foot": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 272,
+    "name": "Wasser",
+    "map_colors": [
+      "806040",
+      "002850",
+      "806040",
+      "002850"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 256,
+      "bonus": 2
+    }
+  },
+  {
+    "id": 273,
+    "name": "Wasser",
+    "map_colors": [
+      "002850",
+      "002850",
+      "806040",
+      "002850"
+    ],
+    "ground": 8,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 256,
+      "bonus": 2
+    }
+  },
+  {
+    "id": 274,
+    "name": "Vulkan",
+    "map_colors": [
+      "605010",
+      "504010",
+      "b0b0c0",
+      "b0b0c0"
+    ],
+    "ground": 44,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 275,
+    "name": "Vulkan",
+    "map_colors": [
+      "605010",
+      "504010",
+      "2c2c34",
+      "504010"
+    ],
+    "ground": 45,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 276,
+    "name": "Vulkan",
+    "map_colors": [
+      "605010",
+      "b0b0c0",
+      "b0b0c0",
+      "e0e0f0"
+    ],
+    "ground": 44,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 277,
+    "name": "Vulkan",
+    "map_colors": [
+      "e0e0f0",
+      "948ca0",
+      "948ca0",
+      "948ca0"
+    ],
+    "ground": 45,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 278,
+    "name": "Vulkan",
+    "map_colors": [
+      "706c7c",
+      "504010",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 44,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 279,
+    "name": "Vulkan",
+    "map_colors": [
+      "605010",
+      "948ca0",
+      "605010",
+      "b0b0c0"
+    ],
+    "ground": 45,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 280,
+    "name": "Vulkan",
+    "map_colors": [
+      "b0b0c0",
+      "948ca0",
+      "948ca0",
+      "b0b0c0"
+    ],
+    "ground": 44,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 281,
+    "name": "Vulkan",
+    "map_colors": [
+      "948ca0",
+      "948ca0",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 44,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 282,
+    "name": "Vulkan",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 45,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 283,
+    "name": "Vulkan",
+    "map_colors": [
+      "706c7c",
+      "504010",
+      "706c7c",
+      "504010"
+    ],
+    "ground": 44,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 284,
+    "name": "Hügel",
+    "map_colors": [
+      "b0b0c0",
+      "b0b0c0",
+      "605010",
+      "504010"
+    ],
+    "ground": 38,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 285,
+    "name": "Hügel",
+    "map_colors": [
+      "948ca0",
+      "706c7c",
+      "605010",
+      "504010"
+    ],
+    "ground": 39,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 286,
+    "name": "Hügel",
+    "map_colors": [
+      "706c7c",
+      "948ca0",
+      "605010",
+      "504010"
+    ],
+    "ground": 38,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 287,
+    "name": "Hügel",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "605010",
+      "504010"
+    ],
+    "ground": 39,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 288,
+    "name": "Hügel",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "605010",
+      "504010"
+    ],
+    "ground": 38,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 289,
+    "name": "Vulkan",
+    "map_colors": [
+      "605010",
+      "504010",
+      "605010",
+      "504010"
+    ],
+    "ground": 45,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 290,
+    "name": "Vulkan",
+    "map_colors": [
+      "605010",
+      "504010",
+      "b0b0c0",
+      "b0b0c0"
+    ],
+    "ground": 42,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 291,
+    "name": "Vulkan",
+    "map_colors": [
+      "605010",
+      "504010",
+      "2c2c34",
+      "504010"
+    ],
+    "ground": 43,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 292,
+    "name": "Vulkan",
+    "map_colors": [
+      "e0e0f0",
+      "900000",
+      "948ca0",
+      "900000"
+    ],
+    "ground": 42,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 293,
+    "name": "Vulkan",
+    "map_colors": [
+      "706c7c",
+      "504010",
+      "900000",
+      "706c7c"
+    ],
+    "ground": 43,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 294,
+    "name": "Vulkan",
+    "map_colors": [
+      "605010",
+      "504010",
+      "605010",
+      "504010"
+    ],
+    "ground": 42,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 295,
+    "name": "Vulkan",
+    "map_colors": [
+      "900000",
+      "706c7c",
+      "900000",
+      "900000"
+    ],
+    "ground": 43,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 296,
+    "name": "Vulkan",
+    "map_colors": [
+      "900000",
+      "504010",
+      "900000",
+      "504010"
+    ],
+    "ground": 42,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 297,
+    "name": "Vulkan",
+    "map_colors": [
+      "605010",
+      "504010",
+      "605010",
+      "504010"
+    ],
+    "ground": 43,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 298,
+    "name": "Vulkan",
+    "map_colors": [
+      "706c7c",
+      "900000",
+      "605010",
+      "900000"
+    ],
+    "ground": 42,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 299,
+    "name": "Vulkan",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "605010",
+      "504010"
+    ],
+    "ground": 43,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 300,
+    "name": "Lava",
+    "map_colors": [
+      "900000",
+      "900000",
+      "900000",
+      "900000"
+    ],
+    "ground": 46,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 301,
+    "name": "Höhle",
+    "map_colors": [
+      "605010",
+      "000000",
+      "504010",
+      "000000"
+    ],
+    "ground": 41,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 302,
+    "name": "Höhle",
+    "map_colors": [
+      "000000",
+      "504010",
+      "000000",
+      "605010"
+    ],
+    "ground": 40,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 303,
+    "name": "Höhle",
+    "map_colors": [
+      "900000",
+      "000000",
+      "900000",
+      "000000"
+    ],
+    "ground": 42,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 304,
+    "name": "Höhle",
+    "map_colors": [
+      "000000",
+      "900000",
+      "000000",
+      "900000"
+    ],
+    "ground": 43,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 305,
+    "name": "Wald",
+    "map_colors": [
+      "007000",
+      "900000",
+      "004400",
+      "004400"
+    ],
+    "ground": 4,
+    "foot": {
+      "cost": 768,
+      "bonus": -1
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": -1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 306,
+    "name": "Hügel",
+    "map_colors": [
+      "900000",
+      "605010",
+      "900000",
+      "605010"
+    ],
+    "ground": 40,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 307,
+    "name": "Hügel",
+    "map_colors": [
+      "605010",
+      "504010",
+      "605010",
+      "504010"
+    ],
+    "ground": 28,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 308,
+    "name": "Hügel",
+    "map_colors": [
+      "900000",
+      "605010",
+      "900000",
+      "900000"
+    ],
+    "ground": 29,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 309,
+    "name": "Hügel",
+    "map_colors": [
+      "605010",
+      "900000",
+      "900000",
+      "900000"
+    ],
+    "ground": 30,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 310,
+    "name": "Hügel",
+    "map_colors": [
+      "900000",
+      "900000",
+      "900000",
+      "605010"
+    ],
+    "ground": 40,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 311,
+    "name": "Hügel",
+    "map_colors": [
+      "900000",
+      "900000",
+      "605010",
+      "900000"
+    ],
+    "ground": 40,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 312,
+    "name": "Hügel",
+    "map_colors": [
+      "900000",
+      "605010",
+      "900000",
+      "504010"
+    ],
+    "ground": 40,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 313,
+    "name": "Hügel",
+    "map_colors": [
+      "900000",
+      "605010",
+      "900000",
+      "504010"
+    ],
+    "ground": 40,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 314,
+    "name": "Hügel",
+    "map_colors": [
+      "900000",
+      "605010",
+      "900000",
+      "504010"
+    ],
+    "ground": 40,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 315,
+    "name": "Hügel",
+    "map_colors": [
+      "900000",
+      "900000",
+      "605010",
+      "504010"
+    ],
+    "ground": 40,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 316,
+    "name": "Hügel",
+    "map_colors": [
+      "605010",
+      "504010",
+      "605010",
+      "504010"
+    ],
+    "ground": 23,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 317,
+    "name": "Vulkan",
+    "map_colors": [
+      "605010",
+      "b0b0c0",
+      "504010",
+      "948ca0"
+    ],
+    "ground": 25,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 318,
+    "name": "Hügel",
+    "map_colors": [
+      "605010",
+      "504010",
+      "605010",
+      "504010"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 319,
+    "name": "Vulkan",
+    "map_colors": [
+      "948ca0",
+      "706c7c",
+      "948ca0",
+      "706c7c"
+    ],
+    "ground": 25,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 320,
+    "name": "Vulkan",
+    "map_colors": [
+      "948ca0",
+      "706c7c",
+      "948ca0",
+      "706c7c"
+    ],
+    "ground": 25,
+    "foot": {
+      "cost": 512,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 321,
+    "name": "Tor",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 3,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 322,
+    "name": "Tor",
+    "map_colors": [
+      "403010",
+      "403010",
+      "302010",
+      "302010"
+    ],
+    "ground": 3,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 323,
+    "name": "--------",
+    "map_colors": [
+      "000000",
+      "000000",
+      "000000",
+      "000000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 256,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 324,
+    "name": "Tor",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 27,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 325,
+    "name": "Tor",
+    "map_colors": [
+      "403010",
+      "403010",
+      "302010",
+      "302010"
+    ],
+    "ground": 29,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 326,
+    "name": "Wand",
+    "map_colors": [
+      "b0b0c0",
+      "948ca0",
+      "948ca0",
+      "b0b0c0"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 327,
+    "name": "Wand",
+    "map_colors": [
+      "000000",
+      "000000",
+      "000000",
+      "000000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 328,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 55,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 329,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 54,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 330,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 58,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 331,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 56,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 332,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 57,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 333,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 53,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 334,
+    "name": "Treppe",
+    "map_colors": [
+      "b0b0c0",
+      "b0b0c0",
+      "948ca0",
+      "948ca0"
+    ],
+    "ground": 54,
+    "foot": {
+      "cost": 512,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 335,
+    "name": "Treppe",
+    "map_colors": [
+      "504010",
+      "504010",
+      "403010",
+      "403010"
+    ],
+    "ground": 55,
+    "foot": {
+      "cost": 512,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 768,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 336,
+    "name": "Feuer",
+    "map_colors": [
+      "403010",
+      "a08010",
+      "403010",
+      "900000"
+    ],
+    "ground": 16,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 337,
+    "name": "Gebäude",
+    "map_colors": [
+      "806040",
+      "605010",
+      "605010",
+      "504010"
+    ],
+    "ground": 50,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 338,
+    "name": "Brunnen",
+    "map_colors": [
+      "948ca0",
+      "007000",
+      "706c7c",
+      "007000"
+    ],
+    "ground": 49,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 1024,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 339,
+    "name": "Tor",
+    "map_colors": [
+      "b0b0c0",
+      "948ca0",
+      "948ca0",
+      "706c7c"
+    ],
+    "ground": 47,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 340,
+    "name": "Tor",
+    "map_colors": [
+      "b0b0c0",
+      "948ca0",
+      "948ca0",
+      "706c7c"
+    ],
+    "ground": 48,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 341,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "007000",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 47,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 342,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "007000",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 48,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 343,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "007000",
+      "706c7c",
+      "007000"
+    ],
+    "ground": 50,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 344,
+    "name": "Straße",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 51,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 345,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "007000",
+      "007000",
+      "706c7c"
+    ],
+    "ground": 52,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 346,
+    "name": "Straße",
+    "map_colors": [
+      "007000",
+      "007000",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 50,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 347,
+    "name": "Mauer",
+    "map_colors": [
+      "404054",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 3,
+    "foot": {
+      "cost": 1024,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 348,
+    "name": "Mauer",
+    "map_colors": [
+      "404054",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 3,
+    "foot": {
+      "cost": 1024,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 349,
+    "name": "Mauer",
+    "map_colors": [
+      "404054",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 3,
+    "foot": {
+      "cost": 1024,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 350,
+    "name": "Mauer",
+    "map_colors": [
+      "404054",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 3,
+    "foot": {
+      "cost": 1024,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 351,
+    "name": "Straße",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "706c7c"
+    ],
+    "ground": 47,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 352,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 48,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 353,
+    "name": "Straße",
+    "map_colors": [
+      "007000",
+      "007000",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 50,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 354,
+    "name": "Säule",
+    "map_colors": [
+      "b0b0c0",
+      "b0b0c0",
+      "007000",
+      "007000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 355,
+    "name": "Säule",
+    "map_colors": [
+      "b0b0c0",
+      "b0b0c0",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 356,
+    "name": "Podest",
+    "map_colors": [
+      "b0b0c0",
+      "948ca0",
+      "948ca0",
+      "b0b0c0"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 357,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "000000"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 358,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "000000",
+      "706c7c"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 359,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "000000",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 360,
+    "name": "Straße",
+    "map_colors": [
+      "000000",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 1,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 361,
+    "name": "Hügel",
+    "map_colors": [
+      "605010",
+      "504010",
+      "605010",
+      "404054"
+    ],
+    "ground": 38,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 362,
+    "name": "Palast",
+    "map_colors": [
+      "000000",
+      "000000",
+      "000000",
+      "000000"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 363,
+    "name": "F<sser",
+    "map_colors": [
+      "000000",
+      "302010",
+      "302010",
+      "302010"
+    ],
+    "ground": 34,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 364,
+    "name": "Wand",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 0,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 365,
+    "name": "Wiese",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "007000"
+    ],
+    "ground": 47,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 366,
+    "name": "Baum",
+    "map_colors": [
+      "007000",
+      "007000",
+      "007000",
+      "403010"
+    ],
+    "ground": 48,
+    "foot": {
+      "cost": 384,
+      "bonus": 1
+    },
+    "mounted": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "hover": {
+      "cost": 307,
+      "bonus": 1
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 367,
+    "name": "Straße",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 52,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 368,
+    "name": "Erde",
+    "map_colors": [
+      "403010",
+      "403010",
+      "403010",
+      "403010"
+    ],
+    "ground": 45,
+    "foot": {
+      "cost": 307,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 369,
+    "name": "Hügel",
+    "map_colors": [
+      "605010",
+      "504010",
+      "605010",
+      "504010"
+    ],
+    "ground": 38,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 370,
+    "name": "Hügel",
+    "map_colors": [
+      "504010",
+      "948ca0",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 39,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 371,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 55,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 372,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 56,
+    "foot": {
+      "cost": 3000,
+      "bonus": 5
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 5
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 5
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 5
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 5
+    }
+  },
+  {
+    "id": 373,
+    "name": "Höhle",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 26,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 374,
+    "name": "Höhle",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 27,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 375,
+    "name": "Höhle",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 28,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 376,
+    "name": "Höhle",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 29,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 377,
+    "name": "Höhle",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 30,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 378,
+    "name": "Höhle",
+    "map_colors": [
+      "706c7c",
+      "706c7c",
+      "706c7c",
+      "706c7c"
+    ],
+    "ground": 31,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 379,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 20,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 380,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 21,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 381,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 22,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 382,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 23,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 383,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 24,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 384,
+    "name": "Boden",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 25,
+    "foot": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 512,
+      "bonus": -1
+    }
+  },
+  {
+    "id": 385,
+    "name": "Wand",
+    "map_colors": [
+      "101020",
+      "2c2c34",
+      "2c2c34",
+      "101020"
+    ],
+    "ground": 21,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 386,
+    "name": "Wand",
+    "map_colors": [
+      "b0b0c0",
+      "948ca0",
+      "948ca0",
+      "948ca0"
+    ],
+    "ground": 22,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 387,
+    "name": "Treppe",
+    "map_colors": [
+      "504010",
+      "504010",
+      "403010",
+      "403010"
+    ],
+    "ground": 23,
+    "foot": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 2
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 768,
+      "bonus": -2
+    }
+  },
+  {
+    "id": 388,
+    "name": "Wand",
+    "map_colors": [
+      "000000",
+      "000000",
+      "000000",
+      "000000"
+    ],
+    "ground": 22,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 389,
+    "name": "Tür",
+    "map_colors": [
+      "403010",
+      "2c2c34",
+      "403010",
+      "2c2c34"
+    ],
+    "ground": 23,
+    "foot": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "mounted": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "hover": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "flier": {
+      "cost": 3000,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  },
+  {
+    "id": 390,
+    "name": "Hügel",
+    "map_colors": [
+      "605010",
+      "504010",
+      "605010",
+      "504010"
+    ],
+    "ground": 39,
+    "foot": {
+      "cost": 768,
+      "bonus": 3
+    },
+    "mounted": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "hover": {
+      "cost": 512,
+      "bonus": 3
+    },
+    "flier": {
+      "cost": 256,
+      "bonus": 0
+    },
+    "aquatic": {
+      "cost": 3000,
+      "bonus": 0
+    }
+  }
+]

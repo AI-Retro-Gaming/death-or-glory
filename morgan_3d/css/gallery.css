@@ -1,0 +1,153 @@
+/* The gallery: a list of what there is, and the stage beside it. */
+body {
+  margin: 0;
+  background: #0d0f0c;
+}
+.gallery {
+  --ivory: #fff0ce;
+  --brass: #f4d087;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  height: 100vh;
+  color: var(--ivory);
+  font:
+    600 17px Garamond,
+    Georgia,
+    serif;
+}
+.gallery.bare {
+  grid-template-columns: 1fr;
+}
+.gallery.bare nav {
+  display: none;
+}
+.gallery nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+  padding: 12px;
+  background: #17150f;
+  border-right: 1px solid #7d6b45;
+}
+.gallery .kinds {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+}
+.gallery .kinds button {
+  grid-column: span 2;
+}
+.gallery .kinds button:nth-child(n + 4) {
+  grid-column: span 3;
+}
+.gallery button,
+.gallery select,
+.gallery input {
+  padding: 6px 10px;
+  color: inherit;
+  font: inherit;
+  background: #2a2519;
+  border: 1px solid #7d6b45;
+  border-radius: 3px;
+}
+.gallery button {
+  cursor: pointer;
+}
+.gallery button:hover {
+  filter: brightness(1.35);
+}
+.gallery :focus-visible {
+  outline: 2px solid var(--brass);
+}
+.gallery canvas:focus-visible {
+  outline: none;
+}
+.gallery [aria-pressed='true'],
+.gallery [aria-current='true'] {
+  color: #17150f;
+  background: var(--brass);
+}
+.gallery ul {
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+.gallery li button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 4px;
+  padding: 4px 10px;
+  text-align: left;
+}
+.gallery li img {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+.gallery section {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+}
+.gallery canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+.gallery header,
+.gallery footer {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  pointer-events: none;
+  text-shadow: 0 1px 3px #000;
+}
+.gallery header {
+  top: 12px;
+  font-size: 24px;
+}
+.gallery header small {
+  display: block;
+  font: italic 500 17px Garamond;
+}
+.gallery footer {
+  bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.gallery footer > * {
+  pointer-events: auto;
+}
+.gallery .loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 12px;
+  font: italic 500 24px Garamond;
+  text-align: center;
+  background: #0d0f0ce6;
+  transition: opacity 0.5s;
+}
+.gallery .loading.over {
+  opacity: 0;
+  pointer-events: none;
+}
+.gallery .loading i {
+  width: 260px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--brass) calc(var(--done, 0) * 100%), #fff2 0);
+}
+.gallery .icon {
+  flex: none;
+  width: 28px;
+  height: 28px;
+}

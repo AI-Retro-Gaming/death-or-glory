@@ -1,0 +1,24 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+config/name="Death or Glory — Das Erbe von Morgan"
+run/main_scene="res://src/Main.tscn"
+features=PackedStringArray("4.7")
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/image="res://assets/dos/screens/titelbox.png"
+boot_splash/use_filter=false
+config/icon="res://assets/icon.png"
+
+[compression]
+
+formats/zlib/compression_level=9
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=720
+window/stretch/mode="viewport"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/textures/canvas_textures/default_texture_filter=0

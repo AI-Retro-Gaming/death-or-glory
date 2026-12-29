@@ -1,0 +1,428 @@
+{
+ "levels": {
+  "1": {
+   "portrait": "ghorl",
+   "card": [
+    "BRANDED AND EXILED",
+    "AUSGESTOßEN"
+   ],
+   "de": {
+    "name": "AUSGESTOßEN",
+    "taunt": "Ihr wollt den Kampf?\nIhr sollt ihn bekommen!",
+    "goal": "Alle gegnerischen Anführer\nmüssen besiegt werden",
+    "loss": "Tod von Raven oder Armitas"
+   },
+   "en": {
+    "name": "Branded and Exiled",
+    "taunt": "You want a fight? You shall have it!",
+    "goal": "All enemy leaders\nmust be defeated",
+    "loss": "Death of Raven or Armitas",
+    "prologue": [
+     "Still shaken by the battle they have only just survived, Raven presses to continue the journey at once. Armitas cannot say where Xhor is staying, but he gives a hint that leads to Castle Morgont in the north-west of the island.",
+     "The governor's residence, he says, has become the centre of the dark powers; if Xhor has allied himself with evil, that is where he will most likely be found.",
+     "So Raven leads his small force further north, into a region from which no word has reached MORGANA for weeks. He is soon to learn the reason.",
+     "It was the evening of the first day..."
+    ]
+   }
+  },
+  "2": {
+   "portrait": "ghoul",
+   "card": [
+    "MIDNIGHT AT\nTHE GALLOWS POLE",
+    "MITTERNACHT AM GALGENBAUM"
+   ],
+   "de": {
+    "name": "MITTERNACHT AM GALGENBAUM",
+    "taunt": "Ich bin das unsagbar\nBöse und Ihr seid\nNichts.",
+    "goal": "Raven muß den Ausgang des\nLevels im Norden erreichen\n(oberstes Straßenfeld)",
+    "loss": "Tod von Raven oder Armitas"
+   },
+   "en": {
+    "name": "Midnight at the Gallows Pole",
+    "taunt": "I am evil beyond words, and you are nothing.",
+    "goal": "Raven must reach the exit\nin the north\n(topmost road tile)",
+    "loss": "Death of Raven or Armitas",
+    "prologue": [
+     "Not even the fact that the hordes of the black power are raging so close to the seat of government can keep Raven from carrying out his plan.",
+     "The road leads on towards the great lake and the sand desert of Legirt that lies beyond it. Suddenly, on the evening of the fourth day, the scouts sight a cloud of smoke from the direction of the fishing village of Alaen.",
+     "On a sudden impulse Raven decides to find out what has happened and orders the march to the settlement.",
+     "From afar they can already see the traces of destruction left by a large band of Barani on one of their dreaded raids..."
+    ]
+   }
+  },
+  "3": {
+   "portrait": "lbara",
+   "card": [
+    "SLAVEHUNTERS\nAT WORK",
+    "SKLAVENJÄGER BEI DER ARBEIT"
+   ],
+   "de": {
+    "name": "SKLAVENJÄGER BEI DER ARBEIT",
+    "taunt": "Aaah, der junge Prinz\nRaven, auch Ihr\nwerdet meine\nMacht spüren.",
+    "goal": "Alle gegnerischen Anführer\nmüssen besiegt werden",
+    "loss": "Tod von Raven, Armitas\noder Keulosso"
+   },
+   "en": {
+    "name": "Slavehunters at Work",
+    "taunt": "Aaah, young Prince Raven. You too shall feel my power.",
+    "goal": "All enemy leaders\nmust be defeated",
+    "loss": "Death of Raven, Armitas\nor Keulosso",
+    "prologue": [
+     "When the leader's flight with his captive could not be prevented, Raven ordered the pursuit on the spot. Although they were in no way equipped for such a venture, after a forced night march through the southern edge of the Legirt desert the allies managed to bring Rangor to bay.",
+     "With his oasis fortress Kutar already in sight, Rangor is even less willing to let go of his prey and hopes for support from roaming hordes of Barani.",
+     "Raven sees no other way to free the hostage than to stop Rangor and to risk a fight..."
+    ]
+   }
+  },
+  "4": {
+   "portrait": "drit",
+   "card": [
+    "HUNTERS ON THE RUN",
+    "JÄGER AUF DER FLUCHT"
+   ],
+   "de": {
+    "name": "JÄGER AUF DER FLUCHT",
+    "taunt": "Niemals, niemals\nwerdet ihr mich\nbesiegen",
+    "goal": "Tod Rangors und seinen\n4 Leutnant Baranis",
+    "loss": "Tod von Raven, Armitas oder Nyana\nund bei Entkommen Rangors in die\nim Westen gelegene Oase Kutar."
+   },
+   "en": {
+    "name": "Hunters on the Run",
+    "taunt": "Never, never will you defeat me.",
+    "goal": "Death of Rangor and his\n4 Barani lieutenants",
+    "loss": "Death of Raven, Armitas or Nyana,\nor Rangor's escape to the\noasis of Kutar in the west",
+    "prologue": [
+     "After a short talk Raven and Nyana agreed to go on searching for Xhor together. Nyana could only report that a messenger had told her Xhor would await her yesterday on the shore of the lake. The messenger had shown Xhor's signet ring, so she had suspected nothing. What followed proved otherwise.",
+     "The fighters decided to allow themselves only a short rest before moving on in their original direction.",
+     "But soon the scouts reported packs of desert rats which, quite against their usual habits, followed the group and encircled it. Yet they did not attack - not yet.",
+     "When, after two more days, the north-eastern edge of the desert finally came into sight, matters quickly came to a head and another battle could not be avoided."
+    ]
+   }
+  },
+  "5": {
+   "portrait": "drit",
+   "card": [
+    "DESSERT RUNNING",
+    "DURCH DIE WÜSTE"
+   ],
+   "de": {
+    "name": "DURCH DIE WÜSTE",
+    "taunt": "Ich habe schon gegen\nden Vater gekämpft und\nnun werde ich dem Sohn\ngegenübertreten",
+    "goal": "Der Dunkle Ritter muß\nbesiegt werden",
+    "loss": "Tod von Raven, Armitas\noder Nyana"
+   },
+   "en": {
+    "name": "Desert Running",
+    "taunt": "I have fought the father, now I shall face the son.",
+    "goal": "The Dark Knight must\nbe defeated",
+    "loss": "Death of Raven, Armitas\nor Nyana",
+    "prologue": [
+     "After the victory over the Dark Knight the spell of the black mages falls from him, and he orders his confidant Urbos to take Raven and his followers to Castle Brodbar. There Raven is to show the governor the sword he bore in battle.",
+     "The governor would then know what to do, and would give any information they wished about the conspiracy of the black mages against the king.",
+     "When the Dark Knight died and could answer no more of Raven's questions about this monstrous conspiracy, they decided to get to the bottom of it - all the more because nobody had a better idea where Xhor might be.",
+     "So they set out for the castle under the guidance of Urbos."
+    ]
+   }
+  },
+  "6": {
+   "portrait": "stadt",
+   "card": [
+    "THE CASTLE OF\nDOOM",
+    "DAS SCHLOß DER VEDAMMNIS"
+   ],
+   "de": {
+    "name": "DAS SCHLOß DER VEDAMMNIS",
+    "taunt": "Am Ende dieses Tages\nwerden wir wissen, wem\nder Sieg gehört",
+    "goal": "Der Stadthalter muß\nbesiegt werden",
+    "loss": "Tod von Raven, Armitas\noder Nyana"
+   },
+   "en": {
+    "name": "The Castle of Doom",
+    "taunt": "At the end of this day we shall know whose victory it is.",
+    "goal": "The Governor must\nbe defeated",
+    "loss": "Death of Raven, Armitas\nor Nyana",
+    "prologue": [
+     "Nobody had seriously expected that Castle Brodbar would be easy to take, but the fury with which the defenders tried to protect the entrance to the dungeon to the very last was a surprise.",
+     "It could only mean one thing: at last Raven had reached his goal and was about to see his brother Xhor again. Urbos, who had held back during the fight, offered himself as a guide through the vault and hurried inside.",
+     "With the end of the journey so near, all weariness was gone, pain and hardship forgotten. And that is why nobody noticed that they were all walking into a trap from which there was to be no escape.",
+     "It was the trap of the Master."
+    ]
+   }
+  },
+  "7": {
+   "portrait": "skelet",
+   "card": [
+    "THE SKELETTON CAVE",
+    "DIE HÖHLE DER SKELETTE"
+   ],
+   "de": {
+    "name": "DIE HÖHLE DER SKELETTE",
+    "taunt": "Kommt nur junger\nPrinz, kommt und\nverweifelt",
+    "goal": "Raven muß den Ausgang\nder Höhle finden",
+    "loss": "Tod von Raven, Armitas oder Nyana\noder bei Einsturz der Höhle"
+   },
+   "en": {
+    "name": "The Skeleton Cave",
+    "taunt": "Come, young prince, come and despair.",
+    "goal": "Raven must find the\nway out of the cave",
+    "loss": "Death of Raven, Armitas or Nyana,\nor the collapse of the cave",
+    "prologue": [
+     "Now, with the goal apparently within reach, Raven had to learn that he had been made a fool of from the beginning. They had neither found Xhor nor learned anything about the conspiracy against the royal house.",
+     "On the contrary, he had walked into a deadly trap and escaped it only by a hair's breadth.",
+     "The secret exit of the prison cave led down a steep, endlessly winding passage - no doubt a smugglers' path still in use - to a hidden beach on the shore of the northern Sea of Mist.",
+     "But before the companions could discuss their next steps the scouts found that they were not alone: they had burst into the middle of a mysterious gathering."
+    ]
+   }
+  },
+  "8": {
+   "portrait": "bargana",
+   "card": [
+    "ALL OF A SUDDEN",
+    "EINE PLÖTZLICHE BEGEGNUNG"
+   ],
+   "de": {
+    "name": "EINE PLÖTZLICHE BEGEGNUNG",
+    "taunt": "Euer erbärmlicher\nHaufen wird bald vor\nmir fliehen!",
+    "goal": "Raven muß das Schiff\nerreichen",
+    "loss": "Tod von Raven, Nyana\nTargod oder Skarla."
+   },
+   "en": {
+    "name": "All of a Sudden",
+    "taunt": "Your pitiful band will soon be fleeing from me!",
+    "goal": "Raven must reach\nthe ship",
+    "loss": "Death of Raven, Nyana,\nTargod or Skarla",
+    "prologue": [
+     "After the fight against Bargana, the scourge of Morgan's coasts, and against the N'Luurghs, an inhuman race from the unexplored north of the Sea of Mist, more and more questions arose about what lay behind these events.",
+     "Only when Targod reveals who he really is and tells of Bargana's regular meetings with the N'Luurghs and envoys of the dark brotherhood does Raven see that everything belongs to one monstrous campaign against the people of Morgan.",
+     "For a return to Morgana he still lacked clear proof. But Targod had one more thing to tell: two nights earlier he had secretly followed Bargana, who was taking a prisoner in chains to the volcanic island of Muhrmog.",
+     "Raven decides to follow one last trail to his brother and asks Targod for a passage to the island; after that he means to hurry to the king's aid.",
+     "Meanwhile a badly wounded Muur'Than slips away unnoticed and alarms a large warship of his masters lying nearby..."
+    ]
+   }
+  },
+  "9": {
+   "portrait": "krusko",
+   "card": [
+    "SKULL AND\nCROSSBONES",
+    "UNTER DER TOTENKOPFFLAGGE"
+   ],
+   "de": {
+    "name": "UNTER DER TOTENKOPFFLAGGE",
+    "taunt": "So wollen wir denn\nsehen, ob Ihr die\nKraft habt, mir zu\nwiderstehen",
+    "goal": "Raven muß das Ruderdeck\ndes Gegners besetzen",
+    "loss": "Tod von Raven, Nyana\noder Targod"
+   },
+   "en": {
+    "name": "Skull and Crossbones",
+    "taunt": "Let us see, then, whether you have the strength to withstand me.",
+    "goal": "Raven must take the\nenemy's rowing deck",
+    "loss": "Death of Raven, Nyana\nor Targod",
+    "prologue": [
+     "By a daring stroke the Ngoru'Fokarth could be damaged enough for the faster and nimbler Renewal to escape almost unharmed. Although it would have been safer, Raven did not burn the ship, for he wanted to give the wounded enemies a fair chance to survive.",
+     "To avoid further trouble of this kind Targod suggested a wide arc to the south. Long before Muhrmog came into sight the lookout reported a great black column of smoke.",
+     "It could only come from the volcano to which the island owes its existence. As the volcano had been dormant for generations, the whole thing looked like the work of the dark mages.",
+     "They were surely preparing another trap to finish off their pursuers once and for all."
+    ]
+   }
+  },
+  "10": {
+   "portrait": "andrond",
+   "card": [
+    "DANCE ON THE\nVULKANO",
+    "DER TANZ AUF DEM VULKAN"
+   ],
+   "de": {
+    "name": "DER TANZ AUF DEM VULKAN",
+    "taunt": "Keine Schlacht ist wie\ndie andere, aber Euere\nNiederlage wird etwas\nBesonderes für mich\nsein",
+    "goal": "Raven muß das Boot\nvor der Lava erreichen",
+    "loss": "Tod von Raven oder Nyana"
+   },
+   "en": {
+    "name": "Dance on the Volcano",
+    "taunt": "No battle is like another, but your defeat will be something special to me.",
+    "goal": "Raven must reach the boat\nbefore the lava does",
+    "loss": "Death of Raven or Nyana",
+    "prologue": [
+     "All the hope and all the effort had been in vain. Instead of rescuing his brother and solving the mysterious conspiracy, Raven had achieved the opposite: the enemy had lured him and the king's best fighters to a forsaken island, where they were stuck without any hope of taking part in the decisive battle.",
+     "The Renewal, too, had been badly damaged and could carry them no further.",
+     "Scarcely had they left the glowing streams of lava behind when the air above them began to shine and drew together into a dazzling ball of pure energy. It began to move, gathered speed and vanished into the entrance of the dungeon cave.",
+     "At the same moment a huge wave rose off the coast, flooded the whole island, lifted the ship like a cork and threw it onto the shore. As if by a miracle everyone got away with nothing but a fright.",
+     "When the water had run off, the island looked as if no volcano had ever erupted on it. The scouts reported a large hole in the wall of the cell and a huge cave behind it. For want of anything better they decided to explore the way the ball seemed to have taken.",
+     "The ship's crew stayed behind to guard the entrance. But hardly had the last soldier passed through when the ceiling of the cell came crashing down and darkness closed around Raven's small group."
+    ]
+   }
+  },
+  "11": {
+   "portrait": "durgham",
+   "card": [
+    "BUSTED",
+    "GEFANGEN"
+   ],
+   "de": {
+    "name": "GEFANGEN",
+    "taunt": "Beim ersten Strahl der\nSonne wird sich Euer\nSchicksaal erfüllen.",
+    "goal": "Raven muß auf das\nFeld am Ausgang gelangen",
+    "loss": "Tod von Raven oder Nyana"
+   },
+   "en": {
+    "name": "Busted",
+    "taunt": "With the first ray of sun your fate will be fulfilled.",
+    "goal": "Raven must reach the\ntile at the exit",
+    "loss": "Death of Raven or Nyana",
+    "prologue": [
+     "Was this the end?",
+     "The pain of dissolving flashed through his brain like glaring lightning; then he only felt cosmic forces tear him out of the here and now and drag him to another place in the universe.",
+     "Desperately he tried to resist the force that carried him away from his companions, but he reaped only scornful laughter that seemed to come from within himself.",
+     "After a time somewhere between a moment and eternity he felt a pull that caught him and whirled him around, slowly at first, then faster and faster, until unconsciousness wrapped him like a black shroud. He no longer felt the impact on the damp stone floor of a dark dungeon cell without windows.",
+     "When the veils lifted after a while and he understood how hopeless his situation was, he felt so weak and miserable that he did not even want to get up.",
+     "His resistance against the seemingly invincible power of the enemy appeared to be broken for good..."
+    ]
+   }
+  },
+  "12": {
+   "portrait": "kerker",
+   "card": [
+    "THE JAILBRAEK",
+    "DER AUSBRUCH"
+   ],
+   "de": {
+    "name": "DER AUSBRUCH",
+    "taunt": "Das Reich von Morgan\nscheint am Ende zu\nsein, wenn sie Euch\nschicken.",
+    "goal": "Alle drei Ausbrecher\nmüssen zum Ausgang gelangen",
+    "loss": "Tod von Bardolo, Raven oder\nXhor"
+   },
+   "en": {
+    "name": "The Jailbreak",
+    "taunt": "The realm of Morgan seems to be at its end if it sends the likes of you.",
+    "goal": "All three fugitives\nmust reach the exit",
+    "loss": "Death of Bardolo, Raven\nor Xhor",
+    "prologue": [
+     "So the seemingly impossible had come true after all, and the two brothers took up the fight against the hordes of evil together. They talked about the latest events, the situation in Morgana and Xhor's capture in an ambush at Castle Brodbar, and decided to hurry to the capital by the shortest way.",
+     "There the king was to learn how wrong he was to believe that his eldest son was behind the attacks on the crown, and countermeasures were to be planned with the help of the white mages.",
+     "Bardolo, who had been a valuable support during the escape, left the two companions to look after his tribe; before that he walked part of the way with them and told them how to avoid the dangers of that harsh country.",
+     "Meanwhile the rest of the troop had reached the end of the tunnel that joins the volcanic island to the mainland and, after forced marches to the south, arrived in the same region. Nyana and Xhor, who both have dormant psychic powers, led the two groups together after a first surprised contact of minds.",
+     "But it was this moment of inattention, when joy and relief distracted even the toughest fighters, that the dark mages used for another blow. They sent none other than the loser of the battle in the tunnel - Durgham - and counted on his ambition to settle the matter to their full satisfaction this time."
+    ]
+   }
+  },
+  "13": {
+   "portrait": "durgham",
+   "card": [
+    "STARING\nIN THE DEATH EYE",
+    "IM ANGESICHT DES TODES"
+   ],
+   "de": {
+    "name": "IM ANGESICHT DES TODES",
+    "taunt": "Dort am Ende des Weges\nerwarte ich Dich.",
+    "goal": "Sieg über Drugham",
+    "loss": "Tod von Raven, Nyana oder\nXhor"
+   },
+   "en": {
+    "name": "Staring in the Death Eye",
+    "taunt": "There, at the end of the road, I am waiting for you.",
+    "goal": "Victory over Durgham",
+    "loss": "Death of Raven, Nyana\nor Xhor",
+    "prologue": [
+     "And once more the blood-soaked earth of a battlefield full of dead, broken arrows and notched swords stayed behind as a milestone on the crusade against the dark powers. But this time the companions were not left with the crushing doubt that they might never reach their goal.",
+     "It had given way to the hope of still being able to repel the aggressors at the last minute. The final victory over Durgham had proved that the negative forces which threatened to seize the land in an iron stranglehold could be defeated by resolute resistance and the courage of the upright.",
+     "By an oath on the crown the royal brothers bound all fighters to continue the struggle to the end. After a short rest, used mostly to tend the wounds, the troop set out for the capital.",
+     "Although it was certain that they would be attacked again sooner or later, the next assault came as suddenly as it was fierce."
+    ]
+   }
+  },
+  "14": {
+   "portrait": "blu",
+   "card": [
+    "RUNNING AGAINST\nDEATH",
+    "WETTLAUF MIT DEM TOD"
+   ],
+   "de": {
+    "name": "WETTLAUF MIT DEM TOD",
+    "taunt": "Ihr wollt mich auf-\nhalten? Das ich nicht\nlache!",
+    "goal": "Nach 45 Runden muß Raven am\nEnde des Weges sein.",
+    "loss": "Tod von Raven, Nyana oder\nXhor"
+   },
+   "en": {
+    "name": "Running against Death",
+    "taunt": "You want to stop me? Don't make me laugh!",
+    "goal": "Raven must be at the end\nof the road within 45 rounds",
+    "loss": "Death of Raven, Nyana\nor Xhor",
+    "prologue": [
+     "Still dazed by the violence of the mountain Luurghs' attacks, the companions left behind all superfluous gear and most of their provisions and hurried on through the ever steeper mountains of East Morgan.",
+     "Haste was needed, for the moons were nearing the point where all three silver discs would merge into one. At that moment, as every mage knew, their powers would be at their greatest, and the decisive blow against Morgana would almost certainly fall.",
+     "It seemed a gift of the gods when, in a long gorge where the forbidden monastery blocks the only pass, the abbot of the order suddenly appeared before them. He knew of their need, he said, and offered them the shortcut over the old pass road, which would save almost two days' march.",
+     "His conditions were that all weapons be covered, that nobody disturb the life of the monastery, and that they leave the consecrated place before a certain time had passed. The group accepted without hesitation, though with every precaution they could think of.",
+     "So they climbed the steep, winding path to the gigantic stone bulwark on the crest of the pass. More and more figures in dark robes appeared around them, and after a while a dark, monotonous chant lulled their vigilance to sleep.",
+     "At last the Masters' plan seemed to be working..."
+    ]
+   }
+  },
+  "15": {
+   "portrait": "dmagier",
+   "card": [
+    "THE MAZE",
+    "DER IRRGARTEN"
+   ],
+   "de": {
+    "name": "DER IRRGARTEN",
+    "taunt": "Kommt nur junger Prinz\nRaven, kommt und\nverzweifelt!",
+    "goal": "Nach 40 Runden muß Raven am\nEnde des Weges sein.",
+    "loss": "Tod von Raven, Nyana oder\nXhor"
+   },
+   "en": {
+    "name": "The Maze",
+    "taunt": "Come, young Prince Raven, come and despair!",
+    "goal": "Raven must be at the end\nof the path within 60 rounds",
+    "loss": "Death of Raven, Nyana\nor Xhor",
+    "prologue": [
+     "After the brilliant feat of taking the shortcut through the monastery in spite of the obvious trap, the daring band, ready for anything, arrived at the gates of the capital on the morning of the day when the moons unite.",
+     "On the last stretch of the way the fear of finding only burning houses and the bodies of the fallen had gripped their hearts like an iron clamp. Hardly a word was spoken beyond the necessary commands.",
+     "But there were no mighty armies about to clash - on the contrary! An unearthly calm lay over the land. The air stood still and no sound reached their ears, as if nature were holding its breath.",
+     "The cause could not be seen at first glance. Only from the shrine of the white mages a crimson glow shone through the dense flowers. It boded no good.",
+     "The two brothers decided to get to the bottom of this strange sight. And this was the moment the dark mages had been waiting for for months..."
+    ]
+   }
+  },
+  "16": {
+   "portrait": "dmag5",
+   "card": [
+    "DEATH OR GLORY",
+    "TOD ODER SIEG"
+   ],
+   "de": {
+    "name": "TOD ODER SIEG",
+    "taunt": "Auf diesen Augenblick\nhabe ich lange gewartet\nEndlich stehen\nwir uns gegenüber!",
+    "goal": "Alle dunklen Magier\nmüssen besiegt werden.",
+    "loss": "Tod von Werthas, Nyana\nRaven oder Xhor"
+   },
+   "en": {
+    "name": "Death or Glory",
+    "taunt": "I have long waited for this moment. At last we stand face to face!",
+    "goal": "All dark mages\nmust be defeated",
+    "loss": "Death of Werthas, Nyana,\nRaven or Xhor"
+   }
+  }
+ },
+ "ending": [
+  {
+   "portrait": "wer",
+   "de": "So habt Ihr es geschafft!\nMeine beiden Söhne vereint\nim Kampf haben das\nBöse besiegt!",
+   "en": "So you have done it!\nMy two sons, united\nin battle, have\ndefeated evil!"
+  },
+  {
+   "portrait": "rav",
+   "de": "Ja, mit Hilfe von Dir\nhaben wir die Magier\ndurchschaut.",
+   "en": "Yes, with your help\nwe have seen through\nthe mages."
+  },
+  {
+   "portrait": "cer",
+   "de": "Jetzt werde ich wohl wieder\nals Narr dienen müssen.\nWohl denn! Auch das Lustige\nhat dann wieder seinen Platz.",
+   "en": "Now I suppose I shall have\nto serve as a fool again.\nVery well! Then mirth, too,\nhas its place once more."
+  },
+  {
+   "portrait": "armi",
+   "de": "Vielen Dank!\nMit Deiner Führung haben\nwir die bösen Mächte\nausgelöscht. Das Gute wird\nnun wieder regieren.",
+   "en": "Many thanks!\nUnder your lead we have\nwiped out the evil powers.\nNow good will\nreign again."
+  }
+ ]
+}

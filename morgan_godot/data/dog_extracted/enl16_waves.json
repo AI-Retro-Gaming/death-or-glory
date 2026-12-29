@@ -1,0 +1,3538 @@
+{
+  "1": {
+    "file": "ENL16_1.DAT",
+    "size": 1146,
+    "leaders": [
+      {
+        "slot": 0,
+        "tag": "LEAD",
+        "name": "Rangor",
+        "title": "",
+        "initials": "RG",
+        "unit_id": 130,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 1,
+        "mv": 0,
+        "ap": 27,
+        "vp": 25,
+        "bw": 7,
+        "a_plus": 3,
+        "v_plus": 1,
+        "mp": 8,
+        "max_mp": 8,
+        "spell_mask_hex": "0x00000080",
+        "equip_slots": [
+          8,
+          7,
+          0
+        ],
+        "equip_ap_bonus": 3,
+        "equip_vp_bonus": 2,
+        "leader_move_type": 1,
+        "portrait_id": 107,
+        "portrait": "rangor",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 5,
+        "squad": {
+          "name": "Elite-Barani",
+          "ap": 25,
+          "vp": 24,
+          "bw": 7,
+          "move_type": 1
+        },
+        "rewards": {
+          "unit_xp": 5,
+          "leader_xp": 100,
+          "unit_gold": 10,
+          "leader_gold": 150
+        },
+        "xp": 240,
+        "xp_threshold": 800,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 8
+      },
+      {
+        "slot": 1,
+        "tag": "LEAD",
+        "name": "Bargana",
+        "title": "",
+        "initials": "BA",
+        "unit_id": 140,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 2,
+        "mv": 0,
+        "ap": 27,
+        "vp": 30,
+        "bw": 6,
+        "a_plus": 4,
+        "v_plus": 2,
+        "mp": 18,
+        "max_mp": 18,
+        "spell_mask_hex": "0x10000000",
+        "equip_slots": [
+          21,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 5,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 0,
+        "portrait_id": 122,
+        "portrait": "bargana",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 24,
+        "squad": {
+          "name": "Menschenjäger",
+          "ap": 27,
+          "vp": 26,
+          "bw": 6,
+          "move_type": 0
+        },
+        "rewards": {
+          "unit_xp": 5,
+          "leader_xp": 110,
+          "unit_gold": 10,
+          "leader_gold": 250
+        },
+        "xp": 1300,
+        "xp_threshold": 2800,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 6
+      },
+      {
+        "slot": 2,
+        "tag": "LEAD",
+        "name": "Adlerführer",
+        "title": "",
+        "initials": "AF",
+        "unit_id": 150,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 0,
+        "mv": 0,
+        "ap": 30,
+        "vp": 26,
+        "bw": 8,
+        "a_plus": 3,
+        "v_plus": 1,
+        "mp": 0,
+        "max_mp": 0,
+        "spell_mask_hex": "0x00000000",
+        "equip_slots": [
+          0,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 2,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 5,
+        "portrait_id": 117,
+        "portrait": "adler",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 15,
+        "squad": {
+          "name": "Adler",
+          "ap": 25,
+          "vp": 25,
+          "bw": 8,
+          "move_type": 5
+        },
+        "rewards": {
+          "unit_xp": 1,
+          "leader_xp": 15,
+          "unit_gold": 3,
+          "leader_gold": 30
+        },
+        "xp": 304,
+        "xp_threshold": 620,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 8
+      }
+    ],
+    "members": [
+      {
+        "index": 0,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 1,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 2,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 3,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 4,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 5,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 6,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 7,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 8,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 9,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 10,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 11,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 12,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 13,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 14,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 15,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 16,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 17,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 18,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 19,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 20,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 21,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 22,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 23,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 24,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 25,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 26,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 27,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 28,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 29,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      }
+    ],
+    "gfx_ids": [
+      5,
+      24,
+      15
+    ]
+  },
+  "2": {
+    "file": "ENL16_2.DAT",
+    "size": 1146,
+    "leaders": [
+      {
+        "slot": 0,
+        "tag": "LEAD",
+        "name": "Ghoul",
+        "title": "",
+        "initials": "GH",
+        "unit_id": 130,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 0,
+        "mv": 0,
+        "ap": 29,
+        "vp": 28,
+        "bw": 3,
+        "a_plus": 0,
+        "v_plus": 0,
+        "mp": 0,
+        "max_mp": 0,
+        "spell_mask_hex": "0x00000000",
+        "equip_slots": [
+          0,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 6,
+        "portrait_id": 102,
+        "portrait": "ghoul",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 2,
+        "squad": {
+          "name": "Ghoule",
+          "ap": 27,
+          "vp": 24,
+          "bw": 3,
+          "move_type": 6
+        },
+        "rewards": {
+          "unit_xp": 1,
+          "leader_xp": 15,
+          "unit_gold": 0,
+          "leader_gold": 100
+        },
+        "xp": 40,
+        "xp_threshold": 400,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 2
+      },
+      {
+        "slot": 1,
+        "tag": "LEAD",
+        "name": "Urbos",
+        "title": "",
+        "initials": "UB",
+        "unit_id": 140,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 1,
+        "mv": 0,
+        "ap": 30,
+        "vp": 28,
+        "bw": 6,
+        "a_plus": 2,
+        "v_plus": 1,
+        "mp": 4,
+        "max_mp": 4,
+        "spell_mask_hex": "0x00000080",
+        "equip_slots": [
+          0,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 0,
+        "portrait_id": 109,
+        "portrait": "urbos",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 17,
+        "squad": {
+          "name": "Skelettratten",
+          "ap": 26,
+          "vp": 26,
+          "bw": 6,
+          "move_type": 0
+        },
+        "rewards": {
+          "unit_xp": 10,
+          "leader_xp": 50,
+          "unit_gold": 20,
+          "leader_gold": 150
+        },
+        "xp": 780,
+        "xp_threshold": 1700,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 6
+      },
+      {
+        "slot": 2,
+        "tag": "LEAD",
+        "name": "1.Wachoffizier",
+        "title": "",
+        "initials": "1W",
+        "unit_id": 150,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 1,
+        "mv": 0,
+        "ap": 26,
+        "vp": 28,
+        "bw": 6,
+        "a_plus": 2,
+        "v_plus": 2,
+        "mp": 8,
+        "max_mp": 8,
+        "spell_mask_hex": "0x00000080",
+        "equip_slots": [
+          13,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 2,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 0,
+        "portrait_id": 114,
+        "portrait": "woff1",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 13,
+        "squad": {
+          "name": "Burgwächter",
+          "ap": 30,
+          "vp": 25,
+          "bw": 6,
+          "move_type": 9
+        },
+        "rewards": {
+          "unit_xp": 3,
+          "leader_xp": 30,
+          "unit_gold": 5,
+          "leader_gold": 150
+        },
+        "xp": 290,
+        "xp_threshold": 530,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 6
+      }
+    ],
+    "members": [
+      {
+        "index": 0,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 1,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 2,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 3,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 4,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 5,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 6,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 7,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 8,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 9,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 10,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 11,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 12,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 13,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 14,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 15,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 16,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 17,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 18,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 19,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 20,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 21,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 22,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 23,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 24,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 25,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 26,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 27,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 28,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 29,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      }
+    ],
+    "gfx_ids": [
+      2,
+      17,
+      13
+    ]
+  },
+  "3": {
+    "file": "ENL16_3.DAT",
+    "size": 1146,
+    "leaders": [
+      {
+        "slot": 0,
+        "tag": "LEAD",
+        "name": "Vampir",
+        "title": "",
+        "initials": "VA",
+        "unit_id": 130,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 0,
+        "mv": 0,
+        "ap": 31,
+        "vp": 29,
+        "bw": 7,
+        "a_plus": 0,
+        "v_plus": 0,
+        "mp": 0,
+        "max_mp": 0,
+        "spell_mask_hex": "0x00000000",
+        "equip_slots": [
+          0,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 8,
+        "portrait_id": 103,
+        "portrait": "vamp",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 3,
+        "squad": {
+          "name": "Vampire",
+          "ap": 29,
+          "vp": 28,
+          "bw": 7,
+          "move_type": 8
+        },
+        "rewards": {
+          "unit_xp": 2,
+          "leader_xp": 10,
+          "unit_gold": 15,
+          "leader_gold": 65
+        },
+        "xp": 77,
+        "xp_threshold": 210,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 3
+      },
+      {
+        "slot": 1,
+        "tag": "LEAD",
+        "name": "Dunkler Ritter",
+        "title": "",
+        "initials": "DR",
+        "unit_id": 140,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 1,
+        "mv": 0,
+        "ap": 34,
+        "vp": 25,
+        "bw": 7,
+        "a_plus": 3,
+        "v_plus": 2,
+        "mp": 12,
+        "max_mp": 12,
+        "spell_mask_hex": "0x00020000",
+        "equip_slots": [
+          0,
+          11,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 4,
+        "leader_move_type": 1,
+        "portrait_id": 112,
+        "portrait": "drit",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 12,
+        "squad": {
+          "name": "Nachtreiter",
+          "ap": 31,
+          "vp": 21,
+          "bw": 7,
+          "move_type": 1
+        },
+        "rewards": {
+          "unit_xp": 5,
+          "leader_xp": 35,
+          "unit_gold": 25,
+          "leader_gold": 200
+        },
+        "xp": 407,
+        "xp_threshold": 820,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 6
+      },
+      {
+        "slot": 2,
+        "tag": "LEAD",
+        "name": "Skelettmeister",
+        "title": "",
+        "initials": "SM",
+        "unit_id": 150,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 0,
+        "mv": 1,
+        "ap": 31,
+        "vp": 28,
+        "bw": 4,
+        "a_plus": 2,
+        "v_plus": 1,
+        "mp": 4,
+        "max_mp": 4,
+        "spell_mask_hex": "0x01000000",
+        "equip_slots": [
+          15,
+          16,
+          0
+        ],
+        "equip_ap_bonus": 3,
+        "equip_vp_bonus": 2,
+        "leader_move_type": 0,
+        "portrait_id": 118,
+        "portrait": "sklord",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 19,
+        "squad": {
+          "name": "Körperfresser",
+          "ap": 29,
+          "vp": 29,
+          "bw": 4,
+          "move_type": 0
+        },
+        "rewards": {
+          "unit_xp": 5,
+          "leader_xp": 50,
+          "unit_gold": 10,
+          "leader_gold": 120
+        },
+        "xp": 800,
+        "xp_threshold": 1700,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 8
+      }
+    ],
+    "members": [
+      {
+        "index": 0,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 1,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 2,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 3,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 4,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 5,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 6,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 7,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 8,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 9,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 10,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 11,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 12,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 13,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 14,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 15,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 16,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 17,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 18,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 19,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 20,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 21,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 22,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 23,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 24,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 25,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 26,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 27,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 28,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 29,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      }
+    ],
+    "gfx_ids": [
+      3,
+      12,
+      19
+    ]
+  },
+  "4": {
+    "file": "ENL16_4.DAT",
+    "size": 1146,
+    "leaders": [
+      {
+        "slot": 0,
+        "tag": "LEAD",
+        "name": "Flammenseele",
+        "title": "",
+        "initials": "FS",
+        "unit_id": 130,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 0,
+        "mv": 0,
+        "ap": 26,
+        "vp": 33,
+        "bw": 5,
+        "a_plus": 0,
+        "v_plus": 0,
+        "mp": 0,
+        "max_mp": 0,
+        "spell_mask_hex": "0x00000000",
+        "equip_slots": [
+          4,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 3,
+        "leader_move_type": 7,
+        "portrait_id": 104,
+        "portrait": "flamm",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 1,
+        "squad": {
+          "name": "Flammenseelen",
+          "ap": 26,
+          "vp": 33,
+          "bw": 5,
+          "move_type": 7
+        },
+        "rewards": {
+          "unit_xp": 2,
+          "leader_xp": 12,
+          "unit_gold": 15,
+          "leader_gold": 80
+        },
+        "xp": 30,
+        "xp_threshold": 180,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 8
+      },
+      {
+        "slot": 1,
+        "tag": "LEAD",
+        "name": "Stadthalter",
+        "title": "",
+        "initials": "SH",
+        "unit_id": 140,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 1,
+        "mv": 1,
+        "ap": 30,
+        "vp": 30,
+        "bw": 4,
+        "a_plus": 3,
+        "v_plus": 2,
+        "mp": 16,
+        "max_mp": 16,
+        "spell_mask_hex": "0x00000080",
+        "equip_slots": [
+          12,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 4,
+        "equip_vp_bonus": 2,
+        "leader_move_type": 0,
+        "portrait_id": 113,
+        "portrait": "stadt",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 16,
+        "squad": {
+          "name": "Torwächter",
+          "ap": 30,
+          "vp": 26,
+          "bw": 4,
+          "move_type": 0
+        },
+        "rewards": {
+          "unit_xp": 5,
+          "leader_xp": 40,
+          "unit_gold": 20,
+          "leader_gold": 300
+        },
+        "xp": 607,
+        "xp_threshold": 850,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 6
+      },
+      {
+        "slot": 2,
+        "tag": "LEAD",
+        "name": "Nluurg",
+        "title": "",
+        "initials": "NL",
+        "unit_id": 150,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 0,
+        "mv": 2,
+        "ap": 32,
+        "vp": 29,
+        "bw": 7,
+        "a_plus": 4,
+        "v_plus": 0,
+        "mp": 12,
+        "max_mp": 12,
+        "spell_mask_hex": "0x00000002",
+        "equip_slots": [
+          0,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 0,
+        "portrait_id": 121,
+        "portrait": "nluurg",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 22,
+        "squad": {
+          "name": "Kraanhaks",
+          "ap": 30,
+          "vp": 25,
+          "bw": 7,
+          "move_type": 0
+        },
+        "rewards": {
+          "unit_xp": 10,
+          "leader_xp": 80,
+          "unit_gold": 20,
+          "leader_gold": 200
+        },
+        "xp": 1105,
+        "xp_threshold": 2000,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 8
+      }
+    ],
+    "members": [
+      {
+        "index": 0,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 1,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 2,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 3,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 4,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 5,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 6,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 7,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 8,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 9,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 10,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 11,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 12,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 13,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 14,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 15,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 16,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 17,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 18,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 19,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 20,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 21,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 22,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 23,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 24,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 25,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 26,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 27,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 28,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 29,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      }
+    ],
+    "gfx_ids": [
+      1,
+      16,
+      22
+    ]
+  },
+  "5": {
+    "file": "ENL16_5.DAT",
+    "size": 1146,
+    "leaders": [
+      {
+        "slot": 0,
+        "tag": "LEAD",
+        "name": "Durgham",
+        "title": "",
+        "initials": "DU",
+        "unit_id": 130,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 2,
+        "mv": 2,
+        "ap": 33,
+        "vp": 32,
+        "bw": 4,
+        "a_plus": 6,
+        "v_plus": 4,
+        "mp": 24,
+        "max_mp": 24,
+        "spell_mask_hex": "0x00008000",
+        "equip_slots": [
+          0,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 0,
+        "portrait_id": 130,
+        "portrait": "durgham",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 18,
+        "squad": {
+          "name": "Höhlendämonen",
+          "ap": 27,
+          "vp": 24,
+          "bw": 4,
+          "move_type": 0
+        },
+        "rewards": {
+          "unit_xp": 15,
+          "leader_xp": 220,
+          "unit_gold": 20,
+          "leader_gold": 600
+        },
+        "xp": 817,
+        "xp_threshold": 2300,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 8
+      },
+      {
+        "slot": 1,
+        "tag": "LEAD",
+        "name": "Halrog",
+        "title": "",
+        "initials": "HA",
+        "unit_id": 140,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 0,
+        "mv": 0,
+        "ap": 26,
+        "vp": 31,
+        "bw": 6,
+        "a_plus": 3,
+        "v_plus": 4,
+        "mp": 0,
+        "max_mp": 0,
+        "spell_mask_hex": "0x00000000",
+        "equip_slots": [
+          30,
+          31,
+          2
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 0,
+        "portrait_id": 139,
+        "portrait": "halrog",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 39,
+        "squad": {
+          "name": "JagdTronks",
+          "ap": 25,
+          "vp": 26,
+          "bw": 6,
+          "move_type": 0
+        },
+        "rewards": {
+          "unit_xp": 5,
+          "leader_xp": 75,
+          "unit_gold": 5,
+          "leader_gold": 200
+        },
+        "xp": 44,
+        "xp_threshold": 1600,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 8
+      },
+      {
+        "slot": 2,
+        "tag": "LEAD",
+        "name": "Berg-Luurg",
+        "title": "",
+        "initials": "BL",
+        "unit_id": 150,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 2,
+        "mv": 1,
+        "ap": 32,
+        "vp": 28,
+        "bw": 5,
+        "a_plus": 5,
+        "v_plus": 3,
+        "mp": 12,
+        "max_mp": 12,
+        "spell_mask_hex": "0x00000100",
+        "equip_slots": [
+          0,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 1,
+        "portrait_id": 142,
+        "portrait": "blu",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 40,
+        "squad": {
+          "name": "Lap-Links",
+          "ap": 28,
+          "vp": 25,
+          "bw": 6,
+          "move_type": 1
+        },
+        "rewards": {
+          "unit_xp": 15,
+          "leader_xp": 120,
+          "unit_gold": 20,
+          "leader_gold": 200
+        },
+        "xp": 542,
+        "xp_threshold": 1700,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 8
+      }
+    ],
+    "members": [
+      {
+        "index": 0,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 1,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 2,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 3,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 4,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 5,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 6,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 7,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 8,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 9,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 10,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 11,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 12,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 13,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 14,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 15,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 16,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 17,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 18,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 19,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 20,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 21,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 22,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 23,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 24,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 25,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 26,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 27,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 28,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 29,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      }
+    ],
+    "gfx_ids": [
+      18,
+      39,
+      40
+    ]
+  },
+  "6": {
+    "file": "ENL16_6.DAT",
+    "size": 1146,
+    "leaders": [
+      {
+        "slot": 0,
+        "tag": "LEAD",
+        "name": "Skelettlord",
+        "title": "",
+        "initials": "SL",
+        "unit_id": 130,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 1,
+        "mv": 2,
+        "ap": 31,
+        "vp": 29,
+        "bw": 5,
+        "a_plus": 5,
+        "v_plus": 5,
+        "mp": 12,
+        "max_mp": 12,
+        "spell_mask_hex": "0x00000002",
+        "equip_slots": [
+          12,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 4,
+        "equip_vp_bonus": 2,
+        "leader_move_type": 29,
+        "portrait_id": 125,
+        "portrait": "sklord",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 26,
+        "squad": {
+          "name": "Höllendrachen",
+          "ap": 28,
+          "vp": 24,
+          "bw": 6,
+          "move_type": 5
+        },
+        "rewards": {
+          "unit_xp": 20,
+          "leader_xp": 100,
+          "unit_gold": 20,
+          "leader_gold": 150
+        },
+        "xp": 1250,
+        "xp_threshold": 1900,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 8
+      },
+      {
+        "slot": 1,
+        "tag": "LEAD",
+        "name": "Schmurg",
+        "title": "",
+        "initials": "SM",
+        "unit_id": 140,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 0,
+        "mv": 0,
+        "ap": 33,
+        "vp": 29,
+        "bw": 6,
+        "a_plus": 3,
+        "v_plus": 4,
+        "mp": 0,
+        "max_mp": 0,
+        "spell_mask_hex": "0x00000000",
+        "equip_slots": [
+          30,
+          33,
+          0
+        ],
+        "equip_ap_bonus": 2,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 0,
+        "portrait_id": 140,
+        "portrait": "schmurg",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 39,
+        "squad": {
+          "name": "Jagd-Tronks",
+          "ap": 29,
+          "vp": 26,
+          "bw": 6,
+          "move_type": 0
+        },
+        "rewards": {
+          "unit_xp": 5,
+          "leader_xp": 75,
+          "unit_gold": 5,
+          "leader_gold": 200
+        },
+        "xp": 337,
+        "xp_threshold": 1600,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 8
+      },
+      {
+        "slot": 2,
+        "tag": "LEAD",
+        "name": "Blut-Mönch",
+        "title": "",
+        "initials": "BM",
+        "unit_id": 150,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 2,
+        "mv": 2,
+        "ap": 34,
+        "vp": 31,
+        "bw": 5,
+        "a_plus": 2,
+        "v_plus": 4,
+        "mp": 16,
+        "max_mp": 16,
+        "spell_mask_hex": "0x00008000",
+        "equip_slots": [
+          0,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 0,
+        "portrait_id": 144,
+        "portrait": "bmoen",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 42,
+        "squad": {
+          "name": "Blut-Mönche",
+          "ap": 31,
+          "vp": 25,
+          "bw": 6,
+          "move_type": 0
+        },
+        "rewards": {
+          "unit_xp": 10,
+          "leader_xp": 150,
+          "unit_gold": 15,
+          "leader_gold": 200
+        },
+        "xp": 1017,
+        "xp_threshold": 1900,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 7
+      }
+    ],
+    "members": [
+      {
+        "index": 0,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 1,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 2,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 3,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 4,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 5,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 6,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 7,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 8,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 9,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 10,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 11,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 12,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 13,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 14,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 15,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 16,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 17,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 18,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 19,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 20,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 21,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 22,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 23,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 24,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 25,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 26,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 27,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 28,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 29,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      }
+    ],
+    "gfx_ids": [
+      26,
+      39,
+      42
+    ]
+  },
+  "7": {
+    "file": "ENL16_7.DAT",
+    "size": 1146,
+    "leaders": [
+      {
+        "slot": 0,
+        "tag": "LEAD",
+        "name": "Androndor",
+        "title": "",
+        "initials": "AN",
+        "unit_id": 130,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 2,
+        "mv": 2,
+        "ap": 33,
+        "vp": 27,
+        "bw": 5,
+        "a_plus": 6,
+        "v_plus": 0,
+        "mp": 48,
+        "max_mp": 48,
+        "spell_mask_hex": "0x00300000",
+        "equip_slots": [
+          0,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 0,
+        "portrait_id": 129,
+        "portrait": "andrond",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 32,
+        "squad": {
+          "name": "Brennende Steine",
+          "ap": 25,
+          "vp": 28,
+          "bw": 5,
+          "move_type": 7
+        },
+        "rewards": {
+          "unit_xp": 20,
+          "leader_xp": 150,
+          "unit_gold": 30,
+          "leader_gold": 400
+        },
+        "xp": 1500,
+        "xp_threshold": 4800,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 8
+      },
+      {
+        "slot": 1,
+        "tag": "LEAD",
+        "name": "Nurdog",
+        "title": "",
+        "initials": "NU",
+        "unit_id": 140,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 0,
+        "mv": 0,
+        "ap": 29,
+        "vp": 30,
+        "bw": 6,
+        "a_plus": 3,
+        "v_plus": 4,
+        "mp": 0,
+        "max_mp": 0,
+        "spell_mask_hex": "0x00000300",
+        "equip_slots": [
+          30,
+          32,
+          0
+        ],
+        "equip_ap_bonus": 2,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 0,
+        "portrait_id": 141,
+        "portrait": "nurdog",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 39,
+        "squad": {
+          "name": "Jagd-Tronks",
+          "ap": 27,
+          "vp": 25,
+          "bw": 6,
+          "move_type": 0
+        },
+        "rewards": {
+          "unit_xp": 5,
+          "leader_xp": 75,
+          "unit_gold": 5,
+          "leader_gold": 200
+        },
+        "xp": 337,
+        "xp_threshold": 1600,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 8
+      },
+      {
+        "slot": 2,
+        "tag": "LEAD",
+        "name": "Todes-Mönch",
+        "title": "\"",
+        "initials": "TM",
+        "unit_id": 150,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 2,
+        "mv": 1,
+        "ap": 34,
+        "vp": 30,
+        "bw": 4,
+        "a_plus": 3,
+        "v_plus": 3,
+        "mp": 12,
+        "max_mp": 12,
+        "spell_mask_hex": "0x00000002",
+        "equip_slots": [
+          0,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 30,
+        "portrait_id": 145,
+        "portrait": "tmoen",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 43,
+        "squad": {
+          "name": "Todes-Mönche",
+          "ap": 31,
+          "vp": 24,
+          "bw": 5,
+          "move_type": 0
+        },
+        "rewards": {
+          "unit_xp": 10,
+          "leader_xp": 150,
+          "unit_gold": 15,
+          "leader_gold": 200
+        },
+        "xp": 911,
+        "xp_threshold": 2100,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 7
+      }
+    ],
+    "members": [
+      {
+        "index": 0,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 1,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 2,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 3,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 4,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 5,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 6,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 7,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 8,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 9,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 10,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 11,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 12,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 13,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 14,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 15,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 16,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 17,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 18,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 19,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 20,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 21,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 22,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 23,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 24,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 25,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 26,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 27,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 28,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 29,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      }
+    ],
+    "gfx_ids": [
+      32,
+      39,
+      43
+    ]
+  },
+  "8": {
+    "file": "ENL16_8.DAT",
+    "size": 1146,
+    "leaders": [
+      {
+        "slot": 0,
+        "tag": "LEAD",
+        "name": "Greffon",
+        "title": "",
+        "initials": "GR",
+        "unit_id": 130,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 1,
+        "mv": 1,
+        "ap": 32,
+        "vp": 32,
+        "bw": 8,
+        "a_plus": 3,
+        "v_plus": 1,
+        "mp": 16,
+        "max_mp": 16,
+        "spell_mask_hex": "0x00003000",
+        "equip_slots": [
+          0,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 5,
+        "portrait_id": 138,
+        "portrait": "greffon",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 38,
+        "squad": {
+          "name": "Greffons",
+          "ap": 29,
+          "vp": 27,
+          "bw": 8,
+          "move_type": 5
+        },
+        "rewards": {
+          "unit_xp": 8,
+          "leader_xp": 100,
+          "unit_gold": 10,
+          "leader_gold": 300
+        },
+        "xp": 595,
+        "xp_threshold": 1800,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 7
+      },
+      {
+        "slot": 1,
+        "tag": "LEAD",
+        "name": "Höhlendrache",
+        "title": "",
+        "initials": "HD",
+        "unit_id": 140,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 1,
+        "mv": 0,
+        "ap": 33,
+        "vp": 29,
+        "bw": 7,
+        "a_plus": 2,
+        "v_plus": 1,
+        "mp": 16,
+        "max_mp": 16,
+        "spell_mask_hex": "0x00000200",
+        "equip_slots": [
+          0,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 5,
+        "portrait_id": 131,
+        "portrait": "hdrache",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 34,
+        "squad": {
+          "name": "Höhlendrachen",
+          "ap": 29,
+          "vp": 29,
+          "bw": 7,
+          "move_type": 5
+        },
+        "rewards": {
+          "unit_xp": 15,
+          "leader_xp": 100,
+          "unit_gold": 25,
+          "leader_gold": 300
+        },
+        "xp": 495,
+        "xp_threshold": 970,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 7
+      },
+      {
+        "slot": 2,
+        "tag": "LEAD",
+        "name": "Höllen-Mönch",
+        "title": "",
+        "initials": "HM",
+        "unit_id": 150,
+        "faction": 2,
+        "tactic": 2,
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "rank": 3,
+        "bb_or_ai": 2,
+        "mv": 2,
+        "ap": 33,
+        "vp": 25,
+        "bw": 4,
+        "a_plus": 7,
+        "v_plus": 5,
+        "mp": 32,
+        "max_mp": 32,
+        "spell_mask_hex": "0x00000200",
+        "equip_slots": [
+          0,
+          0,
+          0
+        ],
+        "equip_ap_bonus": 0,
+        "equip_vp_bonus": 0,
+        "leader_move_type": 0,
+        "portrait_id": 146,
+        "portrait": "hmoen",
+        "info_text": 83,
+        "death_text": 83,
+        "combat_archetype": 41,
+        "squad": {
+          "name": "Höllen-Mönche",
+          "ap": 27,
+          "vp": 27,
+          "bw": 5,
+          "move_type": 0
+        },
+        "rewards": {
+          "unit_xp": 10,
+          "leader_xp": 150,
+          "unit_gold": 15,
+          "leader_gold": 200
+        },
+        "xp": 777,
+        "xp_threshold": 2450,
+        "recruit_types": [
+          0,
+          0,
+          0
+        ],
+        "next_classes": [
+          0,
+          0,
+          0
+        ],
+        "squad_count": 7
+      }
+    ],
+    "members": [
+      {
+        "index": 0,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 1,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 2,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 3,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 4,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 5,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 6,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 7,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 8,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 130
+      },
+      {
+        "index": 9,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 10,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 11,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 12,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 13,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 14,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 15,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 16,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 17,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 18,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 140
+      },
+      {
+        "index": 19,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 20,
+        "tag": "LEAD",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      },
+      {
+        "index": 21,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 22,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 23,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 24,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 25,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 26,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 27,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 28,
+        "tag": "UNIT",
+        "le": 9,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 150
+      },
+      {
+        "index": 29,
+        "tag": "",
+        "le": 0,
+        "acted": 0,
+        "flags": 0,
+        "owner_id": 0
+      }
+    ],
+    "gfx_ids": [
+      38,
+      34,
+      41
+    ]
+  }
+}

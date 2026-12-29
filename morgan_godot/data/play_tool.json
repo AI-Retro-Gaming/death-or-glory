@@ -1,0 +1,23 @@
+{
+	"name": "play",
+	"title": "Play Death or Glory",
+	"description": "Plays \"Death or Glory: Das Erbe von Morgan\", a turn-based fantasy tactics game, in the game window in front of a person who watches. The first call, without parameters, takes over the game that is running, or begins a new one on the title screen, and returns the rules, the mission, the state of the battle and a question: what are your orders? Every further call answers that question and returns the next one, usually one for each round. The game shows every order at a pace a person can follow. When that takes long, the result says so; then a call without parameters waits on.",
+	"inputSchema": {
+		"type": "object",
+		"properties": {
+			"orders": {"type": "array", "items": {"type": "string"}, "description": "The orders, one text each, as the rules describe them, for example \"attack 21 105\" or \"squad 9 20 14\"."},
+			"end": {"type": "boolean", "description": "true (the default): the round is over after these orders. false: ask again in the same round."},
+			"say": {"type": "string", "description": "One short sentence for the person who watches: what you are up to and why, in the language the rules name."},
+			"reply": {"type": "string", "description": "Your answer when the person in front of the game has said something to you there."},
+			"ask": {"type": "array", "items": {"type": "string"}, "description": "Questions to the game before you decide, for example \"fight 21 105 14 9\", \"danger 9 12 6\", \"way 9 20 14\" or \"calc 300 / 25\"; the answers come at once, and you give your orders then."},
+			"notes": {"type": "string", "description": "What you want to be told again with every question of this battle; it replaces your last notes."},
+			"remember": {"type": "array", "items": {"anyOf": [{"type": "string"}, {"type": "object", "properties": {"text": {"type": "string"}, "mission": {"type": "integer"}}, "required": ["text"]}]}, "description": "Lessons that are kept for later games: what works and what does not, one or two sentences each; with \"mission\" for one that holds in that mission only."},
+			"forget": {"type": "array", "items": {"type": "integer"}, "description": "The numbers of lessons that were wrong or are no longer needed."},
+			"repeat": {"type": "integer", "minimum": 0, "maximum": 5, "description": "So many further rounds in which the same orders are given again without a question, for long marches."},
+			"speed": {"type": "number", "enum": [0.5, 1, 2, 4], "description": "How fast the game shows everything, when the person wants it slower or faster."},
+			"rules": {"type": "boolean", "description": "true: tell me the rules and the mission again."}
+		},
+		"additionalProperties": false
+	},
+	"annotations": {"readOnlyHint": false, "destructiveHint": false, "idempotentHint": false, "openWorldHint": false}
+}

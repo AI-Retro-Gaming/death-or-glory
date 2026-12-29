@@ -1,0 +1,275 @@
+[
+  {
+    "id": 0,
+    "name": "Nichts",
+    "ap_bonus": 0,
+    "vp_bonus": 0,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": null,
+    "boss_drop": null,
+    "reward_mission": null
+  },
+  {
+    "id": 1,
+    "name": "Messer",
+    "ap_bonus": 1,
+    "vp_bonus": 0,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": null,
+    "boss_drop": null,
+    "reward_mission": null
+  },
+  {
+    "id": 2,
+    "name": "Kurzschwert",
+    "ap_bonus": 2,
+    "vp_bonus": 0,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": null,
+    "boss_drop": null,
+    "reward_mission": null
+  },
+  {
+    "id": 3,
+    "name": "Holzschild",
+    "ap_bonus": 0,
+    "vp_bonus": 1,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": null,
+    "boss_drop": null,
+    "reward_mission": 1
+  },
+  {
+    "id": 4,
+    "name": "Blutaxt",
+    "ap_bonus": 4,
+    "vp_bonus": -2,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": null,
+    "boss_drop": null,
+    "reward_mission": null
+  },
+  {
+    "id": 5,
+    "name": "Feuerstab",
+    "ap_bonus": 2,
+    "vp_bonus": 0,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": {
+      "desc": "MP += (rank & 3) if max MP != 0; MV += 1",
+      "mp_per_rank": 1,
+      "mv_bonus": 1
+    },
+    "boss_drop": null,
+    "reward_mission": 3
+  },
+  {
+    "id": 6,
+    "name": "Silberdolch",
+    "ap_bonus": 2,
+    "vp_bonus": 1,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": null,
+    "boss_drop": null,
+    "reward_mission": null
+  },
+  {
+    "id": 7,
+    "name": "Magieschwert",
+    "ap_bonus": 4,
+    "vp_bonus": 2,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": {
+      "desc": "MP += 2*(rank & 3) if MP != 0",
+      "mp_per_rank": 2
+    },
+    "boss_drop": {
+      "mission": 4,
+      "enemy_slot": 0
+    },
+    "reward_mission": 4
+  },
+  {
+    "id": 8,
+    "name": "Nachtschwert",
+    "ap_bonus": 5,
+    "vp_bonus": -2,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": {
+      "desc": "BB += 1; the holder's command radius +1",
+      "bb_bonus": 1,
+      "command_radius_bonus": 1
+    },
+    "boss_drop": {
+      "mission": 5,
+      "enemy_slot": 0
+    },
+    "reward_mission": 5
+  },
+  {
+    "id": 9,
+    "name": "Schädelstab",
+    "ap_bonus": 0,
+    "vp_bonus": -5,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": {
+      "desc": "MP += 2*(rank & 3) if MP != 0",
+      "mp_per_rank": 2
+    },
+    "boss_drop": {
+      "mission": 7,
+      "enemy_slot": 4
+    },
+    "reward_mission": 7
+  },
+  {
+    "id": 10,
+    "name": "Magieharpune",
+    "ap_bonus": 4,
+    "vp_bonus": -2,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": {
+      "desc": "MP = max(MP - 4, 0) if MP != 0",
+      "mp_delta": -4
+    },
+    "boss_drop": {
+      "mission": 8,
+      "enemy_slot": 2
+    },
+    "reward_mission": 8
+  },
+  {
+    "id": 11,
+    "name": "Blitzstab",
+    "ap_bonus": -2,
+    "vp_bonus": -3,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": {
+      "desc": "round start: MP += 1 (capped at max MP)",
+      "round_mp": 1
+    },
+    "boss_drop": {
+      "mission": 10,
+      "enemy_slot": 3
+    },
+    "reward_mission": 10
+  },
+  {
+    "id": 12,
+    "name": "Magierune",
+    "ap_bonus": 0,
+    "vp_bonus": 0,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": {
+      "desc": "MP *= 2 if MP != 0; round start: LE -= 1",
+      "mp_mult": 2,
+      "round_le": -1
+    },
+    "boss_drop": {
+      "mission": 13,
+      "enemy_slot": 1
+    },
+    "reward_mission": 13
+  },
+  {
+    "id": 13,
+    "name": "Höllenstab",
+    "ap_bonus": -4,
+    "vp_bonus": -4,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": {
+      "desc": "round start: MP += 2 (capped at max MP)",
+      "round_mp": 2
+    },
+    "boss_drop": {
+      "mission": 15,
+      "enemy_slot": 0
+    },
+    "reward_mission": 15
+  },
+  {
+    "id": 14,
+    "name": "WEITER",
+    "ap_bonus": 0,
+    "vp_bonus": 0,
+    "raw_tail_words": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "special": null,
+    "boss_drop": null,
+    "reward_mission": null
+  }
+]
