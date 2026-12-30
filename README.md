@@ -2,7 +2,7 @@
 
 A free remake of the 1994 DOS tactical RPG *Death or Glory: Das Erbe von Morgan* (First Byte / Software 2000), made by fans. Rules, missions, enemies and story follow the original down to the details.
 
-**[Play in the browser](https://pub-8f298a83c5c54cf889ff524304f61b83.r2.dev/index.html)** · **[Morgan Studio, the campaign editor](https://pub-8f298a83c5c54cf889ff524304f61b83.r2.dev/studio/index.html)** · **[All 3D models](https://pub-8f298a83c5c54cf889ff524304f61b83.r2.dev/3d/gallery.html)**
+**[Play in the browser](https://pub-8f298a83c5c54cf889ff524304f61b83.r2.dev/index.html)** · **[Download for Windows](#download-for-windows)** · **[Morgan Studio, the campaign editor](https://pub-8f298a83c5c54cf889ff524304f61b83.r2.dev/studio/index.html)** · **[All 3D models](https://pub-8f298a83c5c54cf889ff524304f61b83.r2.dev/3d/gallery.html)**
 
 | "Modern (3D)" | "Original" |
 | :---: | :---: |
@@ -14,9 +14,20 @@ A free remake of the 1994 DOS tactical RPG *Death or Glory: Das Erbe von Morgan*
 - Campaigns of your own with Morgan Studio.
 - Recruited riders and flyers move as such; in 1994 they walked. More saved games, saving to a file and other comforts change nothing about the rules.
 
+## Download for Windows
+
+[**death-or-glory-windows.zip**](https://github.com/AI-Retro-Gaming/death-or-glory/releases/latest/download/death-or-glory-windows.zip) (about 430 MB) holds the whole game for Windows 10 and 11: both looks, music, sounds and voices. It needs no connection to the internet, and nothing is installed.
+
+1. Unpack the archive anywhere.
+2. Start `Death or Glory.exe` in the folder it makes. The program is not signed, so Windows may say that it protected your PC: choose "More info" and then "Run anyway".
+
+`F11` switches full screen on and off. Saved games stay in your user folder, where a newer version finds them. Those of the browser come over as files: save them there, load them here.
+
 ## Play on your ChatGPT plan
 
-In the watch mode a language model can play on the usage included in your ChatGPT plan (Plus, Pro), without an API key. OpenAI allows this only to programs that run on your own computer, not to a page on the internet, so a small helper has to run beside the browser. It needs [Python](https://www.python.org/downloads/) 3.9 or newer and nothing else.
+In the watch mode a language model can play on the usage included in your ChatGPT plan (Plus, Pro), without an API key. OpenAI allows this only to programs that run on your own computer, not to a page on the internet.
+
+The [program for Windows](#download-for-windows) can do it as it is: begin with step 3. On other systems a small helper runs beside the browser. It needs [Python](https://www.python.org/downloads/) 3.9 or newer and nothing else.
 
 1. Download `play-on-your-computer.zip` from the [latest release](https://github.com/AI-Retro-Gaming/death-or-glory/releases/latest) and unpack it. (With the sources at hand: `python tools/play_server.py --open`.)
 2. In the folder it makes, run
@@ -25,11 +36,11 @@ In the watch mode a language model can play on the usage included in your ChatGP
    python play_server.py --open
    ```
 
-   The browser opens the game at `http://127.0.0.1:7780/index.html`. Saved games of the public page are not there: save them as a file and load them.
+   The browser opens the game at `http://127.0.0.1:7780/index.html`. Saved games of the public page are not there: save them as a file and load them. `Ctrl+C` ends the helper.
 3. On the title screen press `L` ("Your model"), choose the service "ChatGPT plan" and then "Continue with ChatGPT". You sign in on OpenAI's own page.
 4. Choose a model and let it play.
 
-The permission stays in a file on your computer that only you can read; the game itself never sees it. "Sign out" in the same window withdraws it. `Ctrl+C` ends the helper.
+The permission stays in a file on your computer that only you can read; the game itself never sees it. "Sign out" in the same window withdraws it.
 
 The same window takes a key for OpenAI, Anthropic, Google and other services, or the address of a model that runs on your computer.
 
@@ -50,7 +61,7 @@ Other programs use HTTP: `http://127.0.0.1:7780/api/schema` describes every call
 | [morgan_godot/](morgan_godot/) | The game, in Godot 4.7.2: the rules, all 17 maps, the screens, the computer player |
 | [morgan_3d/](morgan_3d/) | The 3D view of the battles for the web version, in JavaScript with three.js |
 | [morgan_editor/](morgan_editor/) | *Morgan Studio*, a Flutter editor for own campaigns, for the desktop and the browser ([README](morgan_editor/README.md)) |
-| [tools/](tools/) | The web build, the local server, the server for assistant programs |
+| [tools/](tools/) | The web build, the program for Windows, the local server, the server for assistant programs |
 
 ## Run it from the sources
 
@@ -70,6 +81,13 @@ python tools/play_server.py --open
 ```
 
 `--studio` adds Morgan Studio (needs [Flutter](https://flutter.dev/)). On its own it starts with `flutter run -d windows` (or `macos`, `linux`) in `morgan_editor/`.
+
+The program for Windows, on Windows, from that web version:
+
+```
+python -m pip install -r tools/windows_requirements.txt
+python tools/build_windows.py
+```
 
 ### The 3D models
 

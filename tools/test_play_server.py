@@ -92,8 +92,16 @@ class PlayServerTest(unittest.TestCase):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         (Path(folder.name) / "index.html").write_bytes(PAGE)
-        status, _, body = self.get(self.connect(folder.name), "/")
+        (Path(folder.name) / "app.js").write_bytes(b"")
+        connection = self.connect(folder.name)
+        status, _, body = self.get(connection, "/")
         self.assertEqual((status, body), (200, PAGE))
+        self.assertEqual(self.get(connection, "/app.js")[1]["Content-Type"], "text/javascript")
+
+    def test_a_port_is_never_shared(self):
+        first = self.serve(play_server.open_server(0, "http://127.0.0.1"))
+        with self.assertRaises(OSError):
+            play_server.open_server(first.server_address[1], "http://127.0.0.1")
 
 
 if __name__ == "__main__":

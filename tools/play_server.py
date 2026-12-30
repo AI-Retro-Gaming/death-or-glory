@@ -19,6 +19,7 @@ import html
 import http.client
 import itertools
 import json
+import os
 import queue
 import urllib.parse
 import webbrowser
@@ -31,6 +32,9 @@ from chatgpt_plan import Plan, Refused
 HOST = "127.0.0.1"
 PUBLIC = "https://pub-8f298a83c5c54cf889ff524304f61b83.r2.dev"
 BUILD = Path(__file__).resolve().parent.parent / "build" / "web"
+# What Windows believes about these endings can be anything; a browser runs no script that is called a text.
+TYPES = {".js": "text/javascript", ".mjs": "text/javascript", ".wasm": "application/wasm", ".json": "application/json", ".css": "text/css",
+         ".html": "text/html", ".svg": "image/svg+xml", ".webp": "image/webp", ".ogg": "audio/ogg", ".wav": "audio/wav"}
 # So long a page waits for the next request before it asks again, and a program for its answer; seconds.
 NEXT_WAIT = 20
 ANSWER_WAIT = 960
@@ -119,6 +123,7 @@ class Remote:
 
 class Handler(SimpleHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
+    extensions_map = {**SimpleHTTPRequestHandler.extensions_map, **TYPES}
 
     def __init__(self, *args, exchange, plan, site, **kwargs):
         self._exchange = exchange
@@ -273,12 +278,19 @@ class Handler(SimpleHTTPRequestHandler):
 
 class Server(ThreadingHTTPServer):
     daemon_threads = True
+    # Elsewhere this only frees the port of a server that has just ended; on Windows two could share it.
+    allow_reuse_address = os.name != "nt"
     # Of the page after the sign-in: the one of the game that has begun it.
     language = "en"
 
 
 def is_address(site):
     return site.startswith(("http://", "https://"))
+
+
+def open_server(port, site):
+    """The server of the game in a folder or at an address; OSError when something else has the port."""
+    return Server((HOST, port), partial(Handler, exchange=Exchange(), plan=Plan(), site=site))
 
 
 def main():
@@ -289,8 +301,10 @@ def main():
     options = parser.parse_args()
     if not is_address(options.site) and not (Path(options.site) / "index.html").exists():
         parser.error(f"{options.site} holds no web version; tools/build_web.py makes it")
-    handler = partial(Handler, exchange=Exchange(), plan=Plan(), site=options.site)
-    server = Server((HOST, options.port), handler)
+    try:
+        server = open_server(options.port, options.site)
+    except OSError as error:
+        parser.error(f"port {options.port} cannot be used ({error}); is the game running already?")
     home = f"http://{HOST}:{options.port}"
     print(f"The game: {home}/index.html (from {options.site})\nFor a program that plays: {home}/index.html?agent, its API {home}/api/schema\nCtrl+C ends it.", flush=True)
     if options.open:

@@ -57,8 +57,8 @@
     "enough": 0.45,
     "spell_cost": 0.175,
     "tired": 2.8,
-    "step_unit": 2.142,
-    "step_leader": 1.65,
+    "step_unit": 10.71,
+    "step_leader": 8.25,
     "escort": 5.1,
     "part": 0.9,
     "quality": 1.272,
@@ -80,8 +80,8 @@
     "enough": 3,
     "spell_cost": 1.05,
     "tired": 18,
-    "step_unit": 1.6,
-    "step_leader": 4.95,
+    "step_unit": 8,
+    "step_leader": 24.75,
     "part": 5.1,
     "alone": 0.21,
     "quality": 1.0212,
@@ -108,7 +108,9 @@
     "modest": 9,
     "onward": 0,
     "last_blow": 0,
-    "shielded": 9
+    "shielded": 9,
+    "step_unit": 4,
+    "step_leader": 5.5
    }
   ],
   "2": [
