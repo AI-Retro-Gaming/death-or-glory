@@ -96,6 +96,7 @@ func _init() -> void:
 	_test_waves()
 	_test_waiting()
 	_test_leaderless()
+	_test_following()
 	_test_harmless()
 	_test_wall()
 	_test_last_blow()
@@ -1110,6 +1111,19 @@ func _test_leaderless() -> void:
 	chk(worth.is_harmless(man), "... then he counts as harmless")
 	chk(worth.harm(man, 9, 4.0) > 0.4 * worth.of(man), "... wounds of one without a leader stay for good")
 	chk(Plan.new(Temper.new(), scout).obstacle(raven) == man, "... and where he closes a passage he is in the way")
+
+
+## The death of an enemy leader counts the more the more men stand still then, as much as a mission wants.
+func _test_following() -> void:
+	var eng := _cave()
+	var foe := _foe(eng)
+	var scout := Scout.new(eng)
+	var worth := func(following: float) -> float: return Worth.new(Temper.new({"following": following}), scout).of(foe)
+	var alone: float = worth.call(0.0)
+	var men := [0, 1].map(func(which: int) -> Dictionary: return _man_of(eng, foe, which))
+	chk(is_equal_approx(worth.call(0.5) - alone, Temper.new().unit) and worth.call(0.0) == alone, "following: with two men a leader is worth more by a share of each, as much as a mission wants")
+	men[0]["le"] = 0
+	chk(is_equal_approx(worth.call(0.5) - alone, 0.5 * Temper.new().unit), "... only of those who live")
 
 
 ## Men whose leader has fallen are left alone where there is something better to do, all the more when they keep others off.

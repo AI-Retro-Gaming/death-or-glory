@@ -83,9 +83,10 @@ func of(f: Dictionary) -> float:
 
 
 func _of_foe_leader(foe: Dictionary) -> float:
+	var men := _temper.following * _temper.unit * _scout.men_of(foe).size() if _temper.following > 0.0 else 0.0
 	if _scout.is_wanted(foe):
-		return 1.6 * _temper.foe_leader
-	return -RISEN * _temper.foe_leader if _scout.rises_again(foe) else _temper.foe_leader
+		return 1.6 * _temper.foe_leader + men
+	return -RISEN * _temper.foe_leader if _scout.rises_again(foe) else _temper.foe_leader + men
 
 
 func is_spared(f: Dictionary) -> bool:

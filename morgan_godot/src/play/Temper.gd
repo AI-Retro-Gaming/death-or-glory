@@ -5,6 +5,9 @@ extends RefCounted
 ## Worth of the figures: what their death counts.
 var unit := 9.0
 var foe_leader := 32.0
+## How much each of his men adds to what the death of an enemy leader counts, as a share of a man's worth: they stand still
+## when he falls.
+var following := 0.0
 var leader := 80.0
 ## A leader whose death is the defeat.
 var precious := 130.0
