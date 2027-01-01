@@ -100,6 +100,7 @@ func _init() -> void:
 	_test_harmless()
 	_test_wall()
 	_test_last_blow()
+	_test_joint_blow()
 	_test_left_to_the_pupil()
 	_test_spared_by_a_spell()
 	_test_odds()
@@ -133,6 +134,7 @@ func _init() -> void:
 	_test_stuck_behind_his_men()
 	_test_gangway()
 	_test_allies()
+	_test_ally_in_a_fight()
 	_test_lava()
 	_test_foresight()
 	_test_dash()
@@ -865,6 +867,30 @@ func _test_allies() -> void:
 	chk(patience[0] == 1.0 and patience[1] < 0.5, "an ally in need: the time gets short: %s" % [patience])
 
 
+## The mission wants all enemies dead, and an ally whose death is the defeat fights one of them alone: nobody looks on any
+## longer than he has others to fight.
+func _test_ally_in_a_fight() -> void:
+	var patience: Array = []
+	for others: int in [1, 0]:
+		var eng := DogEngine.new()
+		Fixture.start(eng, 3)
+		var rangor := _hero(eng, "Rangor")
+		for f: Dictionary in _foes(eng):
+			if str(f["name"]) != "Ghorlan":
+				f["le"] = 9 if f == rangor and others > 0 else 0
+		var keulosso := _hero(eng, "Keulosso")
+		keulosso["le"] = 5
+		for man in keulosso["unit_ids"]:
+			eng.state.get_entity(man)["le"] = 0
+		_put(eng, {"Keulosso": Vector2i(31, 20), "Ghorlan": Vector2i(31, 21)})
+		eng.state.fog_mask.fill(0)
+		var scout := Scout.new(eng)
+		for look: Callable in scout.survey():
+			look.call()
+		patience.append(Worth.new(Temper.new(), scout).patience())
+	chk(patience[0] == 1.0 and patience[1] < 0.5, "he is helped as soon as nobody else is left: %s" % [patience])
+
+
 ## Lava rises behind the player: he sees how long his way stays open and is in a hurry.
 ## Who takes a longer way for it goes round a slow enemy he does not have to fight, but not round one as fast as himself.
 func _test_detour() -> void:
@@ -1210,6 +1236,27 @@ func _test_last_blow() -> void:
 	foe["le"] = 9
 	var weak := _surveyed(eng)
 	chk(not _strikes(Temper.new(), weak, Worth.new(Temper.new(), weak)).best_fight(man, {Scout.idx_of(man): 0}).is_empty(), "... nor when Raven is too weak for that")
+
+
+## Two who can fell an enemy leader together strike him, although he would be too strong for each of them.
+func _test_joint_blow() -> void:
+	var eng := _cave()
+	var foe := _foe(eng)
+	var raven := _hero(eng, "Raven")
+	var berettar := _hero(eng, "Berettar")
+	_put(eng, {"Raven": Vector2i(16, 37), "Berettar": Vector2i(18, 37)})
+	eng.state.fog_mask.fill(0)
+	foe.merge({"le": 7, "ap": 17, "vp": 14, "x": 17, "y": 37}, true)
+	for hero: Dictionary in [raven, berettar]:
+		hero.merge({"ap": 18, "vp": 15, "le": 9}, true)
+	var scores: Array = [[1.0, 0], [0.0, 0], [1.0, 1], [0.0, 1]].map(func(case: Array) -> float:
+		berettar["acted"] = case[1]
+		eng.state.rebuild_occupancy()
+		var temper := Temper.new({"joint": case[0]})
+		var now := _surveyed(eng)
+		return _strikes(temper, now, Worth.new(temper, now)).best_fight(raven, {Scout.idx_of(raven): 0})["score"])
+	chk(scores[0] > Temper.new().enough and scores[1] < 0.0, "joint blow: what nobody dares alone they dare together: %s" % [scores])
+	chk(scores[2] == scores[3], "... but not when the other one has acted")
 
 
 ## Whoever has nothing left to learn leaves the last blow to one who has, as long as that one can strike it himself.

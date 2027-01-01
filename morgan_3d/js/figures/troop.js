@@ -185,7 +185,10 @@ export class Troop {
       own.tint = [r + more * luck(1), g + more * luck(2), b + more * luck(3)];
     }
     const outfit = this.#outfits[Math.floor(luck(4) * this.#outfits.length)];
-    const man = new Man(new Body(this.#crowd, outfit, own), this.#posts, { mover: this.mover, luck });
+    const body = new Body(this.#crowd, outfit, own);
+    // neither the man beside him nor the one behind him stands as he does
+    const turn = this.id + number + Math.floor(number / 3);
+    const man = new Man(body, this.#posts, { mover: this.mover, luck, turn });
     return Object.assign(man, { isLeader: this.isLeader, isHero: this.isLeader && this.side !== 'enemy' });
   }
 

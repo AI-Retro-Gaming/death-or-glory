@@ -1,3 +1,4 @@
+import { exchange, inTime, isBusy, painOf, reachOf } from './exchange.js';
 import { middle } from './posts.js';
 
 /**
@@ -9,25 +10,27 @@ const TAU = Math.PI * 2;
 const HASTE = 8.6;
 /** Seconds between two blows of a man, and of one who fights against many. */
 const PACE = 0.8;
-const REACH = 1.12;
+/** From one ring to the other and between two who fight alone, metres: as far as their weapons reach, if there is room. */
+const REACH = [1.3, 1.9];
+const DUEL = [1.6, 2.4];
 const SHOT_RATE = 1.35;
 /** Seconds of the beginning of a blow that are skipped. */
 const LEAD = 0.05;
 
+/** How many blows are answered, and how many of these warded off; the others are felt. */
+const ANSWERED = 0.8;
+const WARDED = 0.62;
 /** A spell strikes so many of a squad at once. */
 const RAYS = 3;
-/** So long at least a movement is seen before the next one begins, and so long after its blow has landed, seconds. */
-const SEEN = 0.45;
-const FOLLOWS = 0.38;
 
-/** In the middle of something: a blow that breaks off before it lands looks like a twitch. */
-const isBusy = ({ acting }) => !!acting && acting.time + acting.from < Math.max(SEEN, acting.move.at + FOLLOWS);
 const wrap = (angle) => angle - Math.round(angle / TAU) * TAU;
 const any = (list) => list[Math.floor(Math.random() * list.length)];
 const towards = (a, b) => Math.atan2(b.x - a.x, b.z - a.z);
 const hurry = (man, way, look = null) => {
   if (!man.held) Object.assign(man, { way: way.map(({ x, z, y = null }) => ({ x, z, y })), haste: HASTE, look });
 };
+
+const reach = (men, [least, most]) => Math.min(most, Math.max(least, ...men.map(reachOf)));
 
 const isBeside = ({ cell: [x, y] }, { cell: [u, v] }) => Math.max(Math.abs(x - u), Math.abs(y - v)) === 1;
 
@@ -49,7 +52,7 @@ export class Melee {
    * @param {object} parts
    * @param {import('./posts.js').Posts} parts.posts
    * @param {import('../play/clock.js').Clock} parts.clock
-   * @param {object} parts.effects clash(man, foe, delay), shot(man, foe, delay, move), fall(man, delay, by), lost(troop, number)
+   * @param {object} parts.effects clash(man, foe, delay, exchange), shot(man, foe, delay, move), fall(man, delay, by), lost(troop, number)
    */
   constructor({ posts, clock, effects }) {
     this.posts = posts;
@@ -97,20 +100,20 @@ export class Melee {
     if (site?.kind === 'wall') return this.#stormWall(attackers, defenders, site, from);
     const at = (r) => ({ x: centre.x + Math.sin(from) * r, z: centre.z + Math.cos(from) * r });
     if (men.length === 1 && foes.length === 1) {
-      this.#send(men[0], [at(0.85 + wide)], from + Math.PI);
+      this.#send(men[0], [at(reach([...men, ...foes], DUEL) - 0.5 + wide)], from + Math.PI);
       this.#send(foes[0], [at(-0.5)], from);
     } else if (men.length === 1) {
       // one against many: he breaks in and they close round him
       const middleOfAll = at(0.9);
       this.#send(men[0], [middleOfAll], from + Math.PI);
-      this.#ring(foes, middleOfAll, (foes.length > 6 ? 1.62 : 1.38) + wide, from + Math.PI, 'in');
+      this.#ring(foes, middleOfAll, (foes.length > 6 ? 1.9 : 1.7) + wide, from + Math.PI, 'in');
     } else if (foes.length === 1) {
       this.#send(foes[0], [centre], from);
-      this.#ring(men, centre, (men.length > 6 ? 1.62 : 1.32) + wide, from, 'in');
+      this.#ring(men, centre, (men.length > 6 ? 1.9 : 1.65) + wide, from, 'in');
     } else {
       const inner = Math.max(0.5, (foes.length * 0.74) / TAU);
       this.#ring(foes, centre, inner, from, 'out');
-      this.#ring(men, centre, inner + REACH + wide, from, 'in');
+      this.#ring(men, centre, inner + reach(men, REACH) + wide, from, 'in');
     }
   }
 
@@ -249,14 +252,16 @@ export class Melee {
   #strike(man, foe, late = 0, rate = 1.15 + Math.random() * 0.2) {
     if (!foe || man.isDead || man.held || isBusy(man)) return;
     man.look = towards(man, foe);
-    const move = any(man.moves.strike);
-    const lands = late + (move.at - LEAD) / rate;
-    man.act(move, { late: late * rate, from: LEAD, rate });
-    if (man.body.casts) this.effects.shot(man, foe, lands, move);
-    else this.effects.clash(man, foe, lands);
-    if (foe.isDead || foe.held || isBusy(foe) || Math.random() > 0.8) return;
-    const answer = Math.random() < 0.62 ? any(foe.moves.parry) : any(foe.moves.hit);
-    foe.act(answer, { late: Math.max(0, lands - 0.16) * 1.25, from: 0.05, rate: 1.25 });
+    const answers = !foe.isDead && !foe.held && !isBusy(foe) && Math.random() < ANSWERED;
+    const { blow, ward } = exchange(man, foe, answers && Math.random() < WARDED);
+    const lands = late + (blow.at - LEAD) / rate;
+    man.act(blow, { ...inTime(blow, lands, { rate, lead: LEAD }), foe });
+    if (man.body.casts) this.effects.shot(man, foe, lands, blow);
+    else this.effects.clash(man, foe, lands, { blow, ward });
+    if (!answers) return;
+    const answer = ward ?? painOf(foe, blow);
+    foe.act(answer, inTime(answer, lands, { rate, lead: LEAD }));
+    if (ward) foe.look = towards(foe, man);
   }
 
   /** One of them falls, and somebody has just hit him. */
@@ -270,7 +275,7 @@ export class Melee {
     if (!killer || others.isLeader || isBusy(killer)) return;
     const move = any(killer.moves.strike);
     killer.look = towards(killer, victim);
-    killer.act(move, { from: Math.max(0.05, move.at - 0.22), rate: 1.4 });
+    killer.act(move, { ...inTime(move, 0.16, { rate: 1.4, lead: LEAD }), foe: victim });
   }
 
   /** It is over: whoever was missed falls now, the others go back. */

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { mannerOf, movesOf, shotOf, sideArmsOf } from '../js/figures/manners.js';
+import { isAxeWork, mannerOf, movesOf, shotOf, sideArmsOf } from '../js/figures/manners.js';
 
 const { figures, looks } = JSON.parse(readFileSync(new URL('../data/looks.json', import.meta.url)));
 const manner = (name) => mannerOf(looks[name], figures[looks[name].figure]);
@@ -23,6 +23,20 @@ test('an edge on a long shaft is swung, and whoever talks stands the shaft besid
   for (const name of ['ol0', 'ol18']) assert.equal(clip(name, 'talk'), 'talk_armed', name);
 });
 
+test('a gun strikes, wards and waits like an axe, and only then', () => {
+  const clips = new Proxy({}, { get: () => ({ duration: 1, loop: true }) });
+  for (const name of ['aim', 'tube']) {
+    const moves = movesOf(name, clips);
+    for (const role of ['ready', 'strike', 'parry', 'hit'])
+      assert.ok(
+        moves[role].every(({ clip }) => isAxeWork(clip)),
+        `${name} ${role}`,
+      );
+    for (const role of ['stand', 'run', 'shoot'])
+      assert.ok(!moves[role].some(({ clip }) => isAxeWork(clip)), `${name} ${role}`);
+  }
+});
+
 test('nobody talks from behind a shield, and it stays on the arm in a spell', () => {
   const clips = new Proxy({}, { get: () => ({ duration: 1, loop: true }) });
   const clip = (name, role) => movesOf(manner(name), clips)[role][0].clip;
@@ -41,10 +55,13 @@ test('whoever a storm throws on the ground gets up again, and nobody who is dead
 });
 
 test('whoever wears a robe falls on his back', () => {
-  const clips = new Proxy({}, { get: () => ({ duration: 1, loop: true }) });
-  const falls = (isRobed) => movesOf('sword', clips, null, isRobed).death.map(({ clip }) => clip);
-  assert.deepEqual(falls(false), ['fall_back', 'fall_face']);
-  assert.deepEqual(falls(true), ['fall_back']);
+  const lies = (clip) => (clip.startsWith('die_h') ? 'face' : 'back');
+  const clips = new Proxy({}, { get: (_, clip) => ({ duration: 1, loop: true, lies: lies(clip) }) });
+  const falls = (manner, isRobed) => movesOf(manner, clips, null, isRobed).death.map(({ clip }) => clip);
+  for (const name of ['sword', 'axe', 'mage']) {
+    const [all, robed] = [false, true].map((isRobed) => falls(name, isRobed));
+    assert.deepEqual(all.filter((clip) => !robed.includes(clip)), ['die_high', 'die_high_b'], name); // prettier-ignore
+  }
 });
 
 test('whoever knows magic fights with it, and nobody else', () => {
@@ -66,8 +83,9 @@ test('whoever knows magic fights with it, and nobody else', () => {
 test('an archer has a knife for whoever comes near, and an arrow for the others', () => {
   const clips = new Proxy({}, { get: () => ({ duration: 1, loop: true }) });
   const [knife, arrow] = sideArmsOf(manner('oa1'));
-  const { ready, strike, shoot, stand } = movesOf(manner('oa1'), clips);
-  for (const { clip } of [...ready, ...strike]) assert.ok(knife.drawn.includes(clip), clip);
+  const { ready, strike, parry, shoot, stand } = movesOf(manner('oa1'), clips);
+  for (const { clip } of [...ready, ...strike, ...parry]) assert.ok(knife.drawn.includes(clip), clip);
+  for (const { clip } of parry) assert.ok(clip.startsWith('bow_'), 'he wards with the knife, not with the bow');
   for (const { clip } of [...shoot, ...stand]) assert.ok(!knife.drawn.includes(clip), clip);
   assert.equal(arrow.joint, 'arrow');
   assert.deepEqual(sideArmsOf(manner('ol0')), []);

@@ -8,7 +8,7 @@ const STEP = 0.05;
 const move = (at) => ({ at, duration: at + 0.6 });
 
 class Man {
-  body = { height: 1.8 };
+  body = { height: 1.8, size: 1 };
   moves = { strike: [move(0.4)], parry: [move(0.2)], hit: [move(0.1)], shoot: [move(0.5)] };
   way = [];
   isDead = false;
@@ -110,7 +110,7 @@ test('as many fall as the game says, and a number says so once for each side', a
   assert.deepEqual([attackers.alive.length, defenders.alive.length], [7, 4]);
   assert.deepEqual(seen.numbers.sort(), [['attackers', 2], ['defenders', 5]]); // prettier-ignore
   assert.equal(seen.cries, 7);
-  assert.ok(seen.clashes > 10);
+  assert.ok(seen.clashes > 6, `${seen.clashes} blows`);
   assert.ok(seen.seconds < 6, `${seen.seconds} s`);
 });
 
@@ -156,7 +156,7 @@ test('whoever wounds a magician beside him has run up to him, and the magician g
   const seen = await fight(mage, squad, { attacker: 3, defender: 4 }, () => {
     for (const man of squad.alive) nearest = Math.min(nearest, Math.hypot(man.x - middle(5), man.z - middle(6)));
   });
-  assert.ok(nearest < 1.7, `${nearest} m`);
+  assert.ok(nearest < 2, `${nearest} m`);
   assert.ok(seen.clashes > 0 && seen.shots > 3);
   assert.deepEqual(seen.numbers, [['defenders', 4], ['attackers', 3]]); // prettier-ignore
   assert.ok(mage.isHome && squad.isHome);

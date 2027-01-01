@@ -131,7 +131,7 @@ export class Bursts {
     for (let i = 0; i < count; i++) this.chips(x, y, z, t, 1, power, i % 3 ? wood : cloth);
   }
   /** Fragments of something that breaks. */
-  chips(x, y, z, t, count, power, color) {
+  chips(x, y, z, t, count, power, color, size = 1) {
     for (let i = 0; i < count; i++) {
       const angle = rand(6.283),
         v = (1 + rand(3.5)) * power;
@@ -142,8 +142,8 @@ export class Bursts {
         z,
         t,
         0.65 + rand(0.46),
-        0.044 + rand(0.075),
-        0.032,
+        (0.044 + rand(0.075)) * size,
+        0.032 * size,
         color,
         1,
         0,

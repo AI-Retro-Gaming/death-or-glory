@@ -18,7 +18,9 @@ const tip = new THREE.Vector3();
 const [x, y, z] = [new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3()];
 const turn = new THREE.Matrix4();
 
-/** What hangs in the right hand and is only seen in some movements. */
+/** The joint of what hangs in the right hand and is only seen in some movements. */
+export const SIDE_ARM = 'sideArm';
+
 class SideArm {
   #hand;
   #clips;
@@ -89,9 +91,9 @@ class Arrow {
  */
 export function extrasOf(root, held) {
   const [hand, bow] = ['hand_socket_r', 'hand_socket_l'].map((name) => root.getObjectByName(name));
-  const sideArm = held.find(({ joint }) => joint === 'sideArm');
+  const sideArm = held.find(({ joint }) => joint === SIDE_ARM);
   const extras = {};
-  if (hand && sideArm) extras.sideArm = new SideArm(hand, sideArm.drawn);
+  if (hand && sideArm) extras[SIDE_ARM] = new SideArm(hand, sideArm.drawn);
   if (hand && bow && held.some(({ joint }) => joint === 'arrow')) {
     extras.string = new Bowstring(bow, hand);
     extras.arrow = new Arrow(bow, hand, extras.string);

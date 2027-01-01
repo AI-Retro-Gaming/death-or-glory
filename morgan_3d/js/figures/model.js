@@ -1,12 +1,15 @@
 import * as THREE from 'three';
+import { bandsOf } from './bands.js';
 import { Cape } from './cape.js';
 import { Copies } from './copies.js';
-import { extrasOf, slackOf } from './extras.js';
+import { SIDE_ARM, extrasOf, slackOf } from './extras.js';
 import { Fit } from './fit.js';
 import { Ground, isRobed } from './ground.js';
+import { placesOn, reachOf, wholeOf } from './held.js';
 import { Parts } from './parts.js';
 import { Poses } from './poses.js';
 import { Sleeve } from './sleeve.js';
+import { STRAP, backOf, strapTo } from './strap.js';
 import { VEIL, cloth, points, pose } from './shaders.js';
 
 /** Numbers per copy, see shaders.js. */
@@ -15,14 +18,7 @@ const WIDTHS = { iPlace: 4, iPose: 4, iWear: 4 };
 const ORDER = { veil: 500, figure: 501 };
 /** Layer of what the water mirrors. */
 const MIRRORED = 1;
-/** Turns a shield from the bent arm to the hanging one: upright, its front away from the body. */
-const ASIDE = new THREE.Matrix4().set(0, 0, 1, 0.045, -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 1);
-
-/** How far a thing reaches beyond the hand that holds it, metres. */
-function reachOf(shape) {
-  shape?.computeBoundingBox();
-  return shape?.boundingBox.max.y ?? 0;
-}
+const LEATHER = { name: 'leather', color: 0x4a2f1c, roughness: 0.8 };
 
 /** Points in metres, as they lie in the file: it stores them packed, every shape with its own scale, and may turn them. */
 export function metres(geometry, matrix) {
@@ -85,9 +81,9 @@ export class Model {
   /**
    * @param {object} parts
    * @param {import('three/addons/loaders/GLTFLoader.js').GLTF} parts.file the figure
-   * @param {{ file: object, hand: 'r' | 'l', aside?: boolean, isFlat?: boolean, joint?: string, drawn?: string[] }[]}
-   *   parts.held weapons, shield; aside: the arm hangs down and carries the shield at the side; joint: it does not hang
-   *   on the hand but on one of extras.js; drawn: the movements in which a side arm is seen
+   * @param {{ file: object, hand: 'r' | 'l', isFlat?: boolean, joint?: string, drawn?: string[] }[]} parts.held
+   *   weapons, shield; joint: it does not hang on the hand but on the forearm (strap.js) or on one of extras.js;
+   *   drawn: the movements in which a side arm is seen
    * @param {Map<string, THREE.AnimationClip>} parts.clips
    * @param {(clip: string) => boolean} parts.isTwoHanded whether both hands hold the weapon in a movement
    * @param {(clip: string) => 'start' | 'end' | null} parts.liesAt when somebody lies on the ground in a movement
@@ -128,24 +124,34 @@ export class Model {
     this.#cape = Cape.of(skeleton, cast);
     if (sleeves) for (const side of ['L', 'R']) this.#sleeves[`sleeve_${side}`] = new Sleeve(skeleton, side, cast);
     const hanging = Object.entries(this.#sleeves).map(([name, { extra }]) => [name, extra]);
+    if (held.some(({ joint }) => joint === STRAP)) strapTo(root, skeleton.bones, cast);
     const extras = { ...extrasOf(root, held), ...this.#cape?.extras, ...Object.fromEntries(hanging) };
     this.poses = new Poses(root, skeleton, clips, extras);
     this.isRobed = isRobed(skeleton.bones, cast, this.height);
     this.parts = new Parts(skeleton.bones, skeleton.boneInverses, this.poses.sockets, cast);
     this.#addFigure(root, cast, movers);
-    const things = held
-      .map(({ file: thing, hand, aside, isFlat, joint = `hand_socket_${hand}` }) => ({
-        hand,
-        isFlat,
-        joint,
-        shape: this.#addThing(thing.scene, this.poses.sockets[joint], aside, movers),
-      }))
-      .filter(({ joint }) => joint.startsWith('hand_'));
-    const reachIn = (side) => reachOf(things.find(({ hand, shape }) => hand === side && shape)?.shape);
-    this.reach = { r: reachIn('r'), l: reachIn('l') };
+    const all = held.map(({ file: thing, hand, isFlat, joint = `hand_socket_${hand}` }) => ({
+      hand,
+      isFlat,
+      joint,
+      shape: this.#addThing(thing.scene, joint, movers),
+    }));
+    const things = all.filter(({ joint }) => joint === STRAP || joint.startsWith('hand_'));
+    const sideArms = all.filter(({ joint }) => joint === SIDE_ARM);
+    /** What is on an arm: its joint, how far it reaches beyond it, metres, and where it can be touched, see held.js. */
+    const onArm = (side) => {
+      const { joint, shape, isFlat } = [...things, ...sideArms].find(({ hand, shape }) => hand === side && shape) ?? {};
+      const carrier = joint === STRAP ? STRAP : `hand_socket_${side}`;
+      return { joint: this.poses.sockets[carrier], reach: reachOf(shape), places: placesOn(shape, isFlat) };
+    };
+    this.held = { r: onArm('r'), l: onArm('l') };
+    const shield = things.find(({ joint }) => joint === STRAP)?.shape;
+    this.isShielded = !!shield;
+    if (shield) this.#addBands(bandsOf(root, skeleton.bones, cast, shield));
     const body = { bones: skeleton.bones, inverses: skeleton.boneInverses, shape: cast };
     this.poses.ground = new Ground({ ...body, height: this.height, liesAt });
-    this.poses.fit = this.#fitted(things, { root, bones: skeleton.bones, shape: cast, isTwoHanded, strokeOf });
+    const isLimp = (clip) => !!liesAt(clip);
+    this.poses.fit = this.#fitted(things, { root, bones: skeleton.bones, shape: cast, isTwoHanded, strokeOf, isLimp });
   }
 
   /** All copies that are drawn into the picture; the shadows are chosen apart from them. */
@@ -220,24 +226,30 @@ export class Model {
     this.#addShadow(this.#burns ? [] : [this.#worn(cast), far, dot], movers);
   }
 
-  /** @returns {THREE.BufferGeometry | undefined} its shape near the eye, seen from the hand */
-  #addThing(root, joint, aside, movers) {
+  /** @returns {THREE.BufferGeometry | undefined} its whole shape, seen from its joint */
+  #addThing(root, name, movers) {
     root.updateMatrixWorld(true);
+    const joint = this.poses.sockets[name];
     if (joint === undefined) return;
-    const shapes = (name) => meshesOf(root.getObjectByName(name));
-    const held = (mesh) => {
-      const shape = this.#shape(mesh);
+    const partsOf = (step) => meshesOf(root.getObjectByName(step)).map((mesh) => ({ mesh, shape: this.#shape(mesh) }));
+    const [near, parts] = ['near', 'far'].map(partsOf);
+    const back = name === STRAP ? backOf(wholeOf(near.map(({ shape }) => shape))) : 0;
+    for (const { mesh, shape } of [...near, ...parts]) {
       const string = mesh.material.name === 'string' ? this.poses.sockets.string : undefined;
-      return heldBy(aside ? shape.applyMatrix4(ASIDE) : shape, joint, string);
-    };
-    for (const mesh of shapes('near')) this.#add(['near', 'less'], held(mesh), this.#cloth(mesh.material, false));
-    let whole;
-    for (const mesh of shapes('far')) {
-      const shape = (whole = held(mesh));
+      heldBy(shape.translate(0, 0, -back), joint, string);
+    }
+    for (const { mesh, shape } of near) this.#add(['near', 'less'], shape, this.#cloth(mesh.material, false));
+    for (const { mesh, shape } of parts) {
       this.#add(['far', 'dot'], shape, this.#cloth(mesh.material, false));
       this.#addShadow([shape, shape, null], movers);
     }
-    return whole;
+    return wholeOf(parts.map(({ shape }) => shape));
+  }
+
+  /** What holds the shield on the arm is seen from near only. */
+  #addBands(bands) {
+    this.#geometries.push(heldBy(bands, this.poses.sockets[STRAP]));
+    this.#add(['near', 'less'], bands, this.#cloth(new THREE.MeshStandardMaterial(LEATHER), false));
   }
 
   #add(steps, geometry, material, worn = false) {

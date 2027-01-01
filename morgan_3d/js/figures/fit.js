@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { Girth } from './girth.js';
+import { STRAP } from './strap.js';
 import { turnsOf } from './stroke.js';
 
 /** Room between the body and the middle of what is held, metres. */
@@ -18,6 +19,8 @@ const ROUNDS = 3;
 /** Moments over which they flow: of what the hand gives way, and of the joints of the arm that follow it. */
 const SOFT = 1;
 const FLOWING = 2.2;
+/** Two corrections that agree less than this (1 for wholly) do not follow each other: the hand has changed its mind. */
+const FOLLOWS = 0.8;
 /** A hand that strays less than this from its place, seen from the shoulder, is still in a movement, metres. */
 const STILL = 0.03;
 const SPACING = 0.045;
@@ -141,6 +144,14 @@ class Arm {
     this.#set(hand, held);
   }
 
+  /** @param {THREE.Vector3} place for the grip; the hand keeps its turn against the forearm, which carries something */
+  lead(place) {
+    const own = this.hand.quaternion.clone();
+    this.put(place, new THREE.Quaternion());
+    this.hand.quaternion.copy(own);
+    this.hand.updateMatrixWorld(true);
+  }
+
   /**
    * Takes the bend out of the wrist: the hand turns about the grip towards the forearm. A thing it holds keeps its
    * direction and lies slanting in the fist.
@@ -215,11 +226,24 @@ function smoothed(moments, loop, wide, mean) {
 
 const meanVector = (parts) => parts.reduce((sum, [v, share]) => sum.addScaledVector(v, share), vector());
 
+/** Whether a turn has to change its sign, which means the same turn, to go on from the one before. */
+function isReversed(turn, before) {
+  const agree = turn.dot(before);
+  return Math.abs(agree) > FOLLOWS ? agree < 0 : turn.w * before.w < 0;
+}
+
+/**
+ * The mean of corrections that follow each other. It goes the way they go; where they change from one side to the other
+ * at once it goes by way of no correction, not of half a turn.
+ */
 function meanTurn(parts) {
-  const [middle] = parts[parts.length >> 1];
   const sum = new THREE.Vector4(0, 0, 0, 0);
   const q = new THREE.Vector4();
-  for (const [turn, share] of parts) sum.addScaledVector(q.copy(turn), turn.dot(middle) < 0 ? -share : share);
+  let sign = 1;
+  parts.forEach(([turn, share], i) => {
+    if (i && isReversed(turn, parts[i - 1][0])) sign = -sign;
+    sum.addScaledVector(q.copy(turn), sign * share);
+  });
   return new THREE.Quaternion().copy(sum.normalize());
 }
 
@@ -263,6 +287,7 @@ export class Fit {
   #arms;
   #things;
   #isTwoHanded;
+  #isLimp;
   #strokeOf;
 
   /**
@@ -270,19 +295,26 @@ export class Fit {
    * @param {THREE.Object3D} parts.root the figure in the pose its shape was made in
    * @param {THREE.Bone[]} parts.bones
    * @param {THREE.BufferGeometry} parts.shape the closed shape of the body
-   * @param {{ hand: 'r' | 'l', shape: THREE.BufferGeometry, isFlat: boolean }[]} parts.held seen from the hands
+   * @param {{ hand: 'r' | 'l', joint?: string, shape: THREE.BufferGeometry, isFlat: boolean }[]} parts.held seen from
+   *   the joints that carry them: the hands, or the forearm with a shield (strap.js)
    * @param {(clip: string) => boolean} parts.isTwoHanded whether both hands hold the thing in a movement
+   * @param {(clip: string) => boolean} [parts.isLimp] whether the hands are limp in a movement: no wrist is eased
    * @param {(clip: string) => ({ hit: number, duration: number } | null)} parts.strokeOf when a stroke lands and how
    *   long it takes, seconds; null for all other movements
    */
-  constructor({ root, bones, shape, held, isTwoHanded, strokeOf }) {
+  constructor({ root, bones, shape, held, isTwoHanded, strokeOf, isLimp = () => false }) {
     this.#root = root;
     this.#arms = { r: new Arm(root, 'R'), l: new Arm(root, 'L') };
     this.#things = held
       .filter(({ hand }) => this.#arms[hand].isWhole)
-      .map(({ hand, shape: thing, isFlat }) => ({ hand, isFlat, points: pointsOf(thing, isFlat) }));
+      .map(({ hand, joint, shape: thing, isFlat }) => {
+        const isStrapped = joint === STRAP;
+        const carrier = isStrapped ? root.getObjectByName(STRAP) : this.#arms[hand].socket;
+        return { hand, carrier, isStrapped, isFlat, points: pointsOf(thing, isFlat) };
+      });
     this.#isTwoHanded = isTwoHanded;
     this.#strokeOf = strokeOf;
+    this.#isLimp = isLimp;
     if (this.#things.length) this.#girth = new Girth(bones, shape);
   }
 
@@ -295,6 +327,7 @@ export class Fit {
    */
   over(clip, count, show, loop) {
     const both = this.#isTwoHanded(clip);
+    const isLimp = this.#isLimp(clip);
     const corrections = this.#things.map((thing) => [thing, this.#clear(thing, count, show, loop)]);
     const turns = this.#turns(clip, count, show);
     const arms = Object.values(this.#arms).filter(({ isWhole }) => isWhole);
@@ -305,7 +338,7 @@ export class Fit {
       show(i);
       stretches.push(arms.map((arm) => arm.stretch));
       const before = joints.map((joint) => joint.quaternion.clone());
-      reaches.push(this.#correct(i, corrections, both, turns?.[i]));
+      reaches.push(this.#correct(i, corrections, { both, isLimp, turned: turns?.[i] }));
       return joints.map((joint, k) => {
         const turn = before[k].clone().invert().multiply(joint.quaternion);
         joint.quaternion.copy(before[k]); // a movement does not set every joint anew
@@ -341,15 +374,20 @@ export class Fit {
   }
 
   /** Corrects one moment for itself; returns how far from the right hand the left one holds the shaft. */
-  #correct(i, corrections, both, turned) {
+  #correct(i, corrections, { both, isLimp, turned }) {
     const { r, l } = this.#arms;
     let reach = both ? this.#along() : 0;
     let turn = new THREE.Quaternion();
-    for (const [{ hand }, correction] of corrections) {
+    for (const [{ hand, isStrapped }, correction] of corrections) {
       if (correction.isNone) continue;
       const arm = this.#arms[hand];
+      const place = arm.grip.add(correction.moves[i]);
+      if (isStrapped) {
+        arm.lead(place);
+        continue;
+      }
       const own = turnOf(correction.turns[i]);
-      arm.put(arm.grip.add(correction.moves[i]), own);
+      arm.put(place, own);
       if (hand === 'r') turn = own;
     }
     if (turned) {
@@ -361,7 +399,7 @@ export class Fit {
       while (Math.abs(reach) > FIST && !l.reaches(this.#onShaft(reach))) reach *= 0.97;
       this.#second(reach, turn);
     }
-    this.#ease(both, turned);
+    if (!isLimp) this.#ease(both, turned);
     return reach;
   }
 
@@ -392,13 +430,13 @@ export class Fit {
   }
 
   /** What the hand has to give way so that its thing keeps clear of the body, as one flowing movement. */
-  #clear({ hand, points }, count, show, loop) {
+  #clear({ carrier, isStrapped, points }, count, show, loop) {
     const correction = new Correction(count);
     for (let round = 0; round < ROUNDS; round++) {
       for (let i = 0; i < count; i++) {
         show(i);
         this.#girth.moved();
-        this.#push(this.#arms[hand].socket, points, correction.turns[i], correction.moves[i]);
+        this.#push(carrier, points, correction.turns[i], correction.moves[i], isStrapped ? 0 : MOST.turn);
       }
       if (correction.isNone) break;
       if (round < ROUNDS - 1) correction.soften(loop);
@@ -406,10 +444,10 @@ export class Fit {
     return correction;
   }
 
-  /** Pushes the thing out of the body in one moment: it is moved with the hand and turned in it. */
-  #push(socket, points, turn, move) {
-    const grip = placeOf(socket);
-    const rest = points.map((p) => p.clone().applyMatrix4(socket.matrixWorld).sub(grip));
+  /** Pushes the thing out of the body in one moment: it is moved with the arm, and turned in the hand as far as it may. */
+  #push(carrier, points, turn, move, mostTurn) {
+    const grip = placeOf(carrier);
+    const rest = points.map((p) => p.clone().applyMatrix4(carrier.matrixWorld).sub(grip));
     const [out, at, twist, shift] = Array.from({ length: 4 }, vector);
     for (let step = 0; step < STEPS; step++) {
       const now = turnOf(turn);
@@ -428,7 +466,7 @@ export class Fit {
         if (push > shift.length()) shift.copy(out).multiplyScalar(push);
       }
       if (deepest < 0.003) return;
-      turn.add(twist.divideScalar(lever)).clampLength(0, MOST.turn);
+      turn.add(twist.divideScalar(lever)).clampLength(0, mostTurn);
       move.addScaledVector(shift, YIELDS.move).clampLength(0, MOST.move);
     }
   }

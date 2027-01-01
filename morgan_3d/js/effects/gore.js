@@ -15,9 +15,24 @@ const SHADOW = [0.012, 0.011, 0.016];
 const FALLS = 9.8;
 /** Seconds a stain is seen, and in which a pool spreads. */
 const STAYS = 300;
-/** To so many sides flies what bursts. */
-const SIDES = 5;
+/**
+ * What bursts flies to so many sides, to each a part of what comes out of a wound as bad: of blood less than of splinters
+ * and embers, and less far than what a blow drives out.
+ */
+const BURST = { sides: 5, blood: 0.3, others: 0.6, reach: 0.45 };
 const SPREADS = 4.5;
+/**
+ * How large it is, radii in metres, from the smallest to the largest: a drop, a splash on the ground, and what bursts out
+ * of a wound, as a splash and as a fine mist. A bad wound has more of it than a light one, and larger.
+ */
+const SIZES = { drop: [0.005, 0.019], splash: [0.07, 0.21], burst: [0.1, 0.22], mist: [0.13, 0.24] };
+/** From this radius on one sees where a drop comes down. */
+const SEEN = 0.01;
+/** Lumps of flesh, as a part of the splinters of other things. */
+const LUMP = 0.55;
+
+/** One of these sizes, the larger ones the rarer the higher `rare` is. */
+const sized = ([least, most], rare = 1) => least + (most - least) * rand() ** rare;
 
 /** Seconds until something thrown upwards from so high comes down. */
 const airtime = (up, height) => (up + Math.sqrt(up * up + 2 * FALLS * Math.max(0, height))) / FALLS;
@@ -26,15 +41,15 @@ const airtime = (up, height) => (up + Math.sqrt(up * up + 2 * FALLS * Math.max(0
 function drop(e, { ink }, { x, y, z }, [dx, dy, dz], t, r) {
   const seconds = airtime(dy, y - e.top(x, z));
   e.emit(gore, x, y, z, t, seconds * 1.7, r, r * 0.8, ink, 1, 0, dx, dy, dz, 0, -FALLS, spread(4));
-  if (r < 0.014) return;
+  if (r < SEEN) return;
   const flung = [dx * 0.12, dz * 0.12];
-  spill(e, ink, x + dx * seconds, z + dz * seconds, t + seconds, 0.02 + r * 3.2 * (0.5 + rand()), { flung });
+  spill(e, ink, x + dx * seconds, z + dz * seconds, t + seconds, 0.012 + r * 2.8 * (0.5 + rand()), { flung });
 }
 
 /** What comes down together: a large splash, drawn out the way it flew. */
 function gush(e, { ink }, { x, y, z }, angle, far, t, r) {
   const [dx, dz] = [Math.sin(angle), Math.cos(angle)];
-  const long = 0.2 + rand(0.9);
+  const long = 0.15 + rand(0.5);
   spill(e, ink, x + dx * far, z + dz * far, t + airtime(1, y - e.top(x, z)), r, { flung: [dx * long, dz * long] });
 }
 
@@ -46,39 +61,36 @@ function spill(e, ink, x, z, t, r, { flung = [0, 0], spreads = 0 } = {}) {
   e.emit(foam, x, e.water + 0.05, z, t, 5, r, r * 3.2, cloud, 0.6, 0, spread(0.1), 0, spread(0.1), 0.2, 0, spread(0.3));
 }
 
-/** Blood leaves a wound: mostly the way the blow went, in drops of all sizes and a fine mist. */
-function spray(e, flow, point, way, much, t) {
+/**
+ * Blood leaves a wound: mostly the way the blow went, in drops of all sizes and a fine mist. `reach`: how far it comes, 1
+ * after a blow.
+ */
+function spray(e, flow, point, { way, much, t, reach }) {
   const turn = Math.atan2(way.x, way.z);
   const isAimed = !!(way.x || way.z);
-  const count = Math.round(2 + 62 * much);
+  const count = Math.round(2 + 40 * much);
   for (let i = 0; i < count; i++) {
     const angle = isAimed ? turn + spread(0.75) : rand(6.283);
-    const speed = (0.5 + rand(3.4)) * (0.55 + 0.4 * much);
-    const up = (0.4 + rand(3.2)) * (0.6 + 0.35 * much);
-    const r = 0.006 + 0.022 * rand() ** 3 * (0.8 + 0.5 * much);
+    const speed = (0.4 + rand(2.2)) * (0.6 + 0.3 * much) * reach;
+    const up = (0.3 + rand(2)) * (0.65 + 0.25 * much);
+    const r = sized(SIZES.drop, 3) * (0.85 + 0.25 * much);
     drop(e, flow, point, [Math.sin(angle) * speed, up, Math.cos(angle) * speed], t + rand(0.05), r);
   }
   for (let i = 0; i < Math.round(0.7 + 1.8 * much); i++) {
     const angle = isAimed ? turn + spread(0.6) : rand(6.283);
-    gush(
-      e,
-      flow,
-      point,
-      angle,
-      0.25 + rand(1.3) * (0.4 + 0.6 * much),
-      t,
-      (0.16 + 0.34 * rand() ** 2) * (0.6 + 0.6 * much),
-    );
+    const far = (0.2 + rand(0.8) * (0.4 + 0.6 * much)) * reach;
+    gush(e, flow, point, angle, far, t, sized(SIZES.splash, 2) * (0.75 + 0.35 * much));
   }
   const { x, y, z } = point;
   for (let i = 0; i < Math.round(4 * much); i++) {
-    const size = (0.24 + rand(0.3)) * (0.6 + 0.5 * much);
-    const speed = rand(2.6);
-    e.emit(splat, x, y, z, t + rand(0.04), 0.24 + rand(0.2), size * 0.3, size, flow.ink, 0.95, 0, way.x * speed + spread(0.5), rand(1.3), way.z * speed + spread(0.5), 1.6, -4, spread(1.5)); // prettier-ignore
+    const size = sized(SIZES.burst) * (0.75 + 0.3 * much);
+    const speed = rand(1.7) * reach;
+    e.emit(splat, x, y, z, t + rand(0.04), 0.24 + rand(0.2), size * 0.3, size, flow.ink, 0.95, 0, way.x * speed + spread(0.5), rand(0.9), way.z * speed + spread(0.5), 1.6, -4, spread(1.5)); // prettier-ignore
   }
   for (let i = 0; i < Math.round(0.4 + 2 * much); i++) {
-    const size = (0.28 + rand(0.24)) * (0.7 + 0.4 * much);
-    e.emit(smoke, x, y, z, t, 0.3 + rand(0.25), size * 0.3, size, flow.mist, 0.4, 0, way.x * 1.7 + spread(0.7), 0.3 + rand(0.7), way.z * 1.7 + spread(0.7), 2.4, -1.2, spread(2)); // prettier-ignore
+    const size = sized(SIZES.mist) * (0.8 + 0.25 * much);
+    const speed = 1.1 * reach;
+    e.emit(smoke, x, y, z, t, 0.3 + rand(0.25), size * 0.3, size, flow.mist, 0.4, 0, way.x * speed + spread(0.5), 0.2 + rand(0.5), way.z * speed + spread(0.5), 2.4, -1.2, spread(2)); // prettier-ignore
   }
 }
 
@@ -97,9 +109,12 @@ function crumble(e, blood, point, much, t) {
   }
 }
 
-/** Somebody loses blood. `way`: { x, z }, where the blow drove it, of the length 1 or 0; much: 1 for a bad wound. */
-export function bleed(e, blood, point, { way = { x: 0, z: 0 }, much = 0.5, t = 0 } = {}) {
-  if (FLOWS[blood]) spray(e, FLOWS[blood], point, way, much, t);
+/**
+ * Somebody loses blood. `way`: { x, z }, where the blow drove it, of the length 1 or 0; much: 1 for a bad wound; reach: 1
+ * for as far as a blow drives it.
+ */
+export function bleed(e, blood, point, { way = { x: 0, z: 0 }, much = 0.5, t = 0, reach = 1 } = {}) {
+  if (FLOWS[blood]) spray(e, FLOWS[blood], point, { way, much, t, reach });
   else crumble(e, blood, point, much, t);
 }
 
@@ -107,11 +122,13 @@ export function bleed(e, blood, point, { way = { x: 0, z: 0 }, much = 0.5, t = 0
 export function burst(e, blood, point, { much = 1, t = 0 } = {}) {
   const { x, y, z } = point;
   const start = rand(6.283);
-  for (let i = 0; i < SIDES; i++) {
-    const angle = start + (i / SIDES) * 6.283;
-    bleed(e, blood, point, { way: { x: Math.sin(angle), z: Math.cos(angle) }, much: 0.6 * much, t });
+  const { sides, reach } = BURST;
+  const part = (FLOWS[blood] ? BURST.blood : BURST.others) * much;
+  for (let i = 0; i < sides; i++) {
+    const angle = start + (i / sides) * 6.283;
+    bleed(e, blood, point, { way: { x: Math.sin(angle), z: Math.cos(angle) }, much: part, t, reach });
   }
-  if (FLOWS[blood]) e.chips(x, y, z, t, Math.round(26 * much), 0.6 + 0.35 * much, FLOWS[blood].flesh);
+  if (FLOWS[blood]) e.chips(x, y, z, t, Math.round(26 * much), 0.45 + 0.25 * much, FLOWS[blood].flesh, LUMP);
 }
 
 /** What is seen at a place of a body while something goes over it (scene/wounds.js); size: 1 for a man. */

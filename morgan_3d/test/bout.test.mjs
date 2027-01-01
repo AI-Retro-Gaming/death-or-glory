@@ -7,7 +7,7 @@ const move = (at) => ({ at, duration: at + 0.6 });
 
 /** A man who walks as fast as he is told and does at once what he is told. */
 class Man {
-  body = { height: 1.8, throws: 'axe' };
+  body = { height: 1.8, size: 1, throws: 'axe' };
   moves = { strike: [move(0.4)], parry: [move(0.2)], hit: [move(0.1)], shoot: [move(0.5)] };
   pace = 1;
   haste = 1;
@@ -80,6 +80,15 @@ test('two parties come from the sides, meet in the middle and go back; who is to
   assert.ok(bout.men.every(({ isGone }) => isGone));
 });
 
+test('who has warded off one blow is ready for the next while his arm still sinks, but not in the middle of it', () => {
+  const answers = (time) => {
+    const acting = { time, from: 0, move: move(0.2) };
+    const { bout } = show(course, undefined, ({ men }) => men.forEach((man) => (man.acting = acting)));
+    return [...bout.left.men.get(1).acts, ...bout.right.men.get(1).acts].includes('parry');
+  };
+  assert.deepEqual([answers(0.7), answers(0.1)], [true, false]);
+});
+
 test('the place is seen from any side: left stays left', () => {
   for (const yaw of [0, 90, 180, -90]) {
     const { bout } = show(course, { x: 30, z: 50, yaw });
@@ -102,7 +111,7 @@ test('a leader fights where he stands, they press round him, and he falls with t
   assert.ok(leader.isDead);
   const places = [...bout.left.men.values()].map(({ x, z }) => [x, z]);
   for (const [i, [x, z]] of places.entries()) {
-    assert.ok(Math.abs(Math.hypot(x - leader.x, z - leader.z) - 1.2) < 0.1, 'as near as blows reach');
+    assert.ok(Math.abs(Math.hypot(x - leader.x, z - leader.z) - 1.45) < 0.1, 'as near as blows reach');
     for (const [a, b] of places.slice(i + 1)) assert.ok(Math.hypot(a - x, b - z) > 0.4, 'nobody stands in another');
   }
   const [throws] = notes.filter(({ thrown }) => thrown);

@@ -337,13 +337,16 @@ func delay(f: Dictionary) -> float:
 
 
 ## How many rounds are left beyond those the way to the goal takes: until the last round of the battle, until allies fall
-## whose death is the defeat, and until a flood closes the way.
+## whose death is the defeat, and until a flood closes the way. Where the goal is to defeat the enemies only the allies
+## count, as soon as nobody is left but one enemy leader who fights them.
 func _rounds_to_spare() -> float:
+	if not _scout.goal.has("who"):
+		return _rounds_of_allies() if _is_last_at_allies() else INF
 	var last := float(_scout.eng.levels.last_round() + 1 - _scout.st.round_num) if _scout.eng.levels.last_round() > 0 else INF
 	last = minf(last, _rounds_of_allies())
 	var closing := _scout.closing()
 	var least := INF
-	for id: int in _scout.goal.get("who", []) if last < INF or not closing.is_empty() else []:
+	for id: int in _scout.goal["who"] if last < INF or not closing.is_empty() else []:
 		var f := _scout.st.get_entity(id)
 		var way := _scout.way_to(_scout.goal["cells"], f)
 		var pace := 256.0 * _scout.eng.rules.get_entity_bw(f) / SLOW
@@ -352,6 +355,12 @@ func _rounds_to_spare() -> float:
 		for idx in Ways.path(way, Scout.idx_of(f)) if not closing.is_empty() else PackedInt32Array():
 			least = minf(least, closing.get(idx, INF) - (here - way[idx]) / pace)
 	return maxf(0.0, least)
+
+
+## Whether the last enemy leader and all of his men can strike an ally the mission is lost with: nobody else has to be feared.
+func _is_last_at_allies() -> bool:
+	return _scout.foes.filter(Scout.is_leader).size() == 1 \
+			and _scout.foes.all(func(foe: Dictionary) -> bool: return _scout.is_hunter(foe) or is_harmless(foe))
 
 
 ## How many rounds the allies hold out whose death is the defeat and whom nobody can call back: the LE of the weakest group

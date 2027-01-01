@@ -90,6 +90,9 @@ var spring := 0.6
 var onward := 1.0
 ## Whether the last blow at an enemy leader, and the last cell beside him, are kept for whoever gains most by it: 1, or 0.
 var last_blow := 1.0
+## Whether nobody fears the answer of an enemy leader whom all who can strike him in this round are likely to fell together,
+## and every blow at him counts as a part of his death: 1; or everybody reckons for himself: 0.
+var joint := 0.0
 ## The id of the leader who had better wear a shield, -1 for none.
 var shielded := -1.0
 ## With more than 0 the groups stay together on the way of the one who has to get somewhere: the others go a little ahead of

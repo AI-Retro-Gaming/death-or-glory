@@ -12,6 +12,8 @@ attribute vec4 iPlace, iPose, iWear;
 attribute vec4 skinIndex, skinWeight;
 uniform highp sampler2D tPose;
 const int PARTS = 6;
+/** The joints behind those of the body are the two hands (poses.js). */
+const float HANDS = 2.0;
 uniform vec4 uPart[ 16 ], uCut[ PARTS + 1 ], uMass[ PARTS + 1 ];
 varying float vShow, vDyed;
 varying vec3 vTint;
@@ -62,6 +64,22 @@ void joint( float index, float row, float weight ) {
 void posed( float row, float weight ) {
   for ( int i = 0; i < 4; i ++ ) if ( gWeight[ i ] > .004 ) joint( gIndex[ i ], row, weight * gWeight[ i ] );
 }
+/**
+ * What a hand holds keeps its shape while one movement goes over into another: between two directions that are far from
+ * each other the mean of both is too short, and a weapon that turns about its shaft would be flat for a moment.
+ */
+void stiffen() {
+  float body = texelFetch( tPose, ivec2( textureSize( tPose, 0 ).x - 1, int( iPose.x ) ), 0 ).y;
+  if ( gIndex.x < body || gIndex.x >= body + HANDS ) return;
+  vec3 shaft = normalize( vec3( gRow0.y, gRow1.y, gRow2.y ) );
+  vec3 side = vec3( gRow0.x, gRow1.x, gRow2.x );
+  side -= shaft * dot( side, shaft );
+  side /= max( length( side ), 1e-4 );
+  vec3 front = cross( side, shaft );
+  gRow0.xyz = vec3( side.x, shaft.x, front.x );
+  gRow1.xyz = vec3( side.y, shaft.y, front.y );
+  gRow2.xyz = vec3( side.z, shaft.z, front.z );
+}
 /** Whoever falls lies on his cloak: it does not go into the ground. What somebody holds keeps its shape. */
 void lay( inout vec3 p ) {
   int row = int( iPose.z > .5 ? iPose.y : iPose.x );
@@ -91,7 +109,10 @@ gWeight = skinWeight;
 divide( floor( iWear.w / 256.0 ) );
 vCoat = vec3( mod( floor( iWear.w / 4.0 ), 8.0 ) / 7.0, mod( floor( iWear.w / 32.0 ), 8.0 ), gClosed ? 1.0 : 0.0 );
 posed( iPose.x, 1.0 - max( iPose.z, 0.0 ) );
-if ( iPose.z > .002 ) posed( iPose.y, iPose.z );
+if ( iPose.z > .002 ) {
+  posed( iPose.y, iPose.z );
+  stiffen();
+}
 gTurn = vec2( sin( iPlace.w ), cos( iPlace.w ) );
 vShow = iPose.w;
 vDyed = mod( floor( iWear.w / 2.0 ), 2.0 );

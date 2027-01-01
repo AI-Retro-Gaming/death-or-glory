@@ -1,3 +1,5 @@
+import { NEAR, exchange, inTime, isBusy, reachOf } from './exchange.js';
+
 /**
  * A fight as the battle screen shows it: two parties run at each other from the sides, meet lane by lane, shoot, throw
  * and fall. The game has fought it already and tells its course (src/app/BattleCourse.gd): times are frames, places the
@@ -11,25 +13,25 @@ const METRE = 0.056;
 const MIDDLE = 200 - 8;
 /** The lanes from the back of the picture to the front, and metres from one to the next. */
 const LANES = [2, 5, 8, 1, 4, 7, 0, 3, 6];
-const APART = 0.8;
+const APART = 1.15;
 /** Large ones need more room: so much more from lane to lane, and before each of them. */
-const WIDER = 1.3;
+const WIDER = 1.15;
 const RIDER = 0.55;
 const TALL = 1.9;
 const LEADER = -1;
 /** Those who press round a leader stand on a ring, metres, and so far from each other, radians. */
-const RING = 1.2;
-const TURN = 0.36;
+const RING = 1.45;
+const TURN = 0.39;
 /** How fast blows and shots are, and what is skipped of their beginning, seconds. */
 const RATE = 1.25;
 const LEAD = 0.05;
-/** So long before a blow lands somebody lifts his weapon against it, seconds. */
-const WARD = 0.16;
 /** Nobody gets anywhere in less time, seconds. */
 const QUICKEST = 0.12;
 
 const any = (list) => list[Math.floor(Math.random() * list.length)];
-const needsRoom = ({ body }) => (body.isRider ? RIDER : 0) + 0.35 * Math.max(0, body.height - TALL);
+/** How much farther than others from the enemy somebody stands: he is large, or his blows need it. */
+const girth = ({ body }) => (body.isRider ? RIDER : 0) + 0.35 * Math.max(0, body.height - TALL);
+const needsRoom = (man) => Math.max(girth(man), (reachOf(man) - NEAR) / 2);
 
 /** One party: its men by lane. */
 class Party {
@@ -76,7 +78,7 @@ export class Bout {
    * @param {{ x: number, z: number, yaw: number }} parts.place see scene/arena.js
    * @param {{ look: string, sounds: object, recruit: (number: number) => object }} parts.left makes the men of a side
    * @param {{ look: string, sounds: object, recruit: (number: number) => object }} parts.right
-   * @param {object} parts.blows clash(man, foe, late), shot(man, foe, late, move, how), fall(man), hurt(man)
+   * @param {object} parts.blows clash(man, foe, late, exchange), shot(man, foe, late, move, how), fall(man), hurt(man)
    */
   constructor({ course, place, left, right, blows }) {
     this.#course = course;
@@ -85,7 +87,7 @@ export class Bout {
     const { yaw } = this.#place;
     this.left = new Party({ ...left, tracks: course.left, face: yaw + Math.PI / 2, sign: 1 }, left.recruit);
     this.right = new Party({ ...right, tracks: course.right, face: yaw - Math.PI / 2, sign: -1 }, right.recruit);
-    const isWide = this.men.some((man) => needsRoom(man) > 0.2);
+    const isWide = this.men.some((man) => girth(man) > 0.2);
     this.#apart = APART * (isWide ? WIDER : 1);
     this.strengths = course.strengths[0].slice(1);
     for (const party of this.parties) this.#plan(party, party === this.left ? this.right : this.left);
@@ -222,13 +224,11 @@ export class Bout {
   }
 
   #strike(man, foe, lands, isDeadly) {
-    const move = any(man.moves.strike);
-    const takes = (move.at - LEAD) / RATE;
-    const from = LEAD + Math.max(0, takes - lands) * RATE;
-    man.act(move, { late: Math.max(0, lands - takes) * RATE, from, rate: RATE });
-    if (man.body.casts) this.#blows.shot(man, foe, lands * 0.6, move, { misses: false, seconds: lands * 0.4 });
-    else this.#blows.clash(man, foe, lands);
-    if (!isDeadly && !foe.acting) foe.act(any(foe.moves.parry), { late: Math.max(0, lands - WARD) * RATE, rate: RATE });
+    const { blow, ward } = exchange(man, foe, !isDeadly && !isBusy(foe));
+    man.act(blow, { ...inTime(blow, lands, { rate: RATE, lead: LEAD }), foe });
+    if (ward) foe.act(ward, inTime(ward, lands, { rate: RATE }));
+    if (man.body.casts) this.#blows.shot(man, foe, lands * 0.6, blow, { misses: false, seconds: lands * 0.4 });
+    else this.#blows.clash(man, foe, lands, { blow, ward });
   }
 
   #hurt(leader) {
@@ -254,7 +254,7 @@ export class Bout {
     const leader = others.men.get(LEADER);
     const [x, depth] = this.#where(others, leader, LEADER, others.tracks.get(LEADER).path[0][1]);
     const turn = (LANES.indexOf(lane) - (LANES.length - 1) / 2) * TURN;
-    const wide = RING + needsRoom(man) + needsRoom(leader);
+    const wide = Math.max(RING + girth(man) + girth(leader), reachOf(man));
     return [x - sign * Math.cos(turn) * wide, depth + Math.sin(turn) * wide];
   }
 

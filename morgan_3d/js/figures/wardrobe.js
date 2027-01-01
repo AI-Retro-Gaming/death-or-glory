@@ -15,42 +15,14 @@ import {
   thrownOf,
 } from './manners.js';
 import { Model } from './model.js';
+import { movementsOf } from './movements.js';
+import { STRAP } from './strap.js';
 
-/** The figure the movements of people were made on: hips so high above the ground, metres. */
-const HIPS_OF_MOVEMENTS = 0.9234;
 /** A leader is a little larger than life, so that one finds him among his men. */
 const LEADER_SIZE = 1.24;
 const BIG = 2;
-const LEFT_ARM = /^(shoulder|upper_arm|forearm|hand)_L\./;
-/** Movements in which a warden's left arm does not follow: his shield hangs on it. */
-const HANGING = ['cast_big', 'one_hit', 'one_reel', 'one_parry', 'blind'];
 /** Worn by whoever has no figure of his own: figures of own campaigns, files that are missing. */
 const STAND_IN = { figure: 'henchman', weapon: 'short_sword' };
-
-/** The movements made to fit a figure: the hips travel less in a small one. */
-function fitted(animations, hips) {
-  const scale = hips / HIPS_OF_MOVEMENTS;
-  return new Map(
-    animations.map((animation) => {
-      const clip = animation.clone();
-      const travel = clip.tracks.find((track) => track.name === 'hips.position');
-      if (travel) travel.values = travel.values.map((value) => value * scale);
-      return [clip.name, clip];
-    }),
-  );
-}
-
-/** A movement in which the left arm hangs as in another one: it carries a shield at the side. */
-function withArmOf(clip, still) {
-  const out = clip.clone();
-  for (const track of out.tracks) {
-    if (!LEFT_ARM.test(track.name)) continue;
-    const { times, values } = still.tracks.find(({ name }) => name === track.name);
-    track.times = times.slice(0, 1);
-    track.values = values.slice(0, track.getValueSize());
-  }
-  return out;
-}
 
 /**
  * All figures of the game: loads the files a battle needs and builds the models from them.
@@ -165,13 +137,14 @@ export class Wardrobe {
   }
 
   async #model({ figure, weapon, shield, left, bow, gun }, manner) {
-    const isWarden = manner === 'warden';
     const held = [
       { id: weapon ?? gun, hand: 'r' },
-      { id: shield ?? left ?? (bow && 'bow'), hand: 'l', aside: isWarden, isFlat: !!(shield || bow) },
+      shield
+        ? { id: shield, hand: 'l', joint: STRAP, isFlat: true }
+        : { id: left ?? (bow && 'bow'), hand: 'l', isFlat: !!bow },
       ...sideArmsOf(manner),
     ].filter(({ id }) => id);
-    const key = [figure, isWarden, ...held.map(({ id, hand }) => id + hand)].join(' ');
+    const key = [figure, ...held.map(({ id, hand }) => id + hand)].join(' ');
     const [file, ...things] = await Promise.all([
       this.#load(`figures/${figure}`),
       ...held.map(({ id }) => this.#thing(id)),
@@ -179,13 +152,10 @@ export class Wardrobe {
     if (!this.#models.has(key)) {
       const { family, burns, metal, sleeves } = this.looks.figures[figure];
       const isMan = family === 'man';
-      const clips = isMan
-        ? fitted(this.moves, file.asset.extras.hip)
-        : new Map(file.animations.map((clip) => [clip.name, clip]));
-      if (isWarden) for (const name of HANGING) clips.set(name, withArmOf(clips.get(name), clips.get('staff_stand')));
+      const clips = movementsOf(file, { ofPeople: isMan && this.moves, isShielded: !!shield, hasGun: !!gun });
       const parts = held.map((thing, i) => ({ ...thing, file: things[i] })).filter(({ file: found }) => found);
       const strokeOf = (clip) =>
-        isMan && isStroke(clip) ? { hit: this.people[clip].hit_s, duration: this.people[clip].duration } : null;
+        isMan && !gun && isStroke(clip) ? { hit: this.people[clip].hit_s, duration: this.people[clip].duration } : null;
       const hands = { held: parts, isTwoHanded, liesAt, strokeOf };
       const made = new Model({ file, clips, burns, sleeves, metal: metal ?? isMan, ...hands, ...this.#kit });
       made.ready = this.#receive(...made.meshes);

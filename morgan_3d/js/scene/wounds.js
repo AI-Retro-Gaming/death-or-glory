@@ -37,7 +37,7 @@ const [SMOKES, PUFF] = [3.5, 0.3];
 /** The heart still beats: so often blood comes, and seconds from one time to the next. */
 const [BEATS, BEAT] = [5, 0.19];
 /** Seconds until the dead lies and a pool begins to spread, and how wide it gets, metres for a man of two. */
-const [LIES, POOL] = [0.55, 0.46];
+const [LIES, POOL] = [0.55, 0.32];
 /** How much sticks to who strikes, who is struck and who dies; no more than so much to somebody who lives. */
 const STAINS = { strikes: 0.1, struck: 0.18, dies: 0.5, most: 0.5 };
 const NOWHERE = { x: 0, z: 0 };
@@ -82,12 +82,12 @@ export class Wounds {
     return this.areShown && !COVERS[harm] ? man.body.blood : null;
   }
 
-  /** A blow lands on somebody at a point after `late` seconds, and it is seen on both. */
-  strike(man, foe, at, { harm, way, heavy, late }) {
+  /** A blow lands on somebody at a point, and it is seen on both. */
+  strike(man, foe, at, { harm, way, heavy }) {
     const blood = this.flow(foe, harm);
-    this.#effects.hit(at, { blood, way, heavy, late });
-    void this.mark(foe, harm, late);
-    if (blood) void this.#stain(man, blood, STAINS.strikes, late);
+    this.#effects.hit(at, { blood, way, heavy });
+    void this.mark(foe, harm);
+    if (blood) void this.#stain(man, blood, STAINS.strikes);
   }
 
   /** Harm of a kind is seen on somebody who lives. */

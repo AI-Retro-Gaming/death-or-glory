@@ -30,6 +30,8 @@ var _shields: Shields
 var _plan: Plan
 ## Who had best fell an enemy leader after the blows of the others, by the enemy's id: {"who", "cells"} or {}.
 var _finishers := {}
+## Whether an enemy leader is likely to fall to all who can strike him in this round, by his id.
+var _doomed := {}
 
 
 func _init(temper: Temper, scout: Scout, worth: Worth, shields: Shields, plan: Plan) -> void:
@@ -43,6 +45,7 @@ func _init(temper: Temper, scout: Scout, worth: Worth, shields: Shields, plan: P
 ## The battle has changed.
 func forget() -> void:
 	_finishers.clear()
+	_doomed.clear()
 
 
 ## The best target a figure can strike from one of the cells: {"score", "target", "from"}, {} when there is none.
@@ -133,9 +136,7 @@ func _losses_before(lead: Dictionary, foe: Dictionary, open: Array) -> float:
 				most = fight.y
 		if most > 0.0:
 			losses.append(most)
-	losses.sort()
-	losses.reverse()
-	return losses.slice(0, open.size() - 1).reduce(func(sum: float, loss: float) -> float: return sum + loss, 0.0)
+	return _sum_of_most(losses, open.size() - 1)
 
 
 ## The enemies a figure could get at if nothing stood in its way. Nobody fights a ghoul whom the mission does not want
@@ -178,11 +179,35 @@ func _score(f: Dictionary, from: Vector2i, foe: Dictionary) -> float:
 	if falls > 0.0:
 		score += falls * (_worth.lesson(f, foe) - share * _worth.danger(f, from, left, foe))
 	if falls < 1.0:
-		score -= (1.0 - falls) * share * _worth.danger(f, from, left)
+		var is_doomed := _is_doomed(foe)
+		score -= (1.0 - falls) * share * _worth.danger(f, from, left, foe if is_doomed else {})
+		if is_doomed:
+			score += (1.0 - falls) * _worth.of(foe) * minf(1.0, fight.y / int(foe["le"]))
 	if _worth.is_harmless(foe):
 		score -= _temper.onward * _loitering(f, from)
 	score += _worth.urge(f) - _worth.doom(f, DogState.cell_idx(from.x, from.y))
 	return score if Scout.is_leader(f) else score - _shields.gap(f, from)
+
+
+## Whether an enemy leader is likely to fall in this round when all who can strike him do so (Temper.joint): as many as there
+## are cells beside him, the strongest first.
+func _is_doomed(foe: Dictionary) -> bool:
+	if _temper.joint <= 0.0 or not Scout.is_leader(foe) or _worth.of(foe) <= 0.0:
+		return false
+	var id := int(foe["id"])
+	if not _doomed.has(id):
+		var open := _open_cells_beside(foe)
+		var losses := _scout.own().filter(_scout.is_ready).map(func(f: Dictionary) -> float:
+			return open.filter(func(idx: int) -> bool: return _scout.range_of(f).has(idx)).reduce(func(most: float, idx: int) -> float:
+				return maxf(most, _worth.dangers.strike(f, DogState.idx_to_xy(idx), foe).y), 0.0))
+		_doomed[id] = _sum_of_most(losses, open.size()) >= int(foe["le"])
+	return _doomed[id]
+
+
+func _sum_of_most(losses: Array, count: int) -> float:
+	losses.sort()
+	losses.reverse()
+	return losses.slice(0, count).reduce(func(sum: float, loss: float) -> float: return sum + loss, 0.0)
 
 
 ## Whether a harmless enemy keeps others off: they get to him, but not to the cell he would be struck from.

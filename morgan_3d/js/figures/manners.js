@@ -2,23 +2,34 @@
  * What a figure does with its body: which movement it uses for standing, running, striking and so on. That depends on
  * what it carries and what it is; the movements themselves lie in assets/moves (people) or in its own file (animals).
  *
- * A move: { clip, mount, duration, loop, at, source, speed, then }; `mount` is the movement of the animal below, `at` the
- * moment a blow lands, a shot leaves or a spell is let go, seconds, `source` from where: a hand, 'r' or 'l', the 'tip' of
- * the weapon or the 'staff' in the left hand, `then` the move that follows at once: whoever was thrown on the ground gets up.
+ * A move: { clip, mount, duration, loop, at, source, speed, rate, line, reach, length, met, then }; `mount` is the movement
+ * of the animal below, `at` the moment a blow lands or is warded off, a shot leaves or a spell is let go, seconds,
+ * `source` from where: a hand, 'r' or 'l', the 'tip' of the weapon or the 'staff' in the left hand, `then` the move that
+ * follows at once: whoever was thrown on the ground gets up. `rate`: how fast it is played if not as usual. For `line`,
+ * `reach`, `length` and `met`, the blow that is stopped, see exchange.js.
  */
 
+/** How he gets along: in a hurry, and slowly. */
+const gait = (kind) => ({ run: `${kind}run`, trot: `${kind}trot` });
+/** Whoever has only one way of getting along. */
+const plods = (run) => ({ run, trot: null });
+
+/** There is a ward for each line on which a blow can come. */
+const warding = (kind) => ({ parry: ['left', 'high', 'right', 'low'].map((line) => `${kind}_ward_${line}`) });
+
 const COMMON = {
-  run: 'run',
+  ...gait(''),
+  ...warding('blade'),
   hit: ['one_hit', 'one_reel'],
-  parry: ['one_parry'],
-  death: ['fall_back', 'fall_face'],
+  /** Everybody falls as the blow throws him. */
+  death: ['back', 'left', 'right', 'high', 'low', 'front'].flatMap((to) => [`die_${to}`, `die_${to}_b`]),
   cast: 'cast',
   great: 'cast_big',
   talk: 'talk_armed',
   dazed: 'blind',
   blown: 'blown',
   /** Dies thrown through the air. */
-  flung: 'blown',
+  flung: ['die_thrown', 'die_thrown_b'],
   rise: 'rise',
   swept: 'swept',
 };
@@ -28,7 +39,7 @@ const SPELLS = { strike: ['cast'], shoot: 'cast' };
 
 /** With a shield on the arm: it stays before the chest, and nobody talks from behind it. */
 const SHIELDED = {
-  run: 'shield_run',
+  ...gait('shield_'),
   cast: 'shield_cast',
   great: 'shield_cast',
   talk: 'shield_idle',
@@ -38,96 +49,120 @@ const SHIELDED = {
 /** How they take a blow: a light one, and one that costs them a step. */
 const struck = (kind) => ({ hit: [`${kind}_hit`, `${kind}_reel`] });
 
-/** How a kind of weapon is held in a fight: the stance, in which all its blows, parries and hits begin and end. */
+/**
+ * How a kind of weapon is used in a fight: the stance, in which all its blows, wards and hits begin and end. Every blow
+ * comes on a line (exchange.js), and whoever is struck from a side shows it.
+ */
 const fighting = (kind, ...blows) => ({
   ready: `${kind}_ready`,
   strike: blows.map((blow) => `${kind}_${blow}`),
-  parry: [`${kind}_parry`],
-  ...struck(kind),
+  ...warding(kind),
+  hit: ['hit', 'hit_left', 'hit_right', 'reel'].map((hit) => `${kind}_${hit}`),
 });
 
+/** With a sword or a club in one hand. */
+const FENCING = fighting('blade', 'slash', 'sweep', 'smash', 'back', 'stab');
+
+/** Used with one hand where there is no room for steps. */
+const STANDING = { ready: 'one_ready', parry: ['one_parry'], ...struck('one') };
+
+/** With nothing in the hand there is nothing that could stop a blow: the arm goes up. */
+const BARE = { parry: ['one_parry'] };
+
+/** Three ways of standing with the same thing in the hand, so that a squad is not one man nine times. */
+const ways = (clip) => [clip, `${clip}_b`, `${clip}_c`];
+
 const MANNERS = {
-  sword: { ...COMMON, ...fighting('one', 'slash', 'rise', 'back', 'stab'), stand: 'guard_stand' },
-  shield: { ...COMMON, ...fighting('shield', 'rise', 'smash', 'stab'), ...SHIELDED, stand: 'shield_idle' },
-  club: { ...COMMON, ...fighting('one', 'slash', 'back', 'smash'), stand: ['club_a', 'club_b', 'club_c'] },
-  axe: { ...COMMON, ...fighting('two', 'smash', 'slash', 'sweep'), stand: 'axe_idle', run: 'axe_run' },
+  sword: { ...COMMON, ...FENCING, stand: ways('guard_stand') },
+  shield: { ...COMMON, ...fighting('shield', 'slash', 'smash', 'stab'), ...SHIELDED, stand: ways('shield_idle') },
+  club: {
+    ...COMMON,
+    ...FENCING,
+    stand: ways('').flatMap((way) => ['club_a', 'club_b', 'club_c'].map((clip) => clip + way)),
+  },
+  axe: { ...COMMON, ...fighting('two', 'smash', 'slash', 'sweep', 'back'), stand: ways('axe_idle'), ...gait('axe_') },
   spear: {
     ...COMMON,
-    ...fighting('spear', 'stab', 'smash'),
-    stand: 'spear_idle',
-    run: 'spear_run',
+    ...fighting('spear', 'stab', 'thrust', 'smash', 'sweep'),
+    stand: ways('spear_idle'),
+    ...gait('spear_'),
     talk: 'staff_talk',
   },
   /** A spear in one hand and a shield on the other arm. */
   pike: {
     ...COMMON,
-    ...fighting('pike', 'stab'),
+    ...fighting('pike', 'stab', 'thrust'),
     ...SHIELDED,
-    stand: 'pike_idle',
-    run: 'pike_run',
+    stand: ways('pike_idle'),
+    ...gait('pike_'),
     talk: 'pike_idle',
   },
   /** A long staff in both hands: it is led like a spear. */
   staff: {
     ...COMMON,
-    ...fighting('spear', 'smash', 'stab'),
-    stand: 'staff_stand',
-    run: 'staff_run',
+    ...fighting('spear', 'smash', 'sweep', 'stab'),
+    stand: ways('staff_stand'),
+    ...gait('staff_'),
     talk: 'staff_talk',
   },
   /** A staff that does not strike: whoever knows magic fights with it. */
   mage: {
     ...COMMON,
     ...SPELLS,
-    stand: 'staff_stand',
-    run: 'staff_run',
-    parry: ['two_parry'],
+    stand: ways('staff_stand'),
+    ...gait('staff_'),
+    ...warding('spear'),
     talk: 'staff_talk',
   },
-  wand: { ...COMMON, stand: 'guard_stand', ready: 'one_ready', ...SPELLS },
+  wand: { ...COMMON, stand: ways('guard_stand').slice(0, 2), ready: 'one_ready', ...SPELLS },
   /** A weapon in the right hand, a staff in the left one. */
   pair: {
     ...COMMON,
-    ...fighting('pair', 'slash', 'stab'),
-    stand: 'pair_idle',
-    run: 'pair_run',
+    ...fighting('pair', 'slash', 'smash', 'stab'),
+    stand: ways('pair_idle'),
+    ...gait('pair_'),
     cast: 'pair_cast',
     great: 'pair_cast',
   },
-  /** A bow, which goes to the side when somebody comes near: then he fights with a knife. */
-  bow: { ...COMMON, ...fighting('pair', 'stab', 'slash'), stand: 'bow_idle', run: 'pair_run', shoot: 'bow_shot' },
+  /** A bow, which goes to the side when somebody comes near: then he strikes and wards off with a knife. */
+  bow: {
+    ...COMMON,
+    ...fighting('pair', 'stab', 'slash'),
+    ...warding('bow'),
+    stand: ways('bow_idle'),
+    ...gait('pair_'),
+    shoot: 'bow_shot',
+  },
+  /** A gun strikes like an axe when somebody comes near; `isAxeWork` tells in which movements. */
   aim: {
     ...COMMON,
-    ...struck('aim'),
-    parry: ['two_parry'],
-    stand: 'aim_idle',
-    run: 'aim_run',
-    strike: ['two_smash'],
+    ...fighting('two', 'smash', 'slash'),
+    stand: ways('aim_idle'),
+    ...gait('aim_'),
     shoot: 'aim_shot',
   },
   tube: {
     ...COMMON,
-    ...struck('tube'),
-    parry: ['two_parry'],
-    stand: 'tube_idle',
-    run: 'aim_run',
-    strike: ['two_smash'],
+    ...fighting('two', 'smash', 'slash'),
+    stand: ways('tube_idle'),
+    ...gait('aim_'),
     shoot: 'tube_shot',
   },
-  claw: { ...COMMON, stand: 'idle', strike: ['dead_claw'] },
+  claw: { ...COMMON, ...BARE, stand: ways('idle'), strike: ['dead_claw'] },
   dead: {
     ...COMMON,
     ...struck('dead'),
-    stand: 'dead_idle',
-    run: 'dead_run',
+    stand: ways('dead_idle'),
+    ...plods('dead_run'),
     strike: ['dead_claw'],
     parry: ['dead_hit'],
   },
   brute: {
     ...COMMON,
+    ...BARE,
     ...struck('brute'),
-    stand: 'brute_idle',
-    run: 'brute_run',
+    stand: ways('brute_idle'),
+    ...plods('brute_run'),
     strike: ['brute_swing', 'brute_slash'],
     death: 'brute_fall',
     flung: 'brute_fall',
@@ -137,7 +172,7 @@ const MANNERS = {
     ...COMMON,
     ...struck('hover'),
     stand: 'hover_idle',
-    run: 'hover_move',
+    ...plods('hover_move'),
     strike: ['hover_cast'],
     shoot: 'hover_cast',
     parry: ['hover_idle'],
@@ -185,7 +220,6 @@ MANNERS.warden = {
   cast: 'cast_big',
   parry: ['one_parry'],
   blown: 'one_reel',
-  death: 'fall_back',
 };
 MANNERS.lance = { ...MANNERS.rider, strike: ['ride_lance'], parry: ['ride_hit'] };
 /** An edge on a shaft as long as its bearer: who talks stands it beside him, hanging down it would go through him. */
@@ -193,6 +227,7 @@ MANNERS.halberd = { ...MANNERS.axe, talk: 'staff_talk' };
 /** A brute with a club, which lies on his shoulder. */
 MANNERS.maul = {
   ...MANNERS.brute,
+  ...warding('blade'),
   ...struck('maul'),
   stand: 'maul_ready',
   strike: ['maul_smash', 'maul_slash', 'maul_back'],
@@ -203,9 +238,10 @@ MANNERS.eater = { ...MANNERS.dead, strike: ['one_smash', 'one_back'] };
 /** Stands in a cart, also while it drives: he throws what he fights with, and there is no room to fall. */
 MANNERS.driver = {
   ...MANNERS.club,
+  ...STANDING,
   strike: ['one_smash'],
   shoot: 'one_smash',
-  run: 'club_a',
+  ...plods('club_a'),
   blown: 'one_reel',
   death: 'slump',
   flung: 'slump',
@@ -263,6 +299,9 @@ const DULL = [
   'shield_bone',
 ];
 
+/** Movements, and the blows among them also as they are when a ward stops them. */
+const withStopped = (clips) => clips.flatMap((clip) => [clip, `${clip}_met`]);
+
 /** What is only in the right hand in some movements: `drawn`, or as long as an arrow is on the string (extras.js). */
 const SIDE_ARMS = {
   bow: [
@@ -270,11 +309,14 @@ const SIDE_ARMS = {
       id: 'hunting_knife',
       hand: 'r',
       joint: 'sideArm',
-      drawn: Object.values(fighting('pair', 'stab', 'slash')).flat(),
+      drawn: withStopped(['ready', 'strike', 'parry', 'hit'].flatMap((role) => MANNERS.bow[role])),
     },
     { id: 'arrow', hand: 'r', joint: 'arrow' },
   ],
 };
+
+/** Whoever wards off a blow or is struck begins so long before it lands, seconds. */
+const ANSWERS = 0.2;
 
 /** From where a spell or a shot leaves in a movement: the open hand, the tip of the raised staff; else the right hand. */
 const SOURCES = {
@@ -289,13 +331,16 @@ const SOURCES = {
 /** Whether both hands hold the weapon in a movement of people. */
 export const isTwoHanded = (clip) => /^(axe|two|spear|aim|tube)_/.test(clip);
 
+/** Whether a movement was made for an axe and is also used with a gun. */
+export const isAxeWork = (clip) => clip.startsWith('two_');
+
 /** When somebody lies on the ground in a movement: at its 'start', at its 'end', or null; riders fall from their seat. */
 export const liesAt = (clip) =>
-  clip === 'rise' ? 'start' : /^(fall_back|fall_face|blown|brute_fall|hover_fall|death)$/.test(clip) ? 'end' : null;
+  clip === 'rise' ? 'start' : /^(blown|brute_fall|hover_fall|death|die_.*)$/.test(clip) ? 'end' : null;
 
 /** Whether the weapon goes across in a movement of people, not along its shaft: what is in front must hit. */
 export const isStroke = (clip) =>
-  /^(ride_strike|(one|shield|pair|two|maul|spear)_(slash|rise|back|smash|sweep))$/.test(clip);
+  /^(ride_strike|(one|blade|shield|pair|two|maul|spear)_(slash|rise|back|smash|sweep)(_met)?)$/.test(clip);
 
 /** The manner of a look (data/looks.json) worn by a figure of a family. */
 export function mannerOf(look, { family, manner }) {
@@ -354,18 +399,33 @@ export const isCaster = (manner) => CASTERS.includes(manner);
  */
 export function movesOf(manner, clips, below = null, isRobed = false) {
   const names = { ...MANNERS[manner] };
-  if (isRobed) names.death = [names.death].flat().filter((clip) => clip !== 'fall_face');
+  const isOnFace = (clip) => clips[clip]?.lies === 'face';
+  if (isRobed) names.death = [names.death].flat().filter((clip) => !isOnFace(clip));
   const move = (role, clip) => {
     const known = clips[clip] ? clip : [names.stand].flat()[0];
-    const { duration, loop, speed_mps: speed = 0, hit_s, loose_s, cast_s } = clips[known];
-    const at = hit_s ?? loose_s ?? cast_s ?? duration * 0.45;
+    const {
+      duration,
+      loop,
+      speed_mps: speed = 0,
+      hit_s,
+      loose_s,
+      cast_s,
+      line,
+      reach_m: reach,
+      long_m: length,
+      rate,
+    } = clips[known];
+    const isAnswer = role === 'parry' || role === 'hit';
+    const at = hit_s ?? loose_s ?? cast_s ?? (isAnswer ? ANSWERS : duration * 0.45);
     const made = { clip: known, duration, loop, speed, at, source: SOURCES[known] ?? 'r' };
+    Object.assign(made, line && { line, reach }, length && { length }, rate && { rate });
+    if (role === 'strike' && clips[`${known}_met`]) made.met = move('met', `${known}_met`);
     if (!below) return made;
     const under = below[BELOW[role]] ? BELOW[role] : 'idle';
     return { ...made, mount: under, stride: below[under].duration, speed: below[under].speed_mps ?? speed };
   };
   const roles = Object.keys(COMMON).concat('stand', 'ready', 'strike', 'shoot');
-  const own = ['ready', 'shoot']; // not everybody has these
+  const own = ['trot', 'ready', 'shoot']; // not everybody has these
   const moves = Object.fromEntries(
     roles
       .filter((role) => names[role] || !own.includes(role))

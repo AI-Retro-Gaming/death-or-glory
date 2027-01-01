@@ -55,6 +55,10 @@ export class Body {
     this.family = outfit.family;
     this.size = wear.size;
     this.height = outfit.model.height * wear.size;
+    /** How far what he has in his right hand reaches beyond it, metres when he is of the usual size. */
+    this.weapon = outfit.model.held?.r.reach;
+    /** Whether he wards blows off with a shield. */
+    this.isShielded = outfit.model.isShielded;
     this.#hover = outfit.hover;
     this.#copy = crowd.add(outfit.model, wear);
     this.#hips = outfit.model.poses.bone('hips');
@@ -71,9 +75,9 @@ export class Body {
     return !!this.#mount;
   }
 
-  /** Walking speed of the run as it is animated, metres per second. */
-  get stride() {
-    return (this.moves.run[0].speed || 5) * this.size;
+  /** How far he gets with two steps of a way to run, metres. */
+  stride({ speed, duration }) {
+    return (speed || 5) * duration * this.size;
   }
 
   set shown(on) {
@@ -99,11 +103,25 @@ export class Body {
 
   /** Where a hand is, 'r' or 'l', the 'tip' of the weapon in the right one or the 'staff' in the left; without hands the chest. */
   source(name, out) {
-    const { poses, reach } = this.#copy.model;
     const hand = name === 'l' || name === 'staff' ? 'l' : 'r';
-    const joint = poses.sockets[`hand_socket_${hand}`];
+    const { joint, reach } = this.#copy.model.held[hand];
     if (joint === undefined) return this.chest(out);
-    return this.#copy.joint(joint, out, name === hand ? 0 : reach[hand]);
+    return this.#copy.joint(joint, out, name === hand ? 0 : reach);
+  }
+
+  /**
+   * Where what he holds is at the moment of a movement: places on it, seen from his own place, x to his left, z ahead,
+   * metres; his fist when there is nothing in those hands.
+   * @param {object} move one of moves
+   * @param {('r' | 'l')[]} [hands]
+   */
+  holds(move, hands = ['r', 'l']) {
+    const { poses, held } = this.#copy.model;
+    const row = poses.row(move, move.at);
+    const find = (hand) => (place) =>
+      poses.carry(held[hand].joint, row, place, new THREE.Vector3()).multiplyScalar(this.size);
+    const found = hands.flatMap((hand) => held[hand].places.map(find(hand)));
+    return found.length ? found : [find(hands[0])(new THREE.Vector3())];
   }
 
   chest(out) {
@@ -169,13 +187,11 @@ export class Body {
 
   /** Two points along a part, or along what its hand holds, when that is longer; null when it is as wide as long. */
   #endsOf(part, copy) {
-    const { parts, poses, reach } = copy.model;
+    const { parts, held } = copy.model;
     const { joint, cut, tip } = parts.known[part];
-    const hand = HANDS[part];
-    if (reach[hand] > LONG) {
-      const socket = poses.sockets[`hand_socket_${hand}`];
-      return [0, reach[hand]].map((along) => copy.joint(socket, new THREE.Vector3(), along));
-    }
+    const thing = held[HANDS[part]];
+    if (thing?.reach > LONG)
+      return [0, thing.reach].map((along) => copy.joint(thing.joint, new THREE.Vector3(), along));
     return tip && [{ joint, at: cut }, tip].map((place) => copy.spot(place, new THREE.Vector3()));
   }
 

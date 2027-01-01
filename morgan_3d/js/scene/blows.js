@@ -1,12 +1,15 @@
 import * as THREE from 'three';
 import { harmOfShot } from '../effects/shots.js';
+import { meetingOf } from '../figures/exchange.js';
 import { direction } from './wounds.js';
 
 const HEAVY = 2.2;
-/** How many of the blows between two who hold steel meet it. */
-const PARRIED = 0.55;
+/** How many of the blows that nobody wards off meet steel, when both hold it. */
+const GLANCES = 0.2;
 /** How far behind a man a shot comes down that goes past him, metres. */
 const PAST = 1.8;
+/** From the middle of a chest to the skin, as a part of his height. */
+const DEEP = 0.12;
 const spread = (width) => (Math.random() - 0.5) * width;
 
 /** What a fight leaves behind: sparks, dust and wounds where blows land, shots, the number of the lost, and its sounds. */
@@ -36,19 +39,20 @@ export class Blows {
     this.#wounds = wounds;
   }
 
-  /** A blow of one man at another lands after `late` seconds. */
-  clash(man, foe, late) {
-    const at = foe.body.chest(new THREE.Vector3());
-    const from = man.body.chest(new THREE.Vector3());
-    at.lerp(from, 0.38);
-    at.y += spread(0.5);
-    this.#harm(man, foe);
-    const { heavy } = foe.hurt;
-    const isParried = man.body.steel && foe.body.steel && Math.random() < PARRIED;
-    if (isParried) this.#effects.clash(at, { heavy, late });
-    else this.#wounds.strike(man, foe, at, { ...foe.hurt, late });
-    if (heavy) this.#effects.dust(foe.x, foe.z, { count: 5, size: 0.7, late });
-    void this.#sounds.make('clash', at, { ...this.#voice(man, 'clash'), of: foe.party?.look }, late);
+  /**
+   * A blow of one man at another lands after `late` seconds, wherever the two stand by then.
+   * @param {{ blow?: object, ward?: object | null }} [how] with what, and how it is warded off (figures/exchange.js)
+   */
+  async clash(man, foe, late, { blow = {}, ward = null } = {}) {
+    const isStopped = !!ward || (man.body.steel && foe.body.steel && Math.random() < GLANCES);
+    this.#harm(man, foe, blow.line);
+    const { hurt } = foe;
+    if (late > 0) await this.#clock.wait(late);
+    const at = this.#where(man, foe, isStopped, ward && meetingOf(blow, foe, man));
+    if (!isStopped) this.#wounds.strike(man, foe, at, hurt);
+    else if (man.body.steel && foe.body.steel) this.#effects.clash(at, { heavy: hurt.heavy });
+    if (hurt.heavy) this.#effects.dust(foe.x, foe.z, { count: 5, size: 0.7 });
+    void this.#sounds.make('clash', at, { ...this.#voice(man, 'clash'), of: foe.party?.look });
   }
 
   /**
@@ -89,9 +93,26 @@ export class Blows {
     this.#wounds.hurt(man);
   }
 
-  /** What the weapon of one does to another. */
-  #harm(man, foe) {
+  /** Where a blow is seen to land: where the weapons meet, between the two, or on the skin of the one it hits. */
+  #where(man, foe, isStopped, meeting) {
+    const at = foe.body.chest(new THREE.Vector3());
+    if (meeting) return at.copy(meeting);
+    const from = man.body.chest(new THREE.Vector3());
+    if (isStopped) at.lerp(from, 0.38);
+    else
+      at.add(
+        from
+          .sub(at)
+          .setY(0)
+          .setLength(foe.body.height * DEEP),
+      );
+    return at.setY(at.y + spread(0.5));
+  }
+
+  /** What the weapon of one does to another, and on which line it comes. */
+  #harm(man, foe, line) {
     foe.hurt = { way: direction(man, foe), harm: man.body.harm, heavy: man.body.height > HEAVY };
+    if (line) foe.hurt.line = line;
   }
 
   #cry(man, late) {

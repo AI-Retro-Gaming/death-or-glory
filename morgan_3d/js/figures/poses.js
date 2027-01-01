@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { STRAP } from './strap.js';
 
 /**
  * The movements of one figure as a picture for the graphics card: a row per moment, three points (the upper rows of a
@@ -6,16 +7,17 @@ import * as THREE from 'three';
  * body. A movement gets its rows when it is used for the first time.
  */
 
-/** So many moments of a second are kept: of what goes on and on, and of what happens once and fast. */
-const MOMENTS = { loop: 24, once: 32 };
+/** So many moments of a second are kept: of what goes on and on, of a loop longer than CALM seconds, and of what happens once and fast. */
+const MOMENTS = { loop: 24, calm: 12, once: 32 };
+const CALM = 5;
 /** The ground is out of reach of the cloth in this movement. */
 const DEEP = -99;
-const SOCKETS = ['hand_socket_r', 'hand_socket_l', 'seat'];
+const SOCKETS = ['hand_socket_r', 'hand_socket_l', STRAP, 'seat'];
 
 export class Poses {
   /** The picture, as a uniform: it is replaced when more movements need room. */
   texture = { value: null };
-  /** Joint numbers of the places where something is held: right hand, left hand, saddle, and those of extras.js. */
+  /** Joint numbers of the places where something is held: right hand, left hand, forearm with a shield, saddle, and those of extras.js. */
   sockets = {};
   /** Corrects what does not suit this figure in a movement (fit.js), if it holds something. */
   fit = null;
@@ -107,7 +109,8 @@ export class Poses {
   #bake(name, loop) {
     const clip = this.#clips.get(name);
     if (!clip) throw new Error(`No movement "${name}"`);
-    const steps = Math.max(2, Math.ceil(clip.duration * (loop ? MOMENTS.loop : MOMENTS.once)));
+    const pace = !loop ? MOMENTS.once : clip.duration > CALM ? MOMENTS.calm : MOMENTS.loop;
+    const steps = Math.max(2, Math.ceil(clip.duration * pace));
     const range = [this.#used, steps];
     this.#ranges.set(name, range);
     this.#reserve(this.#used + steps + 1);

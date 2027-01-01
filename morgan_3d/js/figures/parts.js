@@ -4,7 +4,7 @@ import * as THREE from 'three';
 const HAND = (side) => ['forearm', 'hand', ...['f_index', 'f_middle', 'f_pinky', 'f_ring', 'thumb'].flatMap((finger) => [1, 2, 3].map((n) => `${finger}_0${n}`))].map((name) => `${name}_${side}`); // prettier-ignore
 const HEAD = ['neck', 'head_joint'];
 const RIGHT = [...HAND('R'), 'hand_socket_r', 'sideArm', 'arrow', 'sleeve_R'];
-const LEFT = [...HAND('L'), 'hand_socket_l', 'string', 'sleeve_L'];
+const LEFT = [...HAND('L'), 'hand_socket_l', 'strap', 'string', 'sleeve_L'];
 const LEG = (side) => ['shin', 'foot', 'toe'].map((name) => `${name}_${side}`);
 const ARMS = ['shoulder_R', 'upper_arm_R', ...RIGHT, 'shoulder_L', 'upper_arm_L', ...LEFT];
 const PARTS = {

@@ -250,7 +250,8 @@
     "pupil_rank": 2,
     "onward": 0,
     "last_blow": 0,
-    "shielded": 9
+    "shielded": 9,
+    "joint": 1
    },
    {
     "foe_leader": 30.3459,
@@ -284,7 +285,8 @@
     "pupil_rank": 2,
     "onward": 0,
     "last_blow": 0,
-    "shielded": 9
+    "shielded": 9,
+    "joint": 1
    },
    {
     "foe_leader": 16.5439,
@@ -318,7 +320,8 @@
     "pupil_rank": 2,
     "onward": 0,
     "last_blow": 0,
-    "shielded": 9
+    "shielded": 9,
+    "joint": 1
    }
   ],
   "4": [

@@ -5,6 +5,8 @@ const END = 0.6;
 /** So long before a stroke lands its way counts, seconds; what is slower than this share of the fastest does not. */
 const WAY = 0.25;
 const SLOW = 0.35;
+/** A way that turns off by more than this from one moment to the next is another one, radians. */
+const SHARP = 0.9;
 /** When the weapon begins to turn and has turned, before the stroke lands; how long it stays so and takes to turn back. */
 const TURN = { from: 0.3, to: 0.14, stays: 0.04, back: 0.35 };
 
@@ -22,17 +24,22 @@ function wayBetween(a, b) {
   return { speed: Math.hypot(x, z), angle: Math.atan2(x, z) };
 }
 
-/** The angles of the ways that count, { at: seconds, angle }, each less than half a turn from the one before. */
+/**
+ * The angles of the ways that count, { at: seconds, angle }, each less than half a turn from the one before: back from
+ * where the stroke lands to where it set out. What turns off more sharply belongs to the backswing.
+ */
 function waysOf(hands, { hit, step }) {
-  const ways = hands.slice(1).map((hand, i) => ({ at: (i + 0.5) * step, ...wayBetween(hands[i], hand) }));
-  const near = ways.filter(({ at }) => at > hit - WAY && at < hit + step / 2);
+  const all = hands.slice(1).map((hand, i) => ({ at: (i + 0.5) * step, ...wayBetween(hands[i], hand) }));
+  const near = all.filter(({ at }) => at > hit - WAY && at < hit);
   const fastest = Math.max(...near.map(({ speed }) => speed));
-  const counted = near.filter(({ speed }) => speed > SLOW * fastest);
-  let last = 0;
-  return counted.map(({ at, angle }) => {
-    last += Math.atan2(Math.sin(angle - last), Math.cos(angle - last));
-    return { at, angle: last };
-  });
+  const ways = [];
+  for (const { at, angle } of near.filter(({ speed }) => speed > SLOW * fastest).reverse()) {
+    const last = ways[0]?.angle ?? 0;
+    const turn = Math.atan2(Math.sin(angle - last), Math.cos(angle - last));
+    if (ways.length && Math.abs(turn) > SHARP) break;
+    ways.unshift({ at, angle: last + turn });
+  }
+  return ways;
 }
 
 function between(ways, time) {

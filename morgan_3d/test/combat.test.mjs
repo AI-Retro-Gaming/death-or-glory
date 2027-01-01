@@ -21,7 +21,7 @@ function setUp(men = 1) {
   const note = (name) => (what) => notes.push(what === undefined ? name : `${name} ${what}`);
   const recruit = () => ({
     body: { height: 1.8 },
-    moves: {},
+    moves: { strike: [] },
     jumpTo: ({ x, z }) => ({ x, z }),
     height: () => 0,
     step() {},

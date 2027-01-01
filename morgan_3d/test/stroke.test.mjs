@@ -38,6 +38,21 @@ test('a weapon turns only for the stroke, and not at all when its front leads an
   for (const turn of turnsOf(swing([1, 0, 0]), { hit: HIT, step: STEP })) assert.ok(Math.abs(turn) < 0.02);
 });
 
+test('a blow that is stopped and bounces off does not turn the weapon round', () => {
+  for (const axis of [
+    [0, 0, 1],
+    [0.3, 0, 1],
+    [-0.5, 0, 1],
+  ]) {
+    // prettier-ignore
+    const hands = swing(axis);
+    const stopped = hands.map((hand, i) => (i * STEP <= HIT ? hand : hands[2 * Math.round(HIT / STEP) - i]));
+    const between = { hit: HIT + 0.3 * STEP, step: STEP };
+    const most = Math.max(...turnsOf(stopped, between).map(Math.abs));
+    assert.ok(most < 2.2, `${THREE.MathUtils.radToDeg(most).toFixed(0)} degrees`);
+  }
+});
+
 const objects = new URL('../assets/objects/', import.meta.url);
 
 /** How far a thing reaches behind the hand and before it, metres: [least z, greatest z]. */

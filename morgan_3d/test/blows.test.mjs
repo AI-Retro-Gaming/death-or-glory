@@ -17,9 +17,10 @@ function one(name, more = {}) {
   const look = looks[name];
   const figure = figures[look.figure];
   const place = (out) => out.set(0, 1.2, 0);
-  const man = { x: 0, z: 0, party: { look: name }, lost: [], stains: {}, ...more };
+  const man = { x: 0, z: 0, height: () => 0, party: { look: name }, lost: [], stains: {}, ...more };
   man.body = {
     height: 1.8,
+    size: 0.9,
     steel: hasSteel(look),
     harm: harmOf(look, mannerOf(look, figure)),
     blood: figure.blood ?? 'red',
@@ -64,15 +65,49 @@ function struck(man, foe) {
 /** What so many lose who die of a kind of harm. */
 function lost(harm, more) {
   const { wounds } = open();
-  const men = Array.from({ length: 120 }, () => one('oa0', { hurt: { way: { x: 1, z: 0 }, harm }, ...more }));
+  const men = Array.from({ length: 1000 }, () => one('oa0', { hurt: { way: { x: 1, z: 0 }, harm }, ...more }));
   men.forEach((man) => wounds.die(man));
   return men.map((man) => man.lost);
 }
+
+test('a blow that gets through draws blood from his skin, however far away the other one stands', () => {
+  const { blows, seen } = open();
+  const [man, foe] = [one('ol0', { z: 2 }), one('ol12')];
+  man.body.chest = (out) => out.set(0, 1.2, 2);
+  for (let i = 0; i < 20; i++) blows.clash(man, foe, 0);
+  for (const [kind, at] of seen) assert.ok(kind === 'hit' && at.z > 0.1 && at.z < 0.3, `${kind} at ${at.z}`);
+});
 
 test('sparks fly only where steel meets steel', () => {
   assert.deepEqual(struck('ol0', 'ol18'), ['hit', 'sparks'], 'a sword and an axe');
   assert.deepEqual(struck('ol0', 'ol12'), ['hit'], 'a sword and the staff of a magician');
   assert.deepEqual(struck('ol24', 'ol0'), ['hit'], 'the knife of an archer');
+});
+
+test('a blow that is warded off draws no blood, and steel rings where the weapons meet', () => {
+  const ward = { line: 'left' };
+  const { blows, seen } = open();
+  const foe = one('oa0', { z: 2, height: () => 3 });
+  const blow = { line: 'left', meets: [0.5, 1.4, 0.7] };
+  for (let i = 0; i < 20; i++) blows.clash(one('ol0'), foe, 0, { blow, ward });
+  assert.deepEqual([...new Set(seen.map(([kind]) => kind))], ['sparks']);
+  const [[, { x, y, z }]] = seen;
+  const { size } = foe.body;
+  for (const [a, b] of [[x, -0.5 * size], [y, 3 + 1.4 * size], [z, 2 - 0.7 * size]]) assert.ok(Math.abs(a - b) < 1e-9); // prettier-ignore
+  const { blows: others, kinds } = open();
+  for (let i = 0; i < 20; i++) others.clash(one('ol0'), one('ol12'), 0, { blow, ward });
+  assert.deepEqual(kinds(), [], 'a staff only stops it');
+});
+
+test('who still walks when a blow is begun has the sparks where he stands when it lands', async () => {
+  const { blows, seen, wait } = open();
+  const [man, foe] = [one('ol0'), one('oa0', { z: 5 })];
+  void blows.clash(man, foe, 0.4, { blow: { meets: [0, 1.4, 0.7] }, ward: {} });
+  foe.z = 2;
+  await wait(0.2);
+  assert.equal(seen.length, 0, 'not before it lands');
+  await wait(0.4);
+  assert.ok(Math.abs(seen[0][1].z - (2 - 0.7 * foe.body.size)) < 1e-9);
 });
 
 test('a blow that lands draws the blood of who is struck, and it sticks to both', () => {
