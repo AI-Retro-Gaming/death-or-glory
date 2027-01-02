@@ -4,6 +4,16 @@ const stone = ['wall', 'round tower', 'square tower', 'gate', 'door', 'masonry',
 const join = (a, b) => a === b || (stone.includes(a) && stone.includes(b)) || (a === 'bulkhead' && b === 'stairs');
 export const isWall = (id) => stone.includes(id) || ['fence', 'palisade', 'bridge', 'plank', 'bulkhead'].includes(id);
 
+/** So high stands a throne at the end of a flight of steps, metres. */
+export const THRONE = 1.2;
+
+/** Which way a throne looks down the steps that lead up to it: 1 to the south, -1 to the north, 0 when there are none. */
+export const stepsOf = (w, x, z) =>
+  [1, -1].find((dz) => {
+    const { thing, rise = 'north' } = cell(w, x, z + dz) ?? {};
+    return thing === 'stairs' && rise === (dz > 0 ? 'north' : 'south');
+  }) ?? 0;
+
 export function wall(w, c, x, z, i, stand) {
   const id = c.thing,
     tower = id.endsWith('tower');
@@ -41,7 +51,8 @@ export function wall(w, c, x, z, i, stand) {
   } else if (fence) {
     h = id === 'palisade' ? 1.9 : 1.12;
   } else if (stairs) {
-    h = w.kind === 'ships' ? 2 : w.closed ? 1.6 : 2.4;
+    const leadsToThrone = cell(w, x, z + (c.rise === 'south' ? 1 : -1))?.thing === 'throne';
+    h = leadsToThrone ? THRONE : w.kind === 'ships' ? 2 : w.closed ? 1.6 : 2.4;
     y = w.kind === 'ships' ? (w.decks[i] > 3 ? 3.2 : 1.2) : 0;
     stand.y = y + h / 2;
     stand.surface = 'stairs';

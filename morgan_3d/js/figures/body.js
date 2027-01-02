@@ -13,6 +13,7 @@ const LIGHT = 0.11;
 /** The hands by the arms that end in them; what reaches farther out of one than so many metres decides how it lies. */
 const HANDS = { right: 'r', left: 'l' };
 const LONG = 0.35;
+const UP = new THREE.Vector3(0, 1, 0);
 const spread = (width) => (Math.random() * 2 - 1) * width;
 
 /** One man as he is seen: himself with his weapon, the animal under him, floating or walking. */
@@ -57,6 +58,12 @@ export class Body {
     this.height = outfit.model.height * wear.size;
     /** How far what he has in his right hand reaches beyond it, metres when he is of the usual size. */
     this.weapon = outfit.model.held?.r.reach;
+    /** So far to the left of the enemy he looks in a fight because of the animal under him, radians. */
+    this.veer = outfit.veer ?? 0;
+    /** Where blows have to reach him: 'high' above the ground, 'low' near it, or null for whoever is as tall as a man. */
+    this.level = outfit.level ?? null;
+    /** So far before his place his body begins, metres: a beast is long. */
+    this.front = (outfit.front ?? 0) * wear.size;
     /** Whether he wards blows off with a shield. */
     this.isShielded = outfit.model.isShielded;
     this.#hover = outfit.hover;
@@ -110,16 +117,23 @@ export class Body {
   }
 
   /**
-   * Where what he holds is at the moment of a movement: places on it, seen from his own place, x to his left, z ahead,
-   * metres; his fist when there is nothing in those hands.
+   * Where what he holds is at the moment of a movement: places on it, seen from his own place while he looks at the enemy,
+   * x to his left, z ahead, metres; his fist when there is nothing in those hands.
    * @param {object} move one of moves
    * @param {('r' | 'l')[]} [hands]
    */
   holds(move, hands = ['r', 'l']) {
     const { poses, held } = this.#copy.model;
     const row = poses.row(move, move.at);
+    const saddle = this.#mount ? this.#saddleIn(move) : new THREE.Vector3();
+    const floats = new THREE.Vector3(0, this.#hover, 0);
     const find = (hand) => (place) =>
-      poses.carry(held[hand].joint, row, place, new THREE.Vector3()).multiplyScalar(this.size);
+      poses
+        .carry(held[hand].joint, row, place, new THREE.Vector3())
+        .add(saddle)
+        .multiplyScalar(this.size)
+        .applyAxisAngle(UP, this.veer)
+        .add(floats);
     const found = hands.flatMap((hand) => held[hand].places.map(find(hand)));
     return found.length ? found : [find(hands[0])(new THREE.Vector3())];
   }
@@ -128,11 +142,38 @@ export class Body {
     return out.copy(this.#copy.position).setY(this.#at(this.#sits ? 0.45 * this.size : this.height * 0.68));
   }
 
-  /** Where he bleeds: the heart, or where a part of him was. */
-  wound(out, part = null) {
+  /** Where he bleeds: where he was struck, see struck(), or where a part of him was; the heart if nothing is known. */
+  wound(out, part = null, place = null) {
     const { parts } = this.#copy.model;
     const { joint, cut } = parts.known[part] ?? {};
-    return this.#copy.spot(part ? { joint, at: cut } : parts.heart, out);
+    return this.#copy.spot(part ? { joint, at: cut } : (place ?? parts.heart), out);
+  }
+
+  /** What he strikes with, where it is now: places along his weapon, his fist, or the part of a beast that comes forward. */
+  edges(move) {
+    const { held, parts } = this.#copy.model;
+    const { joint, places } = held[move.source === 'l' ? 'l' : 'r'];
+    if (joint === undefined) return [this.#copy.spot(this.#foremost(parts.places, move), new THREE.Vector3())];
+    const along = move.source !== 'l' && places.length ? places.map(({ y }) => y) : [0];
+    return along.map((metres) => this.#copy.joint(joint, new THREE.Vector3(), metres));
+  }
+
+  /**
+   * Where something that strikes him now is nearest to him.
+   * @param {THREE.Vector3[]} edges see edges()
+   * @returns {{ place: { joint: number, at: THREE.Vector3, region: string }, at: THREE.Vector3, edge: THREE.Vector3 }}
+   *   the place of his body, where it is in the world, and what is nearest to it
+   */
+  struck(edges) {
+    const near = { far: Infinity };
+    for (const place of this.#copy.model.parts.aims) {
+      const at = this.#copy.spot(place, new THREE.Vector3());
+      for (const edge of edges) {
+        const far = at.distanceTo(edge);
+        if (far < near.far) Object.assign(near, { far, place, at, edge });
+      }
+    }
+    return near;
   }
 
   /** Any place of his body. */
@@ -222,7 +263,7 @@ export class Body {
   #ride(parts) {
     const mount = this.#mount;
     mount.position.copy(this.#place);
-    mount.show(parts.map(([move, time, weight]) => [this.#below(move), (time / move.duration) * move.stride, weight]));
+    mount.show(parts.map(([move, time, weight]) => [this.#below(move), this.#beneath(move, time), weight]));
     const { seat } = mount.model.poses.sockets;
     if (!this.#fall || !this.#sits) {
       mount.joint(seat, this.#saddle);
@@ -236,7 +277,33 @@ export class Body {
     this.#copy.position.add(this.#saddle).setY(this.#place.y + y);
   }
 
+  /** Which place of a beast strikes in a movement: it is in front then, and farther than when the beast stands. */
+  #foremost(places, move) {
+    const { poses } = this.#copy.model;
+    const [then, still] = [poses.row(move, move.at), poses.row(this.moves.stand[0], 0)];
+    const ahead = ({ joint, at }, row) => poses.carry(joint, row, at, new THREE.Vector3()).z;
+    const comes = places.map((place) => 2 * ahead(place, then) - ahead(place, still));
+    return places[comes.indexOf(Math.max(...comes))];
+  }
+
+  /** The saddle at the moment of a movement, seen from the animal's place. */
+  #saddleIn(move) {
+    const { poses } = this.#mount.model;
+    return poses.point(
+      poses.sockets.seat,
+      poses.row(this.#below(move), this.#beneath(move, move.at)),
+      new THREE.Vector3(),
+    );
+  }
+
   #below(move) {
     return { clip: move.mount, duration: move.stride, loop: move.loop };
+  }
+
+  /** How far the animal is in its movement: it goes along with a gait, and has the moment of a blow together with its rider. */
+  #beneath({ duration, stride, loop, speed, at, beat }, time) {
+    if (loop && !speed) return time;
+    if (loop || beat === null) return (time / duration) * stride;
+    return time < at ? (time / at) * beat : beat + ((time - at) / (duration - at)) * (stride - beat);
   }
 }

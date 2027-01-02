@@ -66,7 +66,7 @@ export class Combat {
 
   async #stage(report, course, sides) {
     await this.#darken();
-    const bout = this.#open(report, course, sides);
+    const { bout, place } = this.#open(report, course, sides);
     this.#hud().veil(false);
     const { battle } = this.#hud();
     const isOver = () => {
@@ -76,7 +76,7 @@ export class Combat {
     await this.#clock.until(isOver, LONGEST);
     battle.count(course.strengths.at(-1).slice(1));
     await this.#darken();
-    this.#close(bout);
+    this.#close(bout, place);
     this.#hud().veil(false);
   }
 
@@ -96,17 +96,18 @@ export class Combat {
     camera.shoot(this.#view(place), true);
     hud.hush(true);
     hud.battle.show(this.#about(report.left), this.#about(report.right), bout.strengths);
-    return bout;
+    return { bout, place };
   }
 
   /** The battlefield is again as it was. */
-  #close(bout) {
+  #close(bout, place) {
     const { theatre, camera, field } = this.#screen;
     const hud = this.#hud();
     hud.battle.hide();
     hud.hush(false);
     theatre.interlude = null;
     bout.leave();
+    place.leave();
     field.isMarked = true;
     camera.release(true);
   }

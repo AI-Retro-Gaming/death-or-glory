@@ -1,4 +1,5 @@
 import { plan } from './plan.js';
+import { terrace } from './terrace.js';
 import { batches } from './batches.js';
 
 function standing(world, x, z) {
@@ -23,6 +24,7 @@ export function townFor(stage, stocks, material, initial, layout) {
     closed = false,
     occupied = new Set();
   const lights = layout.lights;
+  const terraces = new Set();
   material.userData.cut.value = initial.kind === 'dungeon' ? 1 : 0;
   return {
     lights,
@@ -45,7 +47,9 @@ export function townFor(stage, stocks, material, initial, layout) {
     },
     /** Advance screen-space detail and occupancy fades before the frame. */
     update(eye, zoom) {
-      if (!closed) drawn.update(eye, zoom);
+      if (closed) return;
+      drawn.update(eye, zoom);
+      for (const built of terraces) built.update(eye, zoom);
     },
     /** Use one-based tile keys such as "3,5". */
     occupy(cells) {
@@ -64,10 +68,18 @@ export function townFor(stage, stocks, material, initial, layout) {
     boxes() {
       return drawn.boxes();
     },
+    /** Build a stage for a fight on a wall or a tower, see terrace.js. Returns what takes it down again. */
+    raise(where) {
+      const built = batches(terrace(where), stage, material, stocks.parts, world);
+      terraces.add(built);
+      return () => terraces.delete(built) && built.dispose();
+    },
     /** Detach both render and shadow geometry. Library assets remain reusable. */
     dispose() {
       if (closed) return;
       closed = true;
+      for (const built of terraces) built.dispose();
+      terraces.clear();
       drawn.dispose();
       lights.length = 0;
     },

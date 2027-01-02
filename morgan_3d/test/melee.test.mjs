@@ -8,7 +8,7 @@ const STEP = 0.05;
 const move = (at) => ({ at, duration: at + 0.6 });
 
 class Man {
-  body = { height: 1.8, size: 1 };
+  body = { height: 1.8, size: 1, front: 0 };
   moves = { strike: [move(0.4)], parry: [move(0.2)], hit: [move(0.1)], shoot: [move(0.5)] };
   way = [];
   isDead = false;

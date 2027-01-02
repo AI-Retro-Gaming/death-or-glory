@@ -60,24 +60,80 @@ test('whoever wears a robe falls on his back', () => {
   const falls = (manner, isRobed) => movesOf(manner, clips, null, isRobed).death.map(({ clip }) => clip);
   for (const name of ['sword', 'axe', 'mage']) {
     const [all, robed] = [false, true].map((isRobed) => falls(name, isRobed));
-    assert.deepEqual(all.filter((clip) => !robed.includes(clip)), ['die_high', 'die_high_b'], name); // prettier-ignore
+    const gone = all.filter((clip) => !robed.includes(clip));
+    assert.deepEqual(gone, ['die_high', 'die_high_m', 'die_high_b', 'die_high_b_m'], name);
   }
 });
+
+test('whoever falls does not change his feet first', () => {
+  const foot = (clip) => (/_m$|^shield_ready$/.test(clip) ? 'left' : /^die_|^blade_ready$/.test(clip) ? 'right' : null);
+  const clips = new Proxy({}, { get: (_, clip) => ({ duration: 1, loop: true, foot: foot(clip) }) });
+  for (const [name, side] of [
+    ['sword', 'right'],
+    ['shield', 'left'],
+  ])
+    // prettier-ignore
+    for (const role of ['death', 'flung']) {
+      const falls = movesOf(name, clips)[role].map(({ clip }) => clip);
+      assert.ok(falls.length > 1 && falls.every((clip) => foot(clip) === side), `${name} ${role}`);
+    }
+});
+
+const SPELL = /^(mage|hover|warden|cart)_(bolt|tip|storm|throw)$/;
 
 test('whoever knows magic fights with it, and nobody else', () => {
   const clips = new Proxy({}, { get: () => ({ duration: 1, loop: true }) });
   const shot = (name) => shotOf(looks[name], manner(name));
   const strike = (name) => movesOf(manner(name), clips).strike[0].clip;
   for (const name of ['ol6', 'ol7', 'ol8', 'ol9', 'ol12', 'ol16', 'el13', 'el18', 'el29', 'el43']) {
-    assert.match(strike(name), /cast/, name);
+    assert.match(strike(name), SPELL, name);
     assert.equal(shot(name), 'spark', name);
   }
   for (const name of ['ol11', 'ol34', 'el50']) assert.equal(shot(name), 'flame', name);
   // the warlord and the madman have a staff in the left hand but no magic; monks fight with theirs
   for (const name of ['ol0', 'ol10', 'ol19', 'oa16']) {
-    assert.doesNotMatch(strike(name), /cast/, name);
+    assert.doesNotMatch(strike(name), SPELL, name);
     assert.equal(shot(name), null, name);
   }
+});
+
+test('bows, crossbows, guns and cannons each have their own shot', () => {
+  const shots = { oa1: 'arrow', oa32: 'fire', oa5: 'bolt', ea13: 'bolt', oa15: 'bullet', oa10: 'ball', ea32: 'flame' };
+  for (const [name, shot] of Object.entries(shots)) assert.equal(shotOf(looks[name], manner(name)), shot, name);
+  for (const look of Object.values(looks)) assert.ok(!look.gun || shotOf(look, 'aim'), look.gun);
+});
+
+test('a mage stands, wards off and is struck as he holds his staff', () => {
+  const clips = new Proxy({}, { get: () => ({ duration: 1, loop: true }) });
+  for (const [name, kind] of Object.entries({ ol9: 'mage', ol15: 'hover', ol34: 'warden' })) {
+    const moves = movesOf(manner(name), clips);
+    for (const role of ['ready', 'strike', 'shoot', 'parry', 'hit'])
+      for (const { clip } of moves[role]) assert.ok(clip.startsWith(`${kind}_`), `${name} ${role}: ${clip}`);
+    assert.equal(moves.parry.length, 4, 'a ward for each line');
+  }
+  const { parry } = movesOf(manner('ol7'), clips);
+  assert.ok(!parry.some(({ clip }) => clip.includes('ward')), 'a wand stops no blade');
+});
+
+test('whoever drives a cart throws from it and ducks behind its boards, and the cart feels it', () => {
+  const clips = new Proxy({}, { get: () => ({ duration: 1, loop: true }) });
+  const { shoot, parry, strikeHigh, strikeLow } = movesOf(manner('ol11'), clips, clips);
+  assert.deepEqual(
+    [shoot, parry].map(([{ clip, mount }]) => [clip, mount]),
+    [
+      ['cart_throw', 'press'],
+      ['cart_duck', 'brace'],
+    ],
+  );
+  assert.equal(strikeHigh ?? strikeLow, undefined, 'he throws at everybody alike');
+});
+
+test('a spell leaves from where its movement says', () => {
+  const known = { mage_bolt: { duration: 2, cast_s: 0.6, hand: 'l' } };
+  const clips = new Proxy(known, { get: (own, clip) => own[clip] ?? { duration: 2 } });
+  const [bolt, tip] = movesOf('mage', clips).strike;
+  assert.deepEqual([bolt.source, bolt.at], ['l', 0.6]);
+  assert.equal(tip.source, 'r');
 });
 
 test('an archer has a knife for whoever comes near, and an arrow for the others', () => {

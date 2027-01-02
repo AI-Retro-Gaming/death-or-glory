@@ -217,11 +217,14 @@ func _test_defeat(m: Node) -> void:
 	print("--- A lost mission")
 	var eng: DogEngine = m.dog_engine
 	m.watch.start()
+	var style: int = eng.state.style
+	chk(style != 0 and not m.watch.info()["note"].is_empty(), "the player has his own way in this campaign, and the bar names it: %s" % m.watch.info()["note"])
 	eng.levels.lose("test")
 	m.check_end()
 	chk(m.session.flow_state == Session.FLOW_DEFEAT, "the defeat is shown")
 	chk(await _until(func() -> bool: return m.session.flow_state == Session.FLOW_RECRUIT), "the mission begins again")
 	chk(eng.state.level == 1 and eng.state.mustering, "as it was before it")
+	chk(eng.state.style == style, "and he goes on in the same way")
 	var first := eng.state.rng.state
 	m.saveload.load_level_start(1)
 	chk(eng.state.rng.state != first, "with other dice")

@@ -1,4 +1,4 @@
-import { NEAR, exchange, inTime, isBusy, reachOf } from './exchange.js';
+import { NEAR, exchange, failing, inTime, isBusy, reachOf } from './exchange.js';
 
 /**
  * A fight as the battle screen shows it: two parties run at each other from the sides, meet lane by lane, shoot, throw
@@ -16,22 +16,29 @@ const LANES = [2, 5, 8, 1, 4, 7, 0, 3, 6];
 const APART = 1.15;
 /** Large ones need more room: so much more from lane to lane, and before each of them. */
 const WIDER = 1.15;
-const RIDER = 0.55;
+/** Horses stand aslant beside each other: so much wider are the lanes when one party rides, and when both do. */
+const RIDDEN = [1, 1.35, 1.5];
+const RIDER = 0.36;
 const TALL = 1.9;
 const LEADER = -1;
 /** Those who press round a leader stand on a ring, metres, and so far from each other, radians. */
 const RING = 1.45;
 const TURN = 0.39;
+const TURN_OF_RIDERS = 0.5;
 /** How fast blows and shots are, and what is skipped of their beginning, seconds. */
 const RATE = 1.25;
 const LEAD = 0.05;
 /** Nobody gets anywhere in less time, seconds. */
 const QUICKEST = 0.12;
+/** So much later than in the lane before it a blow lands in the next one: they do not fight in step, seconds. */
+const LATER = 0.045;
+/** So long a spell flies at somebody who stands right before the mage, seconds. */
+const FLIES = 0.16;
 
 const any = (list) => list[Math.floor(Math.random() * list.length)];
 /** How much farther than others from the enemy somebody stands: he is large, or his blows need it. */
 const girth = ({ body }) => (body.isRider ? RIDER : 0) + 0.35 * Math.max(0, body.height - TALL);
-const needsRoom = (man) => Math.max(girth(man), (reachOf(man) - NEAR) / 2);
+const needsRoom = (man) => Math.max(girth(man), (reachOf(man) - NEAR) / 2, man.body.front);
 
 /** One party: its men by lane. */
 class Party {
@@ -51,6 +58,10 @@ class Party {
 
   get isWalking() {
     return this.alive.some((man) => man.isWalking);
+  }
+
+  get isRiding() {
+    return [...this.men.values()].some(({ body }) => body.isRider);
   }
 
   /** Who stands in a lane; when nobody does the leader who fights alone. */
@@ -88,7 +99,8 @@ export class Bout {
     this.left = new Party({ ...left, tracks: course.left, face: yaw + Math.PI / 2, sign: 1 }, left.recruit);
     this.right = new Party({ ...right, tracks: course.right, face: yaw - Math.PI / 2, sign: -1 }, right.recruit);
     const isWide = this.men.some((man) => girth(man) > 0.2);
-    this.#apart = APART * (isWide ? WIDER : 1);
+    const ridden = RIDDEN[this.parties.filter((party) => party.isRiding).length];
+    this.#apart = APART * Math.max(isWide ? WIDER : 1, ridden);
     this.strengths = course.strengths[0].slice(1);
     for (const party of this.parties) this.#plan(party, party === this.left ? this.right : this.left);
     course.flights.forEach((flight) => this.#planFlight(flight));
@@ -160,7 +172,7 @@ export class Bout {
     const [party, others] = flight.left ? [this.left, this.right] : [this.right, this.left];
     const man = party.men.get(flight.by);
     if (!man) return;
-    const move = man.moves.shoot?.[0] ?? any(man.moves.strike);
+    const move = any(man.moves.shoot ?? man.moves.strike);
     const before = party.throws ?? -Infinity;
     if (flight.by === LEADER) party.throws = flight.start;
     // somebody who throws again and again has to be quick
@@ -209,7 +221,7 @@ export class Bout {
     man.haste = metres / Math.max(QUICKEST, seconds) / man.pace;
   }
 
-  /** Two who have met exchange a blow; when nobody falls by it, one of them wards it off. */
+  /** Two who have met exchange a blow; when nobody falls by it, one of them wards it off, and who falls has tried to. */
   #meet(party, others, lane, frames) {
     const man = party.men.get(lane);
     const foe = others.in(lane);
@@ -217,17 +229,21 @@ export class Bout {
     const isAlone = !others.men.has(lane);
     man.look = Math.atan2(foe.x - man.x, foe.z - man.z);
     const lands = frames / PACE;
-    if (isAlone) return this.#strike(man, foe, lands, false);
+    const later = (LANES.indexOf(lane) % 4) * LATER;
+    if (isAlone) return this.#strike(man, foe, lands + later, false);
     const falls = ({ tracks }) => tracks.get(lane).falls >= 0 && tracks.get(lane).falls <= this.#frame + frames + 1;
     const [mine, his] = [falls(party), falls(others)];
-    if (his || (!mine && !his && party === (lane % 2 ? this.left : this.right))) this.#strike(man, foe, lands, his);
+    if (his) return this.#strike(man, foe, lands, true);
+    if (!mine && party === (lane % 2 ? this.left : this.right)) this.#strike(man, foe, lands + later, false);
   }
 
   #strike(man, foe, lands, isDeadly) {
     const { blow, ward } = exchange(man, foe, !isDeadly && !isBusy(foe));
-    man.act(blow, { ...inTime(blow, lands, { rate: RATE, lead: LEAD }), foe });
-    if (ward) foe.act(ward, inTime(ward, lands, { rate: RATE }));
-    if (man.body.casts) this.#blows.shot(man, foe, lands * 0.6, blow, { misses: false, seconds: lands * 0.4 });
+    const seconds = man.body.casts ? Math.min(FLIES, lands / 2) : 0; // the spell leaves when the staff points at him
+    man.act(blow, { ...inTime(blow, lands - seconds, { rate: RATE, lead: LEAD }), foe });
+    const tried = isDeadly && !isBusy(foe) ? failing(blow, man, foe) : { ward, late: 0 };
+    if (tried?.ward) foe.act(tried.ward, inTime(tried.ward, lands + tried.late, { rate: RATE }));
+    if (seconds) this.#blows.shot(man, foe, lands - seconds, blow, { misses: false, isStopped: !!ward, seconds });
     else this.#blows.clash(man, foe, lands, { blow, ward });
   }
 
@@ -253,8 +269,8 @@ export class Bout {
   #ring({ sign }, others, man, lane) {
     const leader = others.men.get(LEADER);
     const [x, depth] = this.#where(others, leader, LEADER, others.tracks.get(LEADER).path[0][1]);
-    const turn = (LANES.indexOf(lane) - (LANES.length - 1) / 2) * TURN;
-    const wide = Math.max(RING + girth(man) + girth(leader), reachOf(man));
+    const turn = (LANES.indexOf(lane) - (LANES.length - 1) / 2) * (man.body.isRider ? TURN_OF_RIDERS : TURN);
+    const wide = Math.max(RING + girth(man) + Math.max(girth(leader), leader.body.front), reachOf(man));
     return [x - sign * Math.cos(turn) * wide, depth + Math.sin(turn) * wide];
   }
 

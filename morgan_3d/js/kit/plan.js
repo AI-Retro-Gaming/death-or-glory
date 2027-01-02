@@ -144,8 +144,9 @@ function prop(o, add, world, lights) {
     const stair = world.walls.find((p) => p.id === 'stairs' && p.x === x && p.z - 4 * Math.cos(p.yaw) === z);
     if (stair) {
       const top = stair.y + stair.height;
-      add('plinth', o, { sy: (top - y) / 2.4, cut: true, loose: true });
-      options.y = top + 0.05;
+      add('plinth', o, { sy: (top - y) / 2.4 });
+      // whom it belongs to stands before it: it need not step aside for him
+      Object.assign(options, { y: top + 0.05, z: z - 0.7 * Math.cos(stair.yaw), cut: false, loose: false });
     }
   }
   if (id === 'torch' || id === 'camp fire' || id === 'fire') {

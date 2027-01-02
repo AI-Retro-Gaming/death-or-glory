@@ -10,6 +10,7 @@ const Orders := preload("res://src/play/Orders.gd")
 const Purpose := preload("res://src/play/Purpose.gd")
 const Quartermaster := preload("res://src/play/Quartermaster.gd")
 const Rehearsal := preload("res://src/play/Rehearsal.gd")
+const Style := preload("res://src/play/Style.gd")
 const Temper := preload("res://src/play/Temper.gd")
 const Worth := preload("res://src/play/Worth.gd")
 
@@ -38,6 +39,7 @@ static var _tempers := {}
 var _eng: DogEngine
 var _purpose: Purpose
 var _quartermaster: Quartermaster
+var _style: Style
 ## The characters who may play the mission, the usual one first, and the one who gives the orders now.
 var _characters: Array = []
 var _tries := 0
@@ -77,7 +79,9 @@ func _init(engine: DogEngine) -> void:
 ## A mission begins, after so many tries that have failed.
 func begin_mission(tries: int) -> void:
 	var tempers := _tempers_of(_eng.state.campaign_level() if _eng.state.level_script == "original" else -1)
-	_characters = range(tempers.size()).map(func(i: int) -> Dictionary: return tempers[(i + tries) % tempers.size()])
+	_style = Style.new(_eng.state.style)
+	_characters = range(tempers.size()).map(func(i: int) -> Dictionary:
+		return _style.applied_to(tempers[(i + tries) % tempers.size()], _eng.state, tries))
 	_tries = tries
 	_can_be_promoted = false
 	_modest_rank = HIGHEST
@@ -166,7 +170,7 @@ func next(waiting_for: String) -> Dictionary:
 			return _or_done(_quartermaster.equip())
 		"promote":
 			var id := int(_eng.pending_promotion()["leader_id"])
-			return {"action": "promote", "leader_id": id, "branch": _quartermaster.promote(id)}
+			return {"action": "promote", "leader_id": id, "branch": _way(id)}
 		"play":
 			return _next_order()
 	return {}
@@ -189,6 +193,17 @@ func answered(order: Dictionary, answer: Dictionary) -> void:
 	_refusals += 1
 	# Who cannot do it does nothing in this round, and the others think again.
 	_instead = {"action": "end_turn"} if _refusals > MOST_REFUSALS else {"action": "suspend", "unit_id": Orders.figure_of(order)}
+
+
+## Which way a leader goes with his promotion.
+func _way(id: int) -> int:
+	var way := _style.way(_eng.state.get_entity(id), _quartermaster.good_ways(id))
+	return way if way >= 0 else _quartermaster.promote(id)
+
+
+## In which way he plays this campaign.
+func note() -> String:
+	return _style.words(_eng.state, int(_usual().modest))
 
 
 # ------------------------------------------------------------------- the battle

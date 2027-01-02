@@ -1,4 +1,4 @@
-import { exchange, inTime, isBusy, painOf, reachOf } from './exchange.js';
+import { blowsAt, exchange, inTime, isBusy, painOf, reachOf } from './exchange.js';
 import { middle } from './posts.js';
 
 /**
@@ -13,6 +13,10 @@ const PACE = 0.8;
 /** From one ring to the other and between two who fight alone, metres: as far as their weapons reach, if there is room. */
 const REACH = [1.3, 1.9];
 const DUEL = [1.6, 2.4];
+/** Large ones need more room round them: so much for each metre above a man, and for each metre of a long body. */
+const TALL = 1.9;
+const GIRTH = 0.32;
+const LENGTH = 0.6;
 const SHOT_RATE = 1.35;
 /** Seconds of the beginning of a blow that are skipped. */
 const LEAD = 0.05;
@@ -93,9 +97,9 @@ export class Melee {
     for (const man of [...attackers.men, ...defenders.men]) man.isWary = true;
     const site = this.posts.at(...defenders.cell);
     const [x, y] = defenders.cell;
-    const centre = { x: middle(x), z: middle(y) };
+    const centre = { x: middle(x), z: site?.kind === 'throne' ? site.z : middle(y) };
     const [men, foes] = [attackers.alive, defenders.alive];
-    const wide = 0.32 * Math.max(0, ...foes.map((foe) => foe.body.height - 1.9));
+    const wide = Math.max(0, ...foes.map(({ body }) => Math.max(GIRTH * (body.height - TALL), LENGTH * body.front)));
     if (site?.kind === 'tower') return this.#stormTower(attackers, defenders, site, from);
     if (site?.kind === 'wall') return this.#stormWall(attackers, defenders, site, from);
     const at = (r) => ({ x: centre.x + Math.sin(from) * r, z: centre.z + Math.cos(from) * r });
@@ -270,10 +274,10 @@ export class Melee {
     const still = troop.alive.filter((man) => !man.isWalking);
     const victim = any(still.length ? still : troop.alive);
     const killer = nearest(victim, others.alive);
-    this.effects.fall(victim, 0, killer);
+    const move = killer && any(blowsAt(victim, killer));
+    this.effects.fall(victim, 0, killer, move);
     victim.fall();
     if (!killer || others.isLeader || isBusy(killer)) return;
-    const move = any(killer.moves.strike);
     killer.look = towards(killer, victim);
     killer.act(move, { ...inTime(move, 0.16, { rate: 1.4, lead: LEAD }), foe: victim });
   }
@@ -298,8 +302,8 @@ export class Melee {
   #shoot(troop, foes, late) {
     for (const man of troop.alive) {
       const foe = any(foes);
-      const move = man.moves.shoot?.[0];
-      if (!foe || !move) continue;
+      if (!foe || !man.moves.shoot) continue;
+      const move = any(man.moves.shoot);
       const wait = late + Math.random() * 0.3;
       man.look = towards(man, foe);
       man.act(move, { late: wait * SHOT_RATE, rate: SHOT_RATE });
@@ -315,7 +319,7 @@ export class Melee {
   async #volley(attackers, defenders, from, lost) {
     attackers.turn(from + Math.PI);
     for (const man of defenders.alive) man.look = from;
-    const flies = (attackers.alive[0].moves.shoot?.[0].at ?? 1) / SHOT_RATE;
+    const flies = Math.max(...attackers.alive[0].moves.shoot.map(({ at }) => at)) / SHOT_RATE;
     const fall = (troop, share = 1) => {
       for (let i = 0, n = Math.ceil(troop.surplus * share); i < n; i++) {
         const man = any(troop.alive);

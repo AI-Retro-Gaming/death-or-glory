@@ -44,7 +44,7 @@ function setUp(men = 1) {
     field: {
       posts: { floor: () => 0, waterLevel: -1 },
       isMarked: true,
-      arena: ({ cell }) => (notes.push(`arena at ${cell}`), { x: 0, z: 0, yaw: 0 }),
+      arena: ({ cell }) => (notes.push(`arena at ${cell}`), { x: 0, z: 0, yaw: 0, leave: note('the place is empty') }),
     },
   };
   const figure = (id) => ({ id, name: `figure ${id}`, title: 'title', x: 1, y: 1 });

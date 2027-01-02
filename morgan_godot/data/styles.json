@@ -1,0 +1,13 @@
+{
+ "armies": [
+  {"words": ["viele einfache Männer", "many simple men"], "times": {"quality": 0.93}},
+  {"words": ["wenige, aber starke Männer", "few but strong men"], "times": {"quality": 1.2}},
+  {"words": ["die meisten Männer zu einem Anführer", "most men to one leader"], "times": {"spread": 1.3}},
+  {"words": ["Männer für alle Anführer", "men for every leader"], "times": {"spread": 0.6}}
+ ],
+ "spirits": [
+  {"words": ["kühn", "bold"], "times": {"leader_fear": 0.5, "fear": 0.7, "care": 0.6, "enough": 0.7}},
+  {"words": ["bedacht", "cautious"], "times": {"leader_fear": 1.7, "fear": 1.4, "care": 1.5}},
+  {"words": ["", ""], "times": {}}
+ ]
+}

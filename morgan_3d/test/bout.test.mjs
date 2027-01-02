@@ -7,7 +7,7 @@ const move = (at) => ({ at, duration: at + 0.6 });
 
 /** A man who walks as fast as he is told and does at once what he is told. */
 class Man {
-  body = { height: 1.8, size: 1, throws: 'axe' };
+  body = { height: 1.8, size: 1, front: 0, throws: 'axe' };
   moves = { strike: [move(0.4)], parry: [move(0.2)], hit: [move(0.1)], shoot: [move(0.5)] };
   pace = 1;
   haste = 1;
@@ -64,6 +64,48 @@ const course = {
   flights: [],
   strengths: [[0, 2, 2], [100, 1, 2]],
 }; // prettier-ignore
+
+test('a spell leaves at the moment of its movement and still lands with the blow', () => {
+  const spells = [];
+  const recruit = () => {
+    const man = new Man();
+    man.body = { ...man.body, casts: true };
+    man.act = (move, { rate, late = 0, from = 0 } = {}) => (man.leaves = (late + move.at - from) / rate);
+    return man;
+  };
+  const side = { look: 'ol9', sounds: {}, recruit };
+  const shot = (man, foe, late, move, { seconds }) => spells.push([late - man.leaves, late + seconds]);
+  const blows = { clash: () => assert.fail('no weapon'), shot, fall: () => {}, hurt: () => {} };
+  const bout = new Bout({ course, place: { x: 0, z: 0, yaw: 0 }, left: side, right: side, blows });
+  while (!bout.isOver) bout.step(STEP);
+  assert.equal(spells.length, 2);
+  for (const [apart, lands] of spells) {
+    assert.ok(Math.abs(apart) < 1e-6, `${apart} s after the staff points at him`);
+    assert.ok(lands > 40 / PACE - 1e-9 && lands < 40 / PACE + 0.17, `${lands}`);
+  }
+});
+
+test('neighbours do not strike in step, and whoever is to fall is struck in time', () => {
+  const lands = new Map();
+  const side = (name) => ({ look: name, sounds: {}, recruit: (lane) => Object.assign(new Man(), { lane }) });
+  const blows = {
+    clash: (man, foe, late) => lands.set(man.lane, late),
+    shot: () => {},
+    fall: () => {},
+    hurt: () => {},
+  };
+  const lanes = (path, falls) => [2, 5, 8, 1].map((lane) => track(lane, path, [[60, 100]], lane === 2 ? falls : -1));
+  const paths = [[0, 60], [60, 180], [100, 180]]; // prettier-ignore
+  const others = [[0, 310], [60, 200], [100, 200]]; // prettier-ignore
+  const party = { ...course, left: lanes(paths, 100), right: lanes(others, -1), strengths: [[0, 4, 4]] };
+  const bout = new Bout({ course: party, place: { x: 0, z: 0, yaw: 0 }, left: side('ol0'), right: side('oa0'), blows });
+  while (!bout.isOver) bout.step(STEP);
+  const moments = [...lands.values()].sort((a, b) => a - b);
+  assert.equal(moments.length, 4);
+  assert.ok(Math.abs(moments[0] - 40 / PACE) < 1e-9, 'the deadly blow comes when he falls');
+  for (let i = 1; i < 4; i++)
+    assert.ok(moments[i] - moments[i - 1] > 0.03 && moments[i] - moments[0] < 0.17, `${moments}`);
+});
 
 test('two parties come from the sides, meet in the middle and go back; who is to fall falls', () => {
   const gaps = [];

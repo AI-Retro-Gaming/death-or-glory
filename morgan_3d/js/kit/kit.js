@@ -1,7 +1,10 @@
 import { finishMaterial } from './material.js';
 import { library } from './library.js';
 import { plan } from './plan.js';
+import { STONES } from './terrace.js';
 import { townFor } from './town.js';
+
+const isTop = ({ walk, surface }) => walk && ['platform', 'rampart'].includes(surface);
 
 /** Open a reusable building kit. Base is the site root, as for the landscape. */
 export async function makeKit({ base = './', renderer, stage }) {
@@ -12,7 +15,8 @@ export async function makeKit({ base = './', renderer, stage }) {
     /** Load just the families used by this world and attach them to the scene. */
     async raise(world) {
       const layout = plan(world);
-      await stocks.need(layout.items);
+      const stones = world.stand.some(isTop) ? STONES.map((name) => ({ name })) : [];
+      await stocks.need([...layout.items, ...stones]);
       return townFor(stage, stocks, material, world, layout);
     },
     /** Release the shared texture arrays after disposing the last town. */

@@ -16,6 +16,8 @@ const FLAT = ['bridge', 'plank', 'deck', 'dais'];
 const SIDES = [[0, -1], [1, 0], [0, 1], [-1, 0]]; // prettier-ignore
 /** How far from the middle of a house the men stand along its walls. */
 const BESIDE_HOUSE = 2.42;
+/** And how far before a throne. */
+const BEFORE_THRONE = 1.05;
 const NORTH_OR_SOUTH = 5;
 
 /** How the men of a squad share a cell. */
@@ -27,13 +29,15 @@ export const ORDERS = {
 
 /**
  * The places figures stand on: in blocks on open land, on the platforms of towers and walls, along the open sides of
- * houses, and the ways between them. A height of null means: on the ground, wherever that is.
+ * houses, before a throne, and the ways between them. A height of null means: on the ground, wherever that is.
  */
 export class Posts {
   #world;
   #sites = new Map();
   /** Walls and things by cell, or null when they have to be sorted anew. */
   #sorted = null;
+  /** The height of a stage built over the land, or null beside it: (x, z) => metres; null while there is none. */
+  stage = null;
 
   /** @param {object} world made by world/world.js */
   constructor(world) {
@@ -60,6 +64,8 @@ export class Posts {
 
   /** Height of what one walks on at a place, without climbing walls. */
   floor(x, z) {
+    const high = this.stage?.(x, z) ?? null;
+    if (high !== null) return high;
     const stand = this.stand(Math.floor(x / CELL), Math.floor(z / CELL));
     const ground = heightAt(this.#world, x, z);
     if (!stand) return ground;
@@ -72,6 +78,7 @@ export class Posts {
 
   /** Whether steps are heard as on stone or wood: on streets and floors, and on whatever is built. */
   isHard(x, z) {
+    if ((this.stage?.(x, z) ?? null) !== null) return true;
     const { w, ground } = this.#world;
     const [cx, cz] = [Math.floor(x / CELL), Math.floor(z / CELL)];
     return !!this.at(cx, cz) || HARD.includes(ground[(cz - 1) * w + cx - 1]);
@@ -109,7 +116,8 @@ export class Posts {
    */
   places(x, y, n, face, order = ORDERS.dense) {
     const site = this.at(x, y);
-    if (!site) return this.#block({ x: middle(x), z: middle(y), h: null }, n, face, order);
+    if (!site || site.kind === 'throne')
+      return this.#block({ x: middle(x), z: site?.z ?? middle(y), h: null }, n, face, order);
     if (site.kind === 'tower') return this.#platform(site, n, face, order);
     if (site.kind === 'wall') return this.#rampart(site, n, face);
     return this.#house(site, n, face, chance(x * 31 + y * 7, 3));
@@ -139,11 +147,11 @@ export class Posts {
         if (next > height) to(cx, cz, height); // up them
         to(cx, cz, next);
       } else if (i < path.length - 1) {
-        if (site) {
+        if (site && site.kind !== 'throne') {
           const [a, b] = [x - path[i - 1][0], y - path[i - 1][1]];
           const side = (dx * b - dz * a >= 0 ? 1 : -1) * 2.4;
           to(site.x + b * side, site.z - a * side);
-        } else to(middle(x) + dx * 0.85, middle(y) + dz * 0.85);
+        } else to(middle(x) + dx * 0.85, (site?.z ?? middle(y)) + dz * (site ? 0.3 : 0.85));
       }
       height = next;
     }
@@ -156,6 +164,7 @@ export class Posts {
     if (!stand) return null;
     const place = { x: middle(x), z: middle(y) };
     if (stand.surface === 'platform') return { kind: 'tower', ...place, h: stand.y };
+    if (stand.front) return { kind: 'throne', x: place.x, z: place.z + stand.front * BEFORE_THRONE };
     if (stand.surface === 'rampart') {
       const { links = 0, x: px, z: pz } = this.#pieces(x, y).walls[0] ?? {};
       const along = links === NORTH_OR_SOUTH ? 'z' : links === 10 ? 'x' : null;

@@ -218,7 +218,7 @@ function impact(e, kind, p, t, misses, body) {
     if (kind === 'ball') e.shake(t, 0.58, 0.9);
   } else if (kind === 'spark' || kind === 'spit') {
     const color = kind === 'spark' ? arcane : poison;
-    e.emit(glow, x, y, z, t, 0.36, 0.57, 1.54, color);
+    e.emit(glow, x, y, z, t, 0.36, 0.38, 1.05, color);
     e.sparks(x, y, z, t, 19, color, 0.56);
     e.lamp(x, y, z, t, 0.43, 4, color);
     if (kind === 'spit') e.mist(x, y, z, t, 0.78, poison, 0.3, 0.86, 0.44);

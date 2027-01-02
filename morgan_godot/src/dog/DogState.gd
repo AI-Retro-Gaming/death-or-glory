@@ -25,6 +25,8 @@ var round_num: int = 1
 ## Phases of the computer player (DS:0x7DE8). No level start resets it.
 var enemy_phase: int = 0
 var gold: int = 300
+## In which way the built-in player plays this campaign (play/Style.gd), 0: not chosen.
+var style: int = 0
 ## Heroes of the level list who recruit and equip before this mission.
 var recruiters: Array = []
 ## Between DogEngine.prepare_level and deploy_level: the player recruits and equips, nobody is on the map.
@@ -440,6 +442,7 @@ func to_dict() -> Dictionary:
 		"round": round_num,
 		"enemy_phase": enemy_phase,
 		"gold": gold,
+		"style": style,
 		"mustering": mustering,
 		"recruiters": recruiters.duplicate(),
 		"promotion_queue": promotion_queue.duplicate(),
@@ -550,6 +553,7 @@ func from_dict(src: Dictionary) -> void:
 	round_num = int(d.get("round", 1))
 	enemy_phase = int(d.get("enemy_phase", 0))
 	gold = int(d.get("gold", 300))
+	style = int(d.get("style", 0))
 	recruiters = d.get("recruiters", []).duplicate()
 	mustering = bool(d.get("mustering", false))
 	promotion_queue = d.get("promotion_queue", []).duplicate()

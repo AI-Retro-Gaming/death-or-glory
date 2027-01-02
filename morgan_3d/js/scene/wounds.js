@@ -5,7 +5,7 @@ import * as THREE from 'three';
  * by claws, `crush`, `pierce`, `blast`; and `burn`, `shock`, `frost`, `acid`, which cover a body instead of opening it.
  */
 
-/** How the dead may end by a kind of harm, and how many of them; the others only bleed. */
+/** How the dead may end by a kind of harm, and how many of them, wherever it was done; the others only bleed. */
 const ENDS = {
   cut: { head: 0.28, limb: 0.2, half: 0.06 },
   cleave: { head: 0.24, limb: 0.16, half: 0.28 },
@@ -13,13 +13,18 @@ const ENDS = {
   blast: { pieces: 0.85 },
 };
 const LIMBS = ['right', 'left', 'right leg', 'left leg'];
-/** What each end takes off a body, and how hard it flies; nothing is left of what does not fly. */
+/** Which of the limbs are near a wound (the regions of figures/parts.js). */
+const NEAR = { head: ['right', 'left'], body: ['right', 'left'], leg: ['right leg', 'left leg'] };
+/**
+ * What each end takes off a body, `where` it has to be struck for that, and how hard it flies; nothing is left of what
+ * does not fly.
+ */
 const LOSSES = {
-  head: { parts: () => ['head'], force: 1 },
-  limb: { parts: () => [any(LIMBS)], force: 1 },
-  half: { parts: () => ['upper'], force: 1.3 },
-  skull: { parts: () => ['head'], force: 0 },
-  pieces: { parts: () => ['head', ...LIMBS], force: 1.7 },
+  head: { parts: () => ['head'], where: ['head'], force: 1 },
+  limb: { parts: (region) => [any(NEAR[region] ?? LIMBS)], where: ['body', 'leg'], force: 1 },
+  half: { parts: () => ['upper'], where: ['body'], force: 1.3 },
+  skull: { parts: () => ['head'], where: ['head'], force: 0 },
+  pieces: { parts: () => ['head', ...LIMBS], where: ['head', 'body', 'leg'], force: 1.7 },
 };
 /**
  * What covers a body (COATS in figures/crowd.js), how much of it in the end and after how many seconds; what is seen of
@@ -48,6 +53,14 @@ const any = (list) => list[Math.floor(Math.random() * list.length)];
 function draw(shares) {
   let luck = Math.random();
   return Object.keys(shares).find((name) => (luck -= shares[name]) < 0) ?? null;
+}
+
+/** The shares of the ends that are possible where somebody was struck: as many end so as anywhere else. */
+function endsAt(region, shares = {}) {
+  const all = Object.entries(shares);
+  const possible = region ? all.filter(([end]) => LOSSES[end].where.includes(region)) : all;
+  const sum = (some) => some.reduce((total, [, share]) => total + share, 0);
+  return Object.fromEntries(possible.map(([end, share]) => [end, (share * sum(all)) / sum(possible)]));
 }
 
 /** The direction from one to another, of the length 1. */
@@ -99,27 +112,27 @@ export class Wounds {
 
   /** Somebody who fights on has been hurt badly. */
   hurt(man) {
-    const { harm, way } = man.hurt ?? {};
+    const { harm, way, place } = man.hurt ?? {};
     const blood = this.flow(man, harm);
-    if (blood) this.#effects.bleed(blood, man.body.wound(new THREE.Vector3()), { way, much: 1 });
+    if (blood) this.#effects.bleed(blood, man.body.wound(new THREE.Vector3(), null, place), { way, much: 1 });
     void this.mark(man, harm);
   }
 
-  /** Somebody dies of how he was struck last (`hurt`): { way: where it drives him, harm }. */
+  /** Somebody dies of how he was struck last (`hurt`): { way: where it drives him, harm, place: where }. */
   async die(man, late = 0) {
     if (late) await this.#clock.wait(late);
     if (!this.areShown) return;
-    const { way = NOWHERE, harm } = man.hurt ?? {};
+    const { way = NOWHERE, harm, place } = man.hurt ?? {};
     if (COVERS[harm]) return this.#cover(man, COVERS[harm]);
-    const part = this.#lose(man, draw(ENDS[harm] ?? {}), way);
-    await this.#bleed(man, part, way);
+    const part = this.#lose(man, draw(endsAt(place?.region, ENDS[harm])), way, place);
+    await this.#bleed(man, part, way, place);
   }
 
   /** Takes off him what this end costs, if he has it; a hero stays whole. Returns where he bleeds. */
-  #lose({ body, isHero }, end, way) {
+  #lose({ body, isHero }, end, way, place) {
     if (!end || isHero) return null;
     const { parts, force } = LOSSES[end];
-    const lost = parts().filter((part) => body.parts.includes(part));
+    const lost = parts(place?.region).filter((part) => body.parts.includes(part));
     const drips = (at) => this.#effects.bleed(body.blood, at, { much: 0 });
     const floor = (x, z) => this.#posts().floor(x, z);
     if (force) lost.forEach((part) => body.sever(part, { way, force, floor, drips }));
@@ -128,9 +141,9 @@ export class Wounds {
     return lost[0] ?? null;
   }
 
-  async #bleed(man, part, way) {
+  async #bleed(man, part, way, place) {
     const { body } = man;
-    const wound = () => body.wound(new THREE.Vector3(), part);
+    const wound = () => body.wound(new THREE.Vector3(), part, place);
     this.#effects.bleed(body.blood, wound(), { way, much: 1.5 });
     body.stain(body.blood, STAINS.dies);
     for (let i = 1; i <= BEATS && !man.isGone; i++) {

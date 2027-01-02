@@ -124,6 +124,7 @@ func prepare_level(level_id: int, rng_seed: int = 1337, carry_heroes: bool = fal
 	if carry_heroes:
 		state.rng.state = old.rng.state
 		state.gold = old.gold
+		state.style = old.style
 		state.party_bag = old.party_bag.duplicate()
 		for key in ["enemy_phase", "last_attacker", "last_defender"]:
 			state.set(key, old.get(key))

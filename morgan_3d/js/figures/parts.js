@@ -17,6 +17,11 @@ const PARTS = {
 };
 /** Where the parts end that are longer than wide. */
 const TIPS = { right: 'hand_R', left: 'hand_L', 'right leg': 'foot_R', 'left leg': 'foot_L' };
+/** Where somebody can be wounded, by joint; the rest of him is his `body`. */
+const REGIONS = [
+  ['head', /^(neck|head)/],
+  ['leg', /^(thigh|shin|foot)_/],
+];
 /** What follows the rest and says nothing about where a body is. */
 const SMALL = /^(f_|thumb|toe|root)/;
 /** The numbers of the parts, for the shaders: 0 is the rest of the body. */
@@ -40,9 +45,10 @@ export class Parts {
   uniforms = WHOLE;
   /** By name: { number, bit, joint, cut, tip, middle, radius }; tip: { joint, at } or null. */
   known = {};
-  /** Places of the body, { joint, at }: the heart, and all of them. */
+  /** Places of the body, { joint, at, region }: the heart, all of them, and those that blows are aimed at, not the arms. */
   heart;
   places;
+  aims;
 
   /**
    * @param {THREE.Bone[]} bones
@@ -54,11 +60,13 @@ export class Parts {
     const joints = new Map([...bones.map(({ name }, i) => [name, i]), ...Object.entries(sockets)]);
     const placeOf = (joint) => new THREE.Vector3().setFromMatrixPosition(inverses[joint].clone().invert());
     const heart = joints.get(HEARTS.find((name) => joints.has(name))) ?? 0;
-    this.heart = { joint: heart, at: placeOf(heart) };
-    this.places = bones
-      .map(({ name }, joint) => ({ name, joint }))
-      .filter(({ name }) => !SMALL.test(name))
-      .map(({ joint }) => ({ joint, at: placeOf(joint) }));
+    this.heart = { joint: heart, at: placeOf(heart), region: 'body' };
+    const regionOf = (name) => REGIONS.find(([, joints]) => joints.test(name))?.[0] ?? 'body';
+    const places = bones
+      .map(({ name }, joint) => ({ name, joint, at: placeOf(joint), region: regionOf(name) }))
+      .filter(({ name }) => !SMALL.test(name));
+    this.places = places;
+    this.aims = places.filter(({ name }) => !ARMS.includes(name));
     const last = Math.max(...joints.values());
     if (!Object.values(PARTS).every(([first]) => joints.has(first)) || last >= MOST_JOINTS) return;
     const uPart = new Float32Array(MOST_JOINTS);

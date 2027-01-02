@@ -19,6 +19,8 @@ const MARKS = {
   eater: 'skull',
   brute: 'troll',
   maul: 'troll',
+  stone: 'troll',
+  wolf: 'troll',
   hover: 'mage',
   rider: 'rider',
   lance: 'rider',

@@ -16,6 +16,9 @@ const POCKET := 2
 const DOWRY := 2.5
 
 const MOST_MEN := 8
+## A promotion is nearly as good as the best one when its strongest man has less than so many points of attack and defence
+## fewer: men who can beat nobody any more lose every mission after it.
+const NEARLY := 10
 
 var _eng: DogEngine
 var _temper: Temper
@@ -212,10 +215,22 @@ func _gift(item: Dictionary, lead: Dictionary) -> float:
 	return out - 4.0 * absi(int(special.get("round_le", 0)))
 
 
+## The branches of the promotion that are nearly as good as the best one.
+func good_ways(leader_id: int) -> Array:
+	var strongest := _classes_for(leader_id).map(func(c: Dictionary) -> int:
+		return int(c["a_plus"]) + int(c["v_plus"]) + int(c.get("recruit_types", []).map(func(type: Dictionary) -> int:
+			var man := _eng.data.get_recruit_unit(int(type["unit_id"]))
+			return int(man.get("ap", 0)) + int(man.get("vp", 0))).reduce(maxi, 0)))
+	return range(strongest.size()).filter(func(way: int) -> bool: return strongest[way] > strongest.max() - NEARLY)
+
+
+func _classes_for(leader_id: int) -> Array:
+	return _eng.rules.promotion_classes(_eng.state.get_entity(leader_id)).map(func(id: Variant) -> Dictionary: return _eng.data.get_promo_class(int(id)))
+
+
 ## The branch of the promotion: attack and defence, his own and what he gives his men, movement and magic.
 func promote(leader_id: int) -> int:
-	var worth: Array = _eng.rules.promotion_classes(_eng.state.get_entity(leader_id)).map(func(id: Variant) -> float:
-		var c := _eng.data.get_promo_class(int(id))
+	var worth: Array = _classes_for(leader_id).map(func(c: Dictionary) -> float:
 		return int(c["ap"]) + 1.3 * int(c["vp"]) + 2.0 * int(c["a_plus"]) + 2.6 * int(c["v_plus"]) + 0.8 * int(c["bw"]) \
 			+ int(c["bb"]) + 0.25 * int(c["max_mp"]) - (3.0 if bool(c.get("berserk", false)) else 0.0))
 	return worth.find(worth.max())

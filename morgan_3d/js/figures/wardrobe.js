@@ -7,12 +7,14 @@ import {
   isCaster,
   isStroke,
   isTwoHanded,
+  levelOf,
   liesAt,
   mannerOf,
   movesOf,
   shotOf,
   sideArmsOf,
   thrownOf,
+  veerOf,
 } from './manners.js';
 import { Model } from './model.js';
 import { movementsOf } from './movements.js';
@@ -71,7 +73,7 @@ export class Wardrobe {
 
   /**
    * What a look needs to be seen: one or several (men of a squad may differ) of
-   * { model, moves, mount, sits, size, tint, dye, hover, family }.
+   * { model, moves, mount, sits, level, front, size, tint, dye, hover, family }.
    */
   async dress(name, isLeader) {
     const look = this.looks.looks[name] ?? STAND_IN;
@@ -120,6 +122,9 @@ export class Wardrobe {
       model,
       mount: look.mount ? { model: await this.#model({ figure: look.mount }) } : null,
       sits: !!look.mount && manner !== 'driver',
+      veer: veerOf(manner),
+      level: levelOf(look, manner, own),
+      front: (below ?? own)?.idle.front_m ?? 0,
       moves: movesOf(manner, manner === 'beast' ? own : this.people, below, model.isRobed),
       size: look.size ?? (large ? LEADER_SIZE : 1),
       tint: look.tint ?? [1, 1, 1],
@@ -130,7 +135,7 @@ export class Wardrobe {
       throws: thrownOf(look),
       casts: isCaster(manner),
       steel: hasSteel(look),
-      harm: harmOf(look, manner),
+      harm: harmOf(look, manner, figure.burns),
       blood: figure.blood ?? 'red',
       fire: !!look.fire,
     };

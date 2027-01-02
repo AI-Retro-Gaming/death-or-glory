@@ -4,6 +4,7 @@ import { Arenas } from './arena.js';
 import { Board } from './board.js';
 import { Fog } from './fog.js';
 import { Grove } from './grove.js';
+import { isOn, lookout } from './lookout.js';
 import { Skyline } from './skyline.js';
 
 /** Share of the time until a battlefield is ready that goes into making the landscape. */
@@ -112,10 +113,29 @@ export class Battlefield {
     return (x, z) => Math.max(this.#stage.floor(x, z), skyline.top(x, z));
   }
 
-  /** The best place for the battle screen, see arena.js. */
+  /**
+   * The best place for the battle screen: on the wall or the tower where the fight is (lookout.js), else on open ground
+   * near it (arena.js).
+   * @returns {{ x: number, z: number, yaw: number, open: number, leave: () => void }} `leave`: nobody needs it any more
+   */
   arena(wish) {
+    const site = this.posts.at(...wish.cell);
+    if (site?.h) return this.#climb(site);
     this.#arenas ??= new Arenas(this.world, this.posts);
-    return this.#arenas.find(wish);
+    return { ...this.#arenas.find(wish), leave: () => {} };
+  }
+
+  #climb(site) {
+    const top = this.heights();
+    const land = (x, z) => ({ top: top(x, z), ground: this.#stage.floor(x, z) });
+    const place = lookout(site, land, this.size);
+    const strike = this.#town.raise(place);
+    this.posts.stage = (x, z) => (isOn(place, x, z) ? place.y : null);
+    const leave = () => {
+      strike();
+      this.posts.stage = null;
+    };
+    return { x: place.x, z: place.z, yaw: place.yaw, open: Infinity, leave };
   }
 
   /** Whether neither walls, houses and trees nor the ground stand between two points. */

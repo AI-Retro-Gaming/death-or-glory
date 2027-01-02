@@ -50,6 +50,9 @@ export function terrainFields(w, f, x, z, a) {
   return out;
 }
 
+/** So far from the paving a mountain is as high as it likes, metres. */
+const FOOT = 5;
+
 export function groundHeight(w, x, z, a, out) {
   const seed = w.seed,
     ws = a[0];
@@ -98,7 +101,8 @@ export function groundHeight(w, x, z, a, out) {
 
 // Stamp only the affected discs. The shoulder is domain-warped and cut
 // with multiscale ridges. A vent loses height inside its broken caldera.
-export function stamp(w, g, area) {
+// The foot of a mountain ends where streets, yards and walls are.
+export function stamp(w, g, area, f) {
   const vent = g.id === 'volcano',
     dune = g.id === 'dune',
     pit = g.id === 'crater';
@@ -108,6 +112,11 @@ export function stamp(w, g, area) {
   const radius = pit ? 5.5 : dune ? size * 0.72 : vent ? size * 0.44 : size * 0.77 + 2;
   const h = pit ? 1.5 : dune ? size * 0.21 : size * (0.91 + 0.28 * hash(g.x, g.z, s));
   const [x0, z0] = w.mask;
+  const paving = (x, z) => {
+    terrainFields(w, f, x, z, near);
+    return near[1];
+  };
+  const near = new Float64Array(f.a.length);
   const left = Math.max(area[0], g.x - radius * 1.4),
     right = Math.min(area[2], g.x + radius * 1.4);
   const top = Math.max(area[1], g.z - radius * 1.4),
@@ -132,7 +141,7 @@ export function stamp(w, g, area) {
       const m = h * f;
       if (pit || dune) w.heights[k] += m;
       else if (vent) w.heights[k] += m * smooth(1, 0.55, r);
-      else w.heights[k] = Math.max(w.heights[k], m + 0.14 * w.heights[k]);
+      else w.heights[k] = Math.max(w.heights[k], (m + 0.14 * w.heights[k]) * smooth(0, FOOT, paving(x, z)));
     }
   }
 }

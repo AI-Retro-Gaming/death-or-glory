@@ -20,6 +20,7 @@ const Quartermaster := preload("res://src/play/Quartermaster.gd")
 const Rehearsal := preload("res://src/play/Rehearsal.gd")
 const Scout := preload("res://src/play/Scout.gd")
 const Shields := preload("res://src/play/Shields.gd")
+const Style := preload("res://src/play/Style.gd")
 const Temper := preload("res://src/play/Temper.gd")
 const Ways := preload("res://src/play/Ways.gd")
 const Worth := preload("res://src/play/Worth.gd")
@@ -37,8 +38,9 @@ const MANY_EXCHANGES := 40
 const RATS := 3
 const LEVER_1 := Vector2i(34, 38)
 const LEVER_2 := Vector2i(23, 26)
-## The class of Armitas that leads ninja monks (classes.json).
+## The class of Armitas that leads ninja monks (classes.json), and the one before it that could also lead to dark souls.
 const NINJA_MASTER := 13
+const HEALER := 10
 ## In the last mission: how many leaders hide, how long that takes, and a corner some enemies do not find the way to.
 const HIDDEN := 5
 const MOST_SIDES := 6
@@ -80,6 +82,8 @@ func _init() -> void:
 	_test_exchange()
 	_test_outfits()
 	_test_modest()
+	_test_style()
+	_test_promotions_of_a_style()
 	_test_purchases()
 	_test_wounded()
 	_test_magician()
@@ -440,6 +444,61 @@ func _test_modest() -> void:
 	chk(modest.lesson(raven, foe) < 0.0 and usual.lesson(raven, foe) > 0.0, "... until the next blow would raise him")
 	raven["xp"] = points + 1
 	chk(modest.lesson(raven, foe) == usual.lesson(raven, foe), "... and when he has been raised it does not matter any more")
+
+
+## Every campaign the built-in player is watched in goes another way, always the same one for the same number.
+func _test_style() -> void:
+	var eng := _cave()
+	var st := eng.state
+	var usual := {"last_blow": 1.0, "fear": 1.0}
+	var none := Style.new(0)
+	chk(none.applied_to(usual, st, 0) == usual and none.words(st).is_empty() and none.favourite(st).is_empty(), "style: without a number he plays as usual")
+	var first := {}
+	var words := {}
+	for number in range(1, 301):
+		var style := Style.new(number)
+		first[style.favourite(st)["name"]] = int(first.get(style.favourite(st)["name"], 0)) + 1
+		words[style.words(st)] = true
+	chk(first.size() == 5 and first.values().min() > 30, "style: every hero comes first in some campaigns: %s" % first)
+	chk(words.size() > 40, "style: %d different ways in 300 campaigns" % words.size())
+	var style := Style.new(7)
+	var changed := style.applied_to(usual, st, 0)
+	chk(changed == Style.new(7).applied_to(usual, st, 0) and int(changed["pupil"]) == int(style.favourite(st)["id"]), "style: the others leave the last blow to whom he raises")
+	chk(not style.applied_to({"last_blow": 0.0}, st, 0).has("pupil"), "... unless it takes everybody's blows to win")
+	chk(int(style.applied_to({"pupil": 20}, st, 0)["pupil"]) == 20, "... or the mission needs somebody else's promotion")
+	chk(style.applied_to(usual, st, Style.TRIES) == usual, "style: after %d failed tries he plays as usual" % Style.TRIES)
+	var favourite := style.favourite(st)
+	chk(style.favourite(st, int(favourite["id"])) != favourite, "style: nobody is raised who must not be promoted yet")
+	favourite["xp_threshold"] = 0
+	chk(style.favourite(st) != favourite, "style: whoever has the highest rank makes room for the next one")
+	st.style = 7
+	eng.prepare_level(8, 1, true)
+	chk(eng.state.style == 7 and eng.save_state()["style"] == 7, "style: it stays the same in the next mission and in a saved game")
+
+
+## In some campaigns everybody gets a first promotion before somebody gets the second one, and where two classes are nearly
+## as good as each other either may come; never one whose men could beat nobody any more.
+func _test_promotions_of_a_style() -> void:
+	var eng := _cave()
+	var armitas := _hero(eng, "Armitas")
+	eng.rules.take_class(armitas, eng.data.get_promo_class(HEALER))
+	var good := Quartermaster.new(eng).good_ways(int(armitas["id"]))
+	chk(good.size() == 1 and int(armitas["next_classes"][good[0]]) == NINJA_MASTER, "promotion: after the healer only the master of the ninja monks is good enough")
+	var berettar := _hero(eng, "Berettar")
+	var ways := Quartermaster.new(eng).good_ways(int(berettar["id"]))
+	chk(ways == [0, 1], "promotion: both ways are open to Berettar")
+	var taken := {}
+	var stays := 0
+	for number in range(1, 101):
+		var style := Style.new(number)
+		taken[style.way(berettar, ways)] = true
+		berettar["rank"] = 1
+		if style.favourite(eng.state) == berettar:
+			berettar["rank"] = 2
+			stays += 1 if style.favourite(eng.state) == berettar else 100
+			berettar["rank"] = 1
+	chk(taken.size() == 2 and Style.new(0).way(berettar, ways) == -1, "promotion: and he goes either in different campaigns")
+	chk(stays % 100 > 0 and stays > 100, "promotion: some raise him on to the highest rank, others go on with the next hero")
 
 
 ## The gold goes to the men who are worth most for it, whoever leads them: Armitas as a master of the ninja monks has them.

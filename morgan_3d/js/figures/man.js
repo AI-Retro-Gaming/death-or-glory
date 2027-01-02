@@ -70,7 +70,10 @@ export class Man {
   isHero = false;
   /** So long he lies there when he is dead, seconds. */
   lies = LIES;
-  /** How he was struck last: { way, harm, heavy, line }, see scene/wounds.js; heavy: it throws him; line: see exchange.js. */
+  /**
+   * How he was struck last: { way, harm, heavy, line, place }, see scene/wounds.js; heavy: it throws him; line: see
+   * exchange.js; place: where, see Body.struck.
+   */
   hurt = null;
   #body;
   #posts;
@@ -87,10 +90,12 @@ export class Man {
   /** What he did before: he goes on with it until the next begins, and one flows into the other. */
   #former = null;
   #dead = 0;
+  /** So far he looks past the enemy in a fight, radians. */
+  #veer = 0;
   #air = 0;
   #wash = null;
   /** How far he is from his place for a blow, metres. */
-  #aside = { x: 0, z: 0 };
+  #aside = { x: 0, y: 0, z: 0 };
 
   /**
    * @param {import('./body.js').Body} body
@@ -153,14 +158,14 @@ export class Man {
     this.#act = { move, time: -late, rate, from, then, isPlanted, foe, lunge: null, left: 0 };
   }
 
-  fall(late = 0, move = fallOf(this.moves[this.#isThrown ? 'flung' : 'death'], this.hurt, this.yaw)) {
+  fall(late = 0, move = fallOf(this.moves[this.#isThrown ? 'flung' : 'death'], this.hurt, this.yaw - this.#veer)) {
     const { way } = this.hurt ?? {};
     this.act(move, { late, rate: move.rate ?? FALLS });
     // whoever is thrown flies backwards
     const look = this.#isThrown ? Math.atan2(-way.x, -way.z) : null;
     Object.assign(this, { isDead: true, held: false, way: [], look });
     Object.assign(this, { x: this.x + this.#aside.x, z: this.z + this.#aside.z });
-    this.#aside = { x: 0, z: 0 };
+    Object.assign(this.#aside, { x: 0, z: 0 });
     this.#dead = 0;
   }
 
@@ -174,7 +179,8 @@ export class Man {
   step(dt, face) {
     if (this.isGone) return;
     if (this.#wash && (this.#wash.time += dt) > 0) return this.#drift(dt);
-    const wanted = this.#walk(this.held || this.#isPlanted ? 0 : dt) ?? this.look ?? this.place ?? face;
+    if (!this.isDead) this.#veer = this.isWary ? (this.#body.veer ?? 0) : 0;
+    const wanted = this.#walk(this.held || this.#isPlanted ? 0 : dt) ?? (this.look ?? this.place ?? face) + this.#veer;
     this.yaw = nearest(this.yaw, wanted);
     this.yaw += (wanted - this.yaw) * near(TURN, dt);
     if (!this.held) this.#time += dt * this.#pace;
@@ -183,7 +189,7 @@ export class Man {
     this.#body.scatter(dt, this.#sink);
     if (!this.held) this.#lunge(dt);
     const [x, z] = [this.x + this.#aside.x, this.z + this.#aside.z];
-    this.#body.place(x, this.#heightAt(x, z) - this.#sink, z, this.yaw);
+    this.#body.place(x, this.#heightAt(x, z) + this.#aside.y - this.#sink, z, this.yaw);
     const shown = parts.filter(([, , weight]) => weight > 0.003);
     this.#body.show(
       shown,
@@ -264,7 +270,7 @@ export class Man {
     const { lunge } = this.#act ?? {};
     const back = STEPS_BACK[move?.meets ? 'stopped' : 'landed'];
     const part = smooth(share(at, STEPS_IN)) - smooth(share(at, back));
-    for (const axis of ['x', 'z'])
+    for (const axis of ['x', 'y', 'z'])
       this.#aside[axis] += ((lunge ? lunge[axis] * part : 0) - this.#aside[axis]) * near(STEPS, dt);
   }
 

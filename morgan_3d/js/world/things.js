@@ -1,6 +1,6 @@
 import { dimensions } from './dimensions.js';
 import { dirs, heightAt, cell, each, hash, rect } from './math.js';
-import { wall, isWall } from './walls.js';
+import { wall, isWall, stepsOf, THRONE } from './walls.js';
 import { scatter, woods } from './plants.js';
 
 function prop(id, x, y, z, yaw, i, size = 1) {
@@ -58,6 +58,8 @@ function small(w, c, x, z, i, stand) {
     stand.y += 0.6;
     stand.surface = 'dais';
   }
+  if (id === 'throne' && stepsOf(w, x, z))
+    Object.assign(stand, { y: THRONE, surface: 'dais', front: stepsOf(w, x, z) });
   if (['house', 'hut', 'chapel', 'barn', 'ship'].includes(id)) stand.surface = 'interior';
   if (
     ['bush', 'sheep', 'cactus', 'tree stump', 'trough', 'graves', 'barrel', 'chest', 'bones', 'camp fire'].includes(id)

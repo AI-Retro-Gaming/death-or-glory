@@ -60,7 +60,7 @@ function grid(w, f, area) {
       w.heights[j * w.nx + i] = groundHeight(w, x, z, a, out);
     }
   terraces(w, area, f);
-  for (const g of w.groups) stamp(w, g, area);
+  for (const g of w.groups) stamp(w, g, area, f);
   landings(
     w,
     area.map((v) => v / 4),

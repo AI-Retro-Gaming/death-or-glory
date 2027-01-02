@@ -55,6 +55,19 @@ test('at a house the men stand outside, along its open sides', () => {
   );
 });
 
+test('whoever has a throne stands before it, at the top of its steps', () => {
+  const world = build(load(6));
+  const posts = new Posts(world);
+  const [lord] = posts.places(18, 6, 1, 0);
+  const inFront = lord.z - middle(6);
+  assert.ok(inFront > 0.8 && inFront < CELL / 2, `${inFront} m`);
+  assert.equal(lord.y, null); // he can walk there
+  const top = posts.floor(lord.x, lord.z);
+  assert.ok(top > 1, `${top} m`);
+  assert.ok(Math.abs(posts.floor(middle(18), 7 * CELL + 0.01) - top) < 0.05, 'the steps end where he stands');
+  assert.ok(posts.floor(middle(18), 8 * CELL - 0.01) < 0.05, 'and begin on the ground');
+});
+
 test('the way to a tower leads up inside it, the way back down again', () => {
   const posts = land({ '3,3': { walk: true, surface: 'platform', y: 6 } });
   const [goal] = posts.places(3, 3, 1, 0);

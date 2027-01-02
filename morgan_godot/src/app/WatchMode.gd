@@ -14,6 +14,7 @@ const OrderWords := preload("res://src/app/OrderWords.gd")
 const RetryWords := preload("res://src/app/RetryWords.gd")
 const SaveGames := preload("res://src/app/SaveGames.gd")
 const Scout := preload("res://src/play/Scout.gd")
+const Style := preload("res://src/play/Style.gd")
 
 const SPEEDS := [0.5, 1.0, 2.0, 4.0]
 ## Seconds at normal speed: how long the figure and its range are shown, then the target, and the pause after an order.
@@ -250,6 +251,8 @@ func _greet_mission() -> void:
 		_tries = 0
 		_heroes = {}
 		_beginning = {} if main.saveload.has_level_start(eng.state.campaign_level()) else SaveGames.build(eng, session.campaign, "")
+		if _player is AutoPlayer and eng.state.style == 0:
+			eng.state.style = Style.draw()
 		_player.begin_mission(0)
 
 
@@ -368,9 +371,11 @@ func _go_back_to_the_beginning() -> bool:
 func _try_again() -> void:
 	var tries := _tries + 1
 	var why := RetryWords.page(eng.state, _fallen_heroes(), _player.given_up(), tries + 1)
+	var style: int = eng.state.style
 	if not _go_back_to_the_beginning():
 		stop()
 		return
+	eng.state.style = style
 	_tries = tries
 	_heroes = {}
 	for i in _tries * DICE_PER_TRY:
