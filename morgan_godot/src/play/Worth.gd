@@ -253,8 +253,9 @@ static func points_for(st: DogState, foe: Dictionary) -> int:
 
 
 ## What the leader of a figure learns from the death of an enemy. In the highest rank he learns nothing any more: he takes
-## it from those who do. Everybody leaves it to the one who has to be promoted first (Temper.pupil).
-func lesson(f: Dictionary, foe: Dictionary) -> float:
+## it from those who do. Everybody leaves it to the one who has to be promoted first (Temper.pupil). That counts only when
+## the last blow is kept for somebody: an enemy whom nobody else can fell is better dead.
+func lesson(f: Dictionary, foe: Dictionary, is_kept: bool) -> float:
 	var points := points_for(_scout.st, foe)
 	var lead := _scout.st.get_owner_leader(f)
 	if int(lead["id"]) == int(_temper.modest) and int(lead["xp"]) < int(lead["xp_threshold"]) and int(lead["xp"]) + points >= int(lead["xp_threshold"]):
@@ -262,8 +263,8 @@ func lesson(f: Dictionary, foe: Dictionary) -> float:
 	var learned := _share(lead, points)
 	var pupil := _scout.st.get_entity(int(_temper.pupil)) if _temper.pupil >= 0.0 else {}
 	if not pupil.is_empty() and Scout.is_there(pupil):
-		return _temper.learn * (FAVOUR * learned if lead == pupil else learned - RESERVE * _share(pupil, points))
-	if learned > 0.0:
+		return _temper.learn * (FAVOUR * learned if lead == pupil else learned - (RESERVE * _share(pupil, points) if is_kept else 0.0))
+	if learned > 0.0 or not is_kept:
 		return _temper.learn * learned
 	var missed := 0.0
 	for other: Dictionary in _scout.own().filter(Scout.is_leader):

@@ -88,6 +88,7 @@ func begin_round() -> bool:
 		return false
 	var are_foes_near := own().any(func(f: Dictionary) -> bool: return is_leader(f) and not foes_near(f).is_empty())
 	past.begin_round(st.round_num, _wait, _gains(), _marchers(), are_foes_near)
+	past.note_the_wounded(_wounded_foes())
 	_look_into_the_dark()
 	_round = st.round_num
 	_strikes.clear()
@@ -97,6 +98,12 @@ func begin_round() -> bool:
 	_magic.clear()
 	_threat_of = []
 	return true
+
+
+## The ids of the enemy leaders in sight who are wounded.
+func _wounded_foes() -> Array:
+	return st.entities.values().filter(func(f: Dictionary) -> bool:
+		return is_leader(f) and is_there(f) and int(f["le"]) < 9 and not st.is_allied_to_player(f) and not st.is_fogged(int(f["x"]), int(f["y"]))).map(func(f: Dictionary) -> int: return int(f["id"]))
 
 
 ## The leaders who go somewhere: those with men, and those whose death is the defeat.

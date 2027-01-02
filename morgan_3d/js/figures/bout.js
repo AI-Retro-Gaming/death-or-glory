@@ -101,7 +101,7 @@ export class Bout {
     const isWide = this.men.some((man) => girth(man) > 0.2);
     const ridden = RIDDEN[this.parties.filter((party) => party.isRiding).length];
     this.#apart = APART * Math.max(isWide ? WIDER : 1, ridden);
-    this.strengths = course.strengths[0].slice(1);
+    this.#weaken(course.strengths[0].slice(1));
     for (const party of this.parties) this.#plan(party, party === this.left ? this.right : this.left);
     course.flights.forEach((flight) => this.#planFlight(flight));
     this.#planLosses();
@@ -197,13 +197,19 @@ export class Bout {
     return foe && !foe.isDead ? foe : (others.alive[0] ?? foe);
   }
 
+  /** So many are left on either side, or so much life in a leader. */
+  #weaken(strengths) {
+    this.strengths = strengths;
+    this.parties.forEach((party, side) => party.men.get(LEADER)?.body.left(strengths[side]));
+  }
+
   /** The numbers, and a leader who is hit and in the end falls. */
   #planLosses() {
     this.#course.strengths.forEach(([frame, ...now], i) => {
       if (!i) return;
       const before = this.#course.strengths[i - 1].slice(1);
       this.#at(frame, () => {
-        this.strengths = now;
+        this.#weaken(now);
         this.parties.forEach((party, side) => {
           const leader = party.men.get(LEADER);
           if (leader && now[side] < before[side]) now[side] ? this.#hurt(leader) : this.#fall(leader);

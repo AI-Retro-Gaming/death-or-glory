@@ -101,6 +101,11 @@ export class Cape {
     };
   }
 
+  /** Heights between which it hangs free in the pose the shape was made in: its hem and the hips, metres. */
+  get ends() {
+    return [this.#heights.hips - this.#length, this.#heights.hips];
+  }
+
   /**
    * The same shape with its cloak on its joints.
    * @param {{ cape: number, hem: number }} joints their numbers

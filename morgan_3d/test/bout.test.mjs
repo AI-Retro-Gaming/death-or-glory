@@ -7,7 +7,9 @@ const move = (at) => ({ at, duration: at + 0.6 });
 
 /** A man who walks as fast as he is told and does at once what he is told. */
 class Man {
-  body = { height: 1.8, size: 1, front: 0, throws: 'axe' };
+  /** The life points his body has shown. */
+  life = [];
+  body = { height: 1.8, size: 1, front: 0, throws: 'axe', left: (points) => this.life.push(points) };
   moves = { strike: [move(0.4)], parry: [move(0.2)], hit: [move(0.1)], shoot: [move(0.5)] };
   pace = 1;
   haste = 1;
@@ -151,6 +153,7 @@ test('a leader fights where he stands, they press round him, and he falls with t
   }); // prettier-ignore
   const leader = bout.right.men.get(-1);
   assert.ok(leader.isDead);
+  assert.deepEqual([...new Set(leader.life)], [3, 2, 0], 'his wounds are seen');
   const places = [...bout.left.men.values()].map(({ x, z }) => [x, z]);
   for (const [i, [x, z]] of places.entries()) {
     assert.ok(Math.abs(Math.hypot(x - leader.x, z - leader.z) - 1.45) < 0.1, 'as near as blows reach');

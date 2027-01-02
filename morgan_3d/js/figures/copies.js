@@ -33,7 +33,7 @@ export class Copies {
     this.#count = 0;
   }
 
-  /** One more copy: `values` holds four numbers for every attribute, in their order. */
+  /** One more copy: `values` holds the numbers of every attribute, in their order. */
   put(values) {
     if (this.#count === this.#room) this.#grow(this.#room * 2);
     let from = 0;

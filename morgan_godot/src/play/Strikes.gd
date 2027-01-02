@@ -22,6 +22,8 @@ const SURE := 0.5
 const UNLIKELY := 0.25
 ## Who takes less than so many LE from him on average leaves that cell alone.
 const SCRATCH := 1.0
+## The last blow at a wounded enemy leader is kept for somebody for so many rounds in a row; then whoever can fells him.
+const CHANCES := 2
 
 var _temper: Temper
 var _scout: Scout
@@ -86,17 +88,29 @@ func _is_left_to_a_pupil(f: Dictionary, foe: Dictionary) -> bool:
 	return not _worth.can_learn(f) and _worth.can_learn(_scout.st.get_entity(_finisher_instead_of(f, foe).get("who", -1)))
 
 
+## Whether the last blow at an enemy is somebody else's, who learns more from it. Where it is kept for nobody in particular
+## that only makes it worth less.
+func _is_kept_from(f: Dictionary, foe: Dictionary) -> bool:
+	return not _finisher_instead_of(f, foe).is_empty() if _temper.last_blow > 0.0 else not _has_had_chances(foe)
+
+
+func _has_had_chances(foe: Dictionary) -> bool:
+	return int(_scout.past.wounded.get(int(foe["id"]), 0)) > CHANCES
+
+
 func _finisher_instead_of(f: Dictionary, foe: Dictionary) -> Dictionary:
 	var id := int(foe["id"])
 	if not _finishers.has(id):
+		_finishers[id] = {} # nothing is kept from those who are compared
 		_finishers[id] = _finisher_of(foe)
 	return {} if _finishers[id].get("who", -1) == int(f["id"]) else _finishers[id]
 
 
 ## The leader who is most likely to fell an enemy leader in this round after the blows of the others, first whoever has to be
-## promoted, then one who can be, and the cells he can strike him from; {} when nobody is likely to (or Temper.last_blow is 0).
+## promoted, then one who can be, and the cells he can strike him from; {} when nobody is likely to, when there have been
+## chances enough, or when Temper.last_blow is 0.
 func _finisher_of(foe: Dictionary) -> Dictionary:
-	if _temper.last_blow <= 0.0 or not Scout.is_leader(foe) or _worth.of(foe) <= 0.0:
+	if _temper.last_blow <= 0.0 or not Scout.is_leader(foe) or _worth.of(foe) <= 0.0 or _has_had_chances(foe):
 		return {}
 	var open := _open_cells_beside(foe)
 	var best := {}
@@ -177,7 +191,7 @@ func _score(f: Dictionary, from: Vector2i, foe: Dictionary) -> float:
 	var left := maxi(1, int(f["le"]) - roundi(fight.x))
 	var share := _share_of_danger(f)
 	if falls > 0.0:
-		score += falls * (_worth.lesson(f, foe) - share * _worth.danger(f, from, left, foe))
+		score += falls * (_worth.lesson(f, foe, _is_kept_from(f, foe)) - share * _worth.danger(f, from, left, foe))
 	if falls < 1.0:
 		var is_doomed := _is_doomed(foe)
 		score -= (1.0 - falls) * share * _worth.danger(f, from, left, foe if is_doomed else {})

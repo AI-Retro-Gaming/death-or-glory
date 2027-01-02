@@ -1,3 +1,5 @@
+import { INJURED, INJURED_AFAR } from './injuryshader.js';
+
 /** Shader parts of the figures. A copy is described by three attributes: iPlace, iPose, iWear (crowd.js writes them). */
 
 /**
@@ -384,16 +386,17 @@ function stand(shader, { shared, VIS }, vertex, declare) {
 
 /**
  * Mail, cloth, leather and skin (vKind) and the hair of a figure near the eye; without `kinds` a thing in its hand or a
- * flame. Without `mail` what its file calls so is skin.
+ * flame. Without `mail` what its file calls so is skin. `marks`: uniforms of its wounds (injuries.js), or null.
  */
-export function cloth(shader, light, { relief, kinds, mail, hair, burns }) {
+export function cloth(shader, light, { relief, kinds, mail, hair, burns, marks }) {
   const varyings = 'varying vec3 vRest, vRestNormal;\nvarying vec4 vKind;\n';
   const kind = mail ? '_kind' : kinds ? 'vec4( 0.0, _kind.yz, _kind.x + _kind.w )' : 'vec4( 0.0 )';
-  stand(shader, light, `vRest = position; vRestNormal = normal; vKind = ${kind};`, {
-    vertex: varyings + (kinds ? 'attribute vec4 _kind;' : ''),
-    fragment: varyings + BLOTS + (kinds ? RELIEF : ''),
+  const wounds = marks ? INJURED : null;
+  stand(shader, light, `vRest = position; vRestNormal = normal; vKind = ${kind};${wounds?.place ?? ''}`, {
+    vertex: varyings + (kinds ? 'attribute vec4 _kind;' : '') + (wounds?.vertex ?? ''),
+    fragment: varyings + BLOTS + (kinds ? RELIEF : '') + (wounds?.fragment ?? ''),
   });
-  shader.uniforms.tRelief = { value: relief };
+  Object.assign(shader.uniforms, { tRelief: { value: relief }, uGore: light.shared.uGore }, marks);
   const calm = /* glsl */ `
   diffuseColor.rgb = mix( vec3( dot( diffuseColor.rgb, vec3( .2126, .7152, .0722 ) ) ), diffuseColor.rgb, .84 );`;
   let fragment = after(shader.fragmentShader, chunk('color_fragment'), calm + OPEN);
@@ -404,7 +407,8 @@ export function cloth(shader, light, { relief, kinds, mail, hair, burns }) {
       'const float faceDirection = 1.0;\nvec3 normal = normalize( vNormal );\nvec3 nonPerturbedNormal = normal;',
     );
   } else if (kinds) {
-    fragment = after(fragment, chunk('metalnessmap_fragment'), KINDS);
+    fragment = after(fragment, chunk('metalnessmap_fragment'), KINDS + (wounds?.lay ?? ''));
+    if (wounds) fragment = after(fragment, chunk('dithering_fragment'), wounds.drop);
     fragment = after(fragment, chunk('normal_fragment_maps'), SLOPE);
   }
   const coated = kinds && !hair ? '1.0 - max( vKind.z, vKind.w )' : '0.0';
@@ -413,16 +417,19 @@ export function cloth(shader, light, { relief, kinds, mail, hair, burns }) {
 }
 
 /** Figures further away have their colours in the points: _surf = metal, roughness, share of the body that is dyed. */
-export function points(shader, light, { burns }) {
+export function points(shader, light, { burns, marks }) {
   const varyings = 'centroid varying vec4 vPoint;\ncentroid varying vec2 vSurface;\n';
-  stand(shader, light, 'vPoint = vec4( color.rgb * color.rgb, _surf.z ); vSurface = _surf.xy;', {
-    vertex: varyings + 'attribute vec4 color;\nattribute vec3 _surf;',
-    fragment: varyings,
+  const wounds = marks ? INJURED_AFAR : null;
+  const own = 'vPoint = vec4( color.rgb * color.rgb, _surf.z ); vSurface = _surf.xy;';
+  stand(shader, light, own + (wounds?.place ?? ''), {
+    vertex: varyings + 'attribute vec4 color;\nattribute vec3 _surf;' + (wounds?.vertex ?? ''),
+    fragment: varyings + (wounds?.fragment ?? ''),
   });
+  Object.assign(shader.uniforms, { uGore: light.shared.uGore }, marks);
   const fragment = shader.fragmentShader
     .replace(chunk('map_fragment'), 'diffuseColor.rgb = vPoint.rgb;' + OPEN)
     .replace(chunk('roughnessmap_fragment'), 'float roughnessFactor = vSurface.y;')
     .replace(chunk('metalnessmap_fragment'), 'float metalnessFactor = metalness * vSurface.x;');
-  const last = DYE.replaceAll('COATED', 'vPoint.a') + (burns ? FIRE : CUT + COATED_AFAR);
+  const last = DYE.replaceAll('COATED', 'vPoint.a') + (burns ? FIRE : (wounds?.lay ?? '') + CUT + COATED_AFAR);
   shader.fragmentShader = before(fragment, chunk('lights_physical_fragment'), last);
 }

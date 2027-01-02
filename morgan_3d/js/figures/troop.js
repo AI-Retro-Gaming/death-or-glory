@@ -133,6 +133,7 @@ export class Troop {
   /** So many are left: whoever is too many falls, whoever is missing comes. */
   setStrength(strength) {
     this.strength = strength;
+    this.suffer();
     this.alive.slice(0, this.surplus).forEach((man, i) => {
       man.fall(i * 0.12);
       this.#onFall(man, i * 0.12);
@@ -145,6 +146,11 @@ export class Troop {
       man.jumpTo({ x: middle(x) + aside(5), z: middle(y) + aside(6), y: this.#posts.height(x, y) || null }, this.face);
     }
     this.home();
+  }
+
+  /** What a leader has lost by now is seen on him. */
+  suffer() {
+    if (this.isLeader) this.men.forEach((man) => man.body.left(this.strength));
   }
 
   arrive() {
@@ -186,6 +192,7 @@ export class Troop {
     }
     const outfit = this.#outfits[Math.floor(luck(4) * this.#outfits.length)];
     const body = new Body(this.#crowd, outfit, own);
+    if (this.isLeader) body.left(this.strength);
     // neither the man beside him nor the one behind him stands as he does
     const turn = this.id + number + Math.floor(number / 3);
     const man = new Man(body, this.#posts, { mover: this.mover, luck, turn });

@@ -75,7 +75,7 @@ class App {
       sound: (cue) => this.#link.cue(cue),
     });
     this.screen.theatre.isClose = closeups;
-    this.screen.theatre.wounds.areShown = gore;
+    this.screen.gore = gore;
     this.#dialogue = new Dialogue(this.screen);
     const { camera, field: land, theatre } = this.screen;
     const clock = this.#clock;
@@ -455,7 +455,7 @@ class App {
       this.#hud.press('grid', value);
     } else if (name === 'speed') this.#setPace();
     else if (name === 'closeups') this.screen.theatre.isClose = value;
-    else if (name === 'gore') this.screen.theatre.wounds.areShown = value;
+    else if (name === 'gore') this.screen.gore = value;
     else if (['detail', 'resolution', 'rate'].includes(name)) this.screen.stage.quality = { [name]: value };
   }
 

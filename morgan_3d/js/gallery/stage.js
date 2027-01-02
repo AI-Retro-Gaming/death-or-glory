@@ -20,7 +20,7 @@ export class Stage {
 
   static async open(canvas, base) {
     const stage = new Stage();
-    const { detail, resolution, rate } = new Preferences();
+    const { detail, resolution, rate, gore } = new Preferences();
     stage.screen = await Screen.open({
       canvas,
       base,
@@ -31,6 +31,7 @@ export class Stage {
       nearest: NEAREST,
     });
     stage.screen.theatre.isClose = false;
+    stage.screen.gore = gore;
     const { screen, field } = stage;
     stage.director = new Director({ field, link: { shown() {} }, clock: stage.#clock, theatre: screen.theatre });
     stage.screen.onFrame = (dt) => stage.isTurning && stage.screen.camera.spin(dt * TURNS);

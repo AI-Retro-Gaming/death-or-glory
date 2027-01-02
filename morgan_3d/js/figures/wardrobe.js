@@ -162,7 +162,8 @@ export class Wardrobe {
       const strokeOf = (clip) =>
         isMan && !gun && isStroke(clip) ? { hit: this.people[clip].hit_s, duration: this.people[clip].duration } : null;
       const hands = { held: parts, isTwoHanded, liesAt, strokeOf };
-      const made = new Model({ file, clips, burns, sleeves, metal: metal ?? isMan, ...hands, ...this.#kit });
+      const blood = isMan ? (this.looks.figures[figure].blood ?? 'red') : null;
+      const made = new Model({ file, clips, burns, sleeves, blood, metal: metal ?? isMan, ...hands, ...this.#kit });
       made.ready = this.#receive(...made.meshes);
       this.#models.set(key, made);
     }

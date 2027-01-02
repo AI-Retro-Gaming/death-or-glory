@@ -332,11 +332,12 @@ func _test_wasted_experience() -> void:
 	var armitas := _hero(eng, "Armitas")
 	raven.merge({"xp": 0, "xp_threshold": 200}, true)
 	armitas.merge({"xp": 500, "xp_threshold": 0}, true)
-	chk(worth.lesson(raven, foe) > 0.0 and worth.lesson(armitas, foe) < 0.0, "experience is worth something to those who still learn, and lost on the others")
+	chk(worth.lesson(raven, foe, true) > 0.0 and worth.lesson(armitas, foe, true) < 0.0, "experience is worth something to those who still learn, and lost on the others")
+	chk(worth.lesson(armitas, foe, false) == 0.0, "... but not when nobody else can strike the last blow")
 	raven["xp"] = 200
 	for name: String in ["Cerano", "Berettar", "Nyana"]:
 		_hero(eng, name)["xp_threshold"] = 0
-	chk(worth.lesson(armitas, foe) == 0.0, "... when nobody needs it any more it does not matter who gets it")
+	chk(worth.lesson(armitas, foe, true) == 0.0, "... when nobody needs it any more it does not matter who gets it")
 
 
 ## The one who has to be promoted first gets the last blow, although it would bring on somebody else, too, and more of the gold.
@@ -350,10 +351,11 @@ func _test_pupil() -> void:
 	_put(eng, {"Raven": Vector2i(17, 37), "Cerano": Vector2i(18, 37)})
 	var usual := Worth.new(Temper.new(), Scout.new(eng))
 	var favoured := Worth.new(Temper.new({"pupil": int(cerano["id"])}), Scout.new(eng))
-	chk(usual.lesson(raven, foe) == usual.lesson(cerano, foe), "both heroes can learn from the death of an enemy")
-	chk(favoured.lesson(raven, foe) < 0.0 and favoured.lesson(cerano, foe) > usual.lesson(cerano, foe), "... until one of them has to be promoted first")
+	chk(usual.lesson(raven, foe, true) == usual.lesson(cerano, foe, true), "both heroes can learn from the death of an enemy")
+	chk(favoured.lesson(raven, foe, true) < 0.0 and favoured.lesson(cerano, foe, true) > usual.lesson(cerano, foe, true), "... until one of them has to be promoted first")
+	chk(favoured.lesson(raven, foe, false) == usual.lesson(raven, foe, false), "... and can strike the last blow")
 	cerano["le"] = 0
-	chk(favoured.lesson(raven, foe) == usual.lesson(raven, foe), "... and lives")
+	chk(favoured.lesson(raven, foe, true) == usual.lesson(raven, foe, true), "... and lives")
 	var men: Dictionary = _hired({"pupil": int(cerano["id"])})["men"]
 	chk(men["Cerano"] > _hired({})["men"]["Cerano"], "... and more of the gold goes to his men: %s" % men)
 
@@ -441,11 +443,11 @@ func _test_modest() -> void:
 	var usual := Worth.new(Temper.new(), Scout.new(eng))
 	var modest := Worth.new(Temper.new({"modest": int(raven["id"])}), Scout.new(eng))
 	raven.merge({"xp": 0, "xp_threshold": points + 1}, true)
-	chk(modest.lesson(raven, foe) == usual.lesson(raven, foe), "modest: Raven learns like anybody else")
+	chk(modest.lesson(raven, foe, true) == usual.lesson(raven, foe, true), "modest: Raven learns like anybody else")
 	raven["xp"] = 1
-	chk(modest.lesson(raven, foe) < 0.0 and usual.lesson(raven, foe) > 0.0, "... until the next blow would raise him")
+	chk(modest.lesson(raven, foe, true) < 0.0 and usual.lesson(raven, foe, true) > 0.0, "... until the next blow would raise him")
 	raven["xp"] = points + 1
-	chk(modest.lesson(raven, foe) == usual.lesson(raven, foe), "... and when he has been raised it does not matter any more")
+	chk(modest.lesson(raven, foe, true) == usual.lesson(raven, foe, true), "... and when he has been raised it does not matter any more")
 
 
 ## Every campaign the built-in player is watched in goes another way, always the same one for the same number.
@@ -628,6 +630,11 @@ func _test_past() -> void:
 			walker.begin_round(3 + i, 0.0, 0, [{"id": 9, "x": columns[i], "y": 8}], false)
 		return walker.idle
 	chk(idle.call([8, 14, 20, 26, 32]) == 0 and idle.call([8, 14, 8, 14, 8]) == 3, "past: a march gets on, going back and forth does not")
+	for ids: Array in [[5], [5, 6]]:
+		past.note_the_wounded(ids)
+	var twice := past.wounded
+	past.note_the_wounded([6])
+	chk(twice == {5: 2, 6: 1} and past.wounded == {6: 2}, "past: for how many rounds in a row an enemy leader has been wounded")
 	past.recall(Past.FRESH)
 	past.seen[[1, "X"]] = Vector2i.ONE
 	var other := Past.new()
@@ -1343,13 +1350,14 @@ func _test_left_to_the_pupil() -> void:
 	veteran.merge({"ap": 25, "vp": 25, "xp": 0}, true)
 	pupil.merge({"ap": 25, "vp": 25, "xp": 0}, true)
 	foe.merge({"le": 5, "ap": 12, "vp": 14, "x": 17, "y": 37}, true)
-	var strikes_himself: Array = [[0, 0], [1, 0], [0, 200]].map(func(case: Array) -> bool:
+	var strikes_himself: Array = [[0, 0, 0], [1, 0, 0], [0, 200, 0], [0, 0, Strikes.CHANCES], [0, 0, Strikes.CHANCES + 1]].map(func(case: Array) -> bool:
 		pupil["acted"] = case[0]
 		veteran["xp_threshold"] = case[1]
 		eng.state.rebuild_occupancy()
 		var scout := _surveyed(eng)
+		scout.past.wounded = {int(foe["id"]): case[2]}
 		return not _strikes(Temper.new(), scout, Worth.new(Temper.new(), scout)).best_fight(veteran, {Scout.idx_of(veteran): 0}).is_empty())
-	chk(strikes_himself == [false, true, true], "last blow: a hero of the highest rank leaves it to one who still learns, unless that one has acted; nobody else does: %s" % [strikes_himself])
+	chk(strikes_himself == [false, true, true, false, true], "last blow: a hero of the highest rank leaves it to one who still learns, unless that one has acted or has had his chances; nobody else does: %s" % [strikes_himself])
 
 
 ## The same with a spell that would fell him.
@@ -1452,6 +1460,11 @@ func _test_memory() -> void:
 	eng.state.fog_mask.fill(0)
 	var scout := _surveyed(eng)
 	chk(scout.is_threatened(Scout.idx_of(raven)), "an enemy in sight is a threat")
+	foe["le"] = 1
+	eng.state.round_num += 1
+	scout.begin_round()
+	chk(scout.past.wounded == {int(foe["id"]): 1}, "... and remembered when he is wounded")
+	foe["le"] = 9
 	foe.merge({"x": 2, "y": 2}, true)
 	eng.state.rebuild_occupancy()
 	eng.state.fog_mask.fill(1)

@@ -57,7 +57,10 @@ export class Theatre {
       effects: parts.effects,
       wounds: this.wounds,
       posts,
-      numbers: (troop, number) => this.number(troop, number),
+      numbers: (troop, number) => {
+        this.number(troop, number);
+        troop.suffer(); // it was weakened before the fight was shown
+      },
       sounds: this.#sounds,
     });
     this.#spells = new Spellwork(this, { ...parts, sounds: this.#sounds });

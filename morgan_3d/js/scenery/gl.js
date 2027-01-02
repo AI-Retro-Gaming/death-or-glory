@@ -19,6 +19,8 @@ export function uniforms() {
     sky: skyUniforms(uSun),
     uFill: { value: 0 },
     uLamp: { value: 0 },
+    /** 1: blood may be seen on the wounded. */
+    uGore: { value: 0 },
   };
 }
 export const shared = uniforms();

@@ -31,8 +31,8 @@ export class FigureShow {
   }
 
   get #hero() {
-    const { side, men } = this.choice;
-    return figure({ ...HERO, look: this.look, side, isLeader: this.isLeader, strength: men });
+    const { side, men, life } = this.choice;
+    return figure({ ...HERO, look: this.look, side, isLeader: this.isLeader, strength: this.isLeader ? life : men });
   }
 
   async open(step) {

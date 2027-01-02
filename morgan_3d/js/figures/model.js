@@ -6,6 +6,7 @@ import { SIDE_ARM, extrasOf, slackOf } from './extras.js';
 import { Fit } from './fit.js';
 import { Ground, isRobed } from './ground.js';
 import { placesOn, reachOf, wholeOf } from './held.js';
+import { UNMARKED, injuriesOn } from './injuries.js';
 import { Parts } from './parts.js';
 import { Poses } from './poses.js';
 import { Sleeve } from './sleeve.js';
@@ -13,7 +14,7 @@ import { STRAP, backOf, strapTo } from './strap.js';
 import { VEIL, cloth, points, pose } from './shaders.js';
 
 /** Numbers per copy, see shaders.js. */
-const WIDTHS = { iPlace: 4, iPose: 4, iWear: 4 };
+const WIDTHS = { iPlace: 4, iPose: 4, iWear: 4, iHurt: 1 };
 /** Figures are drawn when the land stands, and before them what shines through it of those who are hidden. */
 const ORDER = { veil: 500, figure: 501 };
 /** Layer of what the water mirrors. */
@@ -77,6 +78,8 @@ export class Model {
   #cape;
   /** Wide sleeves, by the names of their joints. */
   #sleeves = {};
+  /** Where it can be wounded, for the shaders. */
+  #injuries = UNMARKED;
 
   /**
    * @param {object} parts
@@ -94,6 +97,7 @@ export class Model {
    * @param {THREE.Texture} parts.relief
    * @param {boolean} [parts.burns] made of fire: it shines and throws no shadow
    * @param {boolean} [parts.sleeves] whether it has wide sleeves that hang
+   * @param {string | null} [parts.blood] what is in somebody whose wounds are seen, see injuries.js
    * @param {boolean} [parts.metal] whether what its file calls metal is some: scales, fur and cloth are not
    */
   constructor({
@@ -109,6 +113,7 @@ export class Model {
     relief,
     burns = false,
     sleeves = false,
+    blood = null,
     metal = true,
   }) {
     this.#group = group;
@@ -128,6 +133,7 @@ export class Model {
     const extras = { ...extrasOf(root, held), ...this.#cape?.extras, ...Object.fromEntries(hanging) };
     this.poses = new Poses(root, skeleton, clips, extras);
     this.isRobed = isRobed(skeleton.bones, cast, this.height);
+    if (blood) this.#injuries = injuriesOn(skeleton, cast, { height: this.height, blood });
     this.parts = new Parts(skeleton.bones, skeleton.boneInverses, this.poses.sockets, cast);
     this.#addFigure(root, cast, movers);
     const all = held.map(({ file: thing, hand, isFlat, joint = `hand_socket_${hand}` }) => ({
@@ -176,6 +182,17 @@ export class Model {
   /** What puts a copy into its shape: the movements, and where it can be cut. */
   get #form() {
     return { tPose: this.poses.texture, ...this.parts.uniforms };
+  }
+
+  /** What shows on it how much it has suffered: its wounds, and the cloak that frays. */
+  get #marks() {
+    const { cape = -1, hem = -1 } = this.poses.sockets;
+    const [low, high] = this.#cape?.ends ?? [0, 1];
+    return {
+      ...this.#injuries,
+      uCloakOn: { value: new THREE.Vector2(cape, hem) },
+      uCloakEnds: { value: new THREE.Vector2(low, high - low) },
+    };
   }
 
   /** Fits the movements to the body and what it holds; an animal has movements of its own. */
@@ -312,7 +329,8 @@ export class Model {
     const mail = kinds && !!this.#metal;
     const key = hair ? 'figure-hair' : burns ? 'figure-fire' : kinds ? 'figure-cloth' : 'figure-thing';
     return this.#keep(material, key + (mail ? '-mail' : ''), (shader) => {
-      cloth(shader, this.#light, { relief: this.#relief, kinds, mail, hair, burns });
+      const marks = kinds && !hair ? this.#marks : null;
+      cloth(shader, this.#light, { relief: this.#relief, kinds, mail, hair, burns, marks });
       pose(shader, this.#form, this.#light);
     });
   }
@@ -321,7 +339,7 @@ export class Model {
     const material = new THREE.MeshStandardMaterial({ roughness: 1, metalness: this.#metal });
     const burns = this.#burns;
     return this.#keep(material, burns ? 'figure-points-fire' : 'figure-points', (shader) => {
-      points(shader, this.#light, { burns });
+      points(shader, this.#light, { burns, marks: burns ? null : this.#marks });
       pose(shader, this.#form, this.#light);
     });
   }

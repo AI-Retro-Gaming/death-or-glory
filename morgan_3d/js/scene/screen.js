@@ -124,6 +124,16 @@ export class Screen {
     this.photos.forget();
   }
 
+  /** Whether blood is seen, on the ground and on the wounded. */
+  get gore() {
+    return this.theatre.wounds.areShown;
+  }
+
+  set gore(isSeen) {
+    this.theatre.wounds.areShown = isSeen;
+    this.stage.shared.uGore.value = +isSeen;
+  }
+
   resize() {
     const [width, height] = [this.#canvas.clientWidth, this.#canvas.clientHeight];
     if (!width || !height || (width === this.#size[0] && height === this.#size[1])) return;

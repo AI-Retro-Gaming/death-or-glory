@@ -11,7 +11,8 @@ const IN_VAIN := 30
 const SQUARE := 4
 ## What somebody remembers who has seen nothing yet: everything memory() gives back.
 const FRESH := {"lull": LONG_AGO, "seen": {}, "calm": 0, "has_fought": false, "is_fighting": false, "idle": 0, "places": {},
-	"standstill": 0, "fallen_foes": 0, "in_vain": 0, "sightings": {}, "lives": {}, "formation": {}}
+	"standstill": 0, "fallen_foes": 0, "in_vain": 0, "sightings": {}, "lives": {}, "formation": {},
+	"wounded": {}}
 
 ## Rounds since the last fight or since somebody new has come into sight, and where the enemy leaders stood when they were
 ## seen for the first time: [id, name] -> cell. The id alone does not tell: a new army takes over that of a fallen one.
@@ -35,6 +36,8 @@ var in_vain := 0
 var sightings := {}
 ## The LE of the own leaders when the player looked last, by id.
 var lives := {}
+## How many rounds in a row have begun with an enemy leader wounded and in sight, by his id.
+var wounded := {}
 ## How they form up for enemies who have not come yet (Huddle.gd).
 var formation := {}
 
@@ -69,6 +72,14 @@ func begin_round(number: int, wait: float, fallen: int, leaders: Array, are_foes
 	fallen_foes = fallen
 	_look_for_progress(leaders)
 	in_vain = 0 if standstill == 0 else in_vain + int(are_foes_near or idle > 0)
+
+
+## The enemy leaders who are wounded and in sight when a round begins.
+func note_the_wounded(ids: Array) -> void:
+	var before := wounded
+	wounded = {}
+	for id: int in ids:
+		wounded[id] = int(before.get(id, 0)) + 1
 
 
 ## Whether a group has got on since the last round: going back and forth is none.

@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { UNHURT } from './injuries.js';
 import { Half, Piece } from './piece.js';
 
 /** How high the hips of someone lying on the ground are, metres. */
@@ -180,6 +181,11 @@ export class Body {
   anywhere(out) {
     const { places } = this.#copy.model.parts;
     return this.#copy.spot(places[Math.floor(Math.random() * places.length)], out);
+  }
+
+  /** So many life points are left to him, a leader: what he has lost is seen on him. */
+  left(points) {
+    this.#copy.injured = Math.max(0, UNHURT - points);
   }
 
   /** Blood or something else (COATS in crowd.js) covers him, what he holds, what he rides and what he has lost. */

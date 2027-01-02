@@ -28,7 +28,7 @@ class Gallery {
   #item = null;
   #turn = 0;
   #isForLand = new URLSearchParams(location.search).get('only') === 'land';
-  #choice = { side: 'own', men: 9, strength: 1, set: 1, tiles: null };
+  #choice = { side: 'own', men: 9, life: 9, strength: 1, set: 1, tiles: null };
 
   async open() {
     document.documentElement.lang = this.#language;
@@ -115,6 +115,7 @@ class Gallery {
 
   async #act(act) {
     if (act === 'turn') this.stage.isTurning = !this.stage.isTurning;
+    else if (act === 'gore') this.stage.screen.gore = !this.stage.screen.gore;
     else if (SIDES.includes(act)) return this.#choose('side', act);
     else {
       await this.#show.act(act);
@@ -165,7 +166,7 @@ class Gallery {
   }
 
   #controls() {
-    const { acts, sides, turn, strength, men, ground, grounds } = this.#words;
+    const { acts, sides, turn, strength, men, life, gore, ground, grounds } = this.#words;
     const show = this.#show;
     const choice = this.#choice;
     const select = (name, text, options) =>
@@ -173,9 +174,10 @@ class Gallery {
     const range = (name, text, most) => select(name, text, Array.from({ length: most }, (_, i) => [i + 1, i + 1])); // prettier-ignore
     const parts = show.acts.map((act) => button(act, acts[act]));
     if (show instanceof FigureShow) parts.push(...SIDES.map((side) => button(side, sides[side], side === choice.side)));
-    if (show instanceof FigureShow && !show.isLeader) parts.push(range('men', men, 9));
+    if (show instanceof FigureShow) parts.push(show.isLeader ? range('life', life, 9) : range('men', men, 9));
     if (show.strengths > 1) parts.push(range('strength', strength, show.strengths));
     if (show.isOnOpenGround) parts.push(select('set', ground, Object.entries(grounds).map(([set, word]) => [+set, word]))); // prettier-ignore
+    if (show instanceof FigureShow) parts.push(button('gore', gore, this.stage.screen.gore));
     parts.push(button('turn', turn, this.stage.isTurning));
     this.#find('footer').innerHTML = parts.join('');
   }

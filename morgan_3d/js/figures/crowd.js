@@ -24,6 +24,9 @@ const UNITS = { dye: 2, coat: 4, kind: 32, parts: 256 };
 const ONLY = 64;
 const DOT = STEPS.length - 1;
 
+/** So many more or fewer lost life points are seen on somebody in a second. */
+const OPENS = 7;
+
 /** One copy of a model: where it is and which moment of which movements it shows. */
 class Copy {
   position = new THREE.Vector3();
@@ -42,6 +45,9 @@ class Copy {
   /** The parts that are missing, a bit for each; number of the one that is all there is of it. */
   #lost = 0;
   #only = 0;
+  /** So many life points he has lost (injuries.js), and how many of them are seen by now. */
+  injured = 0;
+  #hurt = 0;
 
   constructor(model, { size, tint, dye, veil = null }) {
     this.model = model;
@@ -73,8 +79,9 @@ class Copy {
   }
 
   /** From now on nothing but one part of it, in the place and the moment of another copy. */
-  cut(name, { position, yaw, rows }) {
+  cut(name, { position, yaw, rows, injured }) {
     this.#only = this.model.parts.known[name].number;
+    this.injured = injured;
     this.position.copy(position);
     this.yaw = yaw;
     this.rows = [...rows];
@@ -120,6 +127,8 @@ class Copy {
    */
   steps(distance, dt) {
     const isNew = this.#step === null;
+    const more = this.injured - this.#hurt;
+    this.#hurt += isNew ? more : Math.sign(more) * Math.min(Math.abs(more), OPENS * dt);
     let step = this.#step ?? 0;
     while (step < BANDS.length && distance > BANDS[step][1]) step++;
     while (step > 0 && distance < BANDS[step - 1][0]) step--;
@@ -131,6 +140,11 @@ class Copy {
     this.#fade = Math.min(1, this.#fade + dt / FADE);
     if (this.#fade === 1) return [[STEPS[step], 1]];
     return [[STEPS[step], this.#fade], [STEPS[this.#before], this.#fade - 1]]; // prettier-ignore
+  }
+
+  /** How many of the life points he has lost are seen on him: a wound opens and closes before one's eyes. */
+  get hurt() {
+    return this.#hurt;
   }
 
   /** So far away that the badge says all there is to say. */
@@ -168,7 +182,7 @@ export class Crowd {
   #copies = new Set();
   #sight = new Sight();
   #cascades;
-  #values = new Float32Array(12);
+  #values = new Float32Array(13);
 
   /** @param {THREE.DirectionalLight[]} cascades with userData.box, the part of the land each shadow map holds */
   constructor(cascades) {
@@ -242,6 +256,7 @@ export class Crowd {
     v[9] = tint[1];
     v[10] = tint[2];
     v[11] = copy.wear(worn);
+    v[12] = copy.hurt;
     copies.put(v);
   }
 }
