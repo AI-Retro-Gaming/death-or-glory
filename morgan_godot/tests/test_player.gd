@@ -41,6 +41,8 @@ const LEVER_2 := Vector2i(23, 26)
 ## The class of Armitas that leads ninja monks (classes.json), and the one before it that could also lead to dark souls.
 const NINJA_MASTER := 13
 const HEALER := 10
+## The class with which Xhor wins mission 12 and the ones after it; the dark knight would lose the last mission.
+const KNIGHT := 26
 ## In the last mission: how many leaders hide, how long that takes, and a corner some enemies do not find the way to.
 const HIDDEN := 5
 const MOST_SIDES := 6
@@ -499,6 +501,18 @@ func _test_promotions_of_a_style() -> void:
 			berettar["rank"] = 1
 	chk(taken.size() == 2 and Style.new(0).way(berettar, ways) == -1, "promotion: and he goes either in different campaigns")
 	chk(stays % 100 > 0 and stays > 100, "promotion: some raise him on to the highest rank, others go on with the next hero")
+	# Xhor joins in the middle of mission 12.
+	eng.prepare_level(16, 1, false, 300)
+	var xhor := _hero(eng, "Xhor")
+	eng.prepare_level(12, 1, false, 300)
+	eng.state.entities[int(xhor["id"])] = xhor
+	chk(Quartermaster.new(eng).good_ways(int(xhor["id"])).size() == 2, "promotion: both ways are open to Xhor")
+	var classes := range(1, 31).map(func(number: int) -> int:
+		eng.state.style = number
+		var player := AutoPlayer.new(eng)
+		player.begin_mission(0)
+		return int(xhor["next_classes"][player._way(int(xhor["id"]))]))
+	chk(classes.count(KNIGHT) == 30, "... but mission 12 depends on his promotion, and he always goes the best way")
 
 
 ## The gold goes to the men who are worth most for it, whoever leads them: Armitas as a master of the ninja monks has them.

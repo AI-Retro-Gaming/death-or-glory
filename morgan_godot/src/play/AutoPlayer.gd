@@ -195,9 +195,11 @@ func answered(order: Dictionary, answer: Dictionary) -> void:
 	_instead = {"action": "end_turn"} if _refusals > MOST_REFUSALS else {"action": "suspend", "unit_id": Orders.figure_of(order)}
 
 
-## Which way a leader goes with his promotion.
+## Which way a leader goes with his promotion. When the mission depends on it, it is the one he wins with most often.
 func _way(id: int) -> int:
-	var way := _style.way(_eng.state.get_entity(id), _quartermaster.good_ways(id))
+	var usual := _usual()
+	var is_needed := usual.pupil_rank > 0.0 and int(usual.pupil) == id
+	var way := -1 if is_needed else _style.way(_eng.state.get_entity(id), _quartermaster.good_ways(id))
 	return way if way >= 0 else _quartermaster.promote(id)
 
 
